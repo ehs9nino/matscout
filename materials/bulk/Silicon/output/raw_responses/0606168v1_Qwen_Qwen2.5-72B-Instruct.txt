@@ -1,0 +1,21 @@
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "0606168v1.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "refractive_index",
+      "n_value": 3.45609,
+      "n_temperature": 100,
+      "wavelength_nm": 1500,
+      "source": {
+        "paper": "0606168v1.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}

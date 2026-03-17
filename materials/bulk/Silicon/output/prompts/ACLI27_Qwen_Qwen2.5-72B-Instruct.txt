@@ -1,0 +1,1036 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Silicon
+2. Extract information ONLY for Silicon
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "ACLI27.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Silicon, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Silicon
+
+PAPER_FILENAME:
+ACLI27.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: ACLI27.pdf | PAGE 1 ---
+Thermal conductivity measurement of porous silicon by the pulsed-photothermal method
+This article has been downloaded from IOPscience. Please scroll down to see the full text article.
+2011 J. Phys. D: Appl. Phys. 44 355401
+(http://iopscience.iop.org/0022-3727/44/35/355401)
+Download details:
+IP Address: 90.80.39.42
+The article was downloaded on 23/08/2011 at 09:02
+Please note that terms and conditions apply.
+View the table of contents for this issue, or go to the journal homepage for more
+Home
+Search
+Collections
+Journals
+About
+Contact us
+My IOPscience
+
+
+--- FILE: ACLI27.pdf | PAGE 2 ---
+IOP PUBLISHING
+JOURNAL OF PHYSICS D: APPLIED PHYSICS
+J. Phys. D: Appl. Phys. 44 (2011) 355401 (8pp)
+doi:10.1088/0022-3727/44/35/355401
+Thermal conductivity measurement of
+porous silicon by the pulsed-photothermal
+method
+E Amin-Chalhoub1, N Semmar1, L Coudron2, G Gautier2,
+C Boulmer-Leborgne1, A Petit1, M Gaillard1, J Mathias1 and E Millon1
+1 GREMI, UMR 6606, Universit´e d’Orl´eans-CNRS, 14 rue d’Issoudun, BP 6744, 45067 Orl´eans, France
+2 LMP, Universit´e de Tours/ST-Microelectronics, 16 rue Pierre et Marie curie, 37071 Tours, France
+E-mail: nadjib.semmar@univ-orleans.fr
+Received 13 May 2011, in ﬁnal form 27 June 2011
+Published 16 August 2011
+Online at stacks.iop.org/JPhysD/44/355401
+Abstract
+Thermal properties of two types of porous silicon are studied using the pulsed-photothermal
+method (PPT). This method is based on a pulsed-laser source in the nanosecond regime. A 1D
+analytical model is coupled with the PPT technique in order to determine thermal properties of
+the studied samples (thermal conductivity and volumetric heat capacity).
+At ﬁrst, a bulk single crystal silicon sample and a titanium thin ﬁlm deposited on a single
+crystal silicon substrate are studied in order to validate the PPT method. Porous silicon
+samples are elaborated with two different techniques, the sintering technique for macroporous
+silicon and the electrochemical etching method for mesoporous silicon. Metallic thin ﬁlms are
+deposited on these two substrates by magnetron sputtering. Finally, the thermal properties of
+macroporous (30% of porosity and pores diameter between 100 and 1000 nm) and mesoporous
+silicon (30% and 15% of porosity and pores diameter between 5 and 10 nm) are determined in
+this work and it is found that thermal conductivity of macroporous (73 W m−1 K−1) and
+mesoporous (between 80 and 50 W m−1 K−1) silicon is two times lower than the single crystal
+silicon (140 W m−1 K−1).
+(Some ﬁgures in this article are in colour only in the electronic version)
+1. Introduction
+Since porous silicon (porous Si) has very good properties
+of electroluminescence and photoluminescence in the visible
+and IR spectra [1, 2], it is now an important candidate for
+application in the optoelectronic and microelectronic ﬁelds
+[3] mainly due to its relatively wide speciﬁc surface.
+The
+wavelength of the emitted light varies as a function of the
+porosity of the sample [4]. Moreover, the porous Si refractive
+index can be modulated depending on the porosity.
+These
+properties are very interesting in photonics whose applications
+can extend into many ﬁelds such as gas detectors, anti-
+reﬂection coatings, waveguides and photonic crystals [5].
+Other applications of porous Si are in the biological ﬁeld, such
+as bio-detector since it is a bio-compatible material. Systems
+of bio-detection based on the wavelength shift in a Fabry–Perot
+cavity are made with thin ﬁlms of porous Si [5].
+Furthermore, porous Si substrate is a good thermal
+insulator and its structures are more mechanically stable than
+single crystal silicon (sc-Si) leading to more applications
+in micro-systems, for example thermopile fabrication [6–8].
+Since it is widely used in various technological ﬁelds, it is
+then very important to determine the thermal conductivity
+especially at the micrometre scale.
+The thermal properties
+of porous Si are still not very well deﬁned depending mainly
+on the fabrication process and the pore geometry.
+Recent studies have demonstrated that the thermal
+conductivity of porous Si does not vary linearly as a function
+of the porosity [5] using an IR thermography based method.
+Simulations were made in order to establish the relationship
+between the size of pores and the thermal conductivity [9].
+Using the photoacoustic method, it has been shown that the
+thermal conductivity of porous Si is twice smaller than the
+sc-Si one [10]. Many methods can be employed in order to
+0022-3727/11/355401+08$33.00
+1
+© 2011 IOP Publishing Ltd
+Printed in the UK & the USA
+
+
+--- FILE: ACLI27.pdf | PAGE 3 ---
+J. Phys. D: Appl. Phys. 44 (2011) 355401
+E Amin-Chalhoub et al
+determine the thermal properties of thin ﬁlms or substrates.
+The thermoreﬂectance or thermoreﬂectance thermography
+techniques are used for example to determine the thermal
+conductivity of silicon ﬁlms and isotopically pure silicon
+[11, 12]. The electrical resistance thermometry or the 3 omega
+methodscanalsobecitedasreliabletechniquesforamultilayer
+thermal properties investigations [13, 14]. In this work, the
+apparent thermal conductivity of two types of porous Si is
+determined by the photothermal nanosecond method [15, 16].
+The ﬁrst one is fabricated with the sintering technique with
+pore diameter varying between 100 and 1000 nm [17] and the
+other one has its pore diameter very small, varying between
+5 and 10 nm and it has been elaborated by electrochemical
+etching [18]. The advantage of this method is the ability to
+compare the thermal conductivity of porous Si having two
+different sizes of pores in order to estimate the relation between
+these parameters. The original contribution consists mainly
+in applying a non-destructive method on complex surfaces,
+including a metallic thin coating, in direct connection with the
+concerned microelectronic applications.
+2. Experimental set-up for photothermal method
+The experimental set-up is based on the nanosecond pulsed
+photothermal method (PPT). This method consists in the
+detection of the IR radiations emitted from the surface of a
+sample after its interaction with a pulsed-laser beam.
+The
+sample, being heated by a UV KrF laser pulse (λ = 248 nm,
+τ = 27 ns), emits IR thermal waves that are focalized by
+two parallel off-axis paraboloid mirrors into the active area
+(0.25 mm diameter) of an IR detector.
+The IR detector is
+cooled with liquid nitrogen and has a wide spectral range from
+2 to 12 µm (300–3000 K) with an integrated preampliﬁer of
+100 MHz.
+The output signal of the IR detector is read by
+a numerical oscilloscope (500 MHz bandwidth) that can give
+simultaneously the time distribution of the KrF laser beam
+(UV) and the IR signal variations at the nanosecond time scale.
+The choice of the KrF laser as an excitation source is
+mainly due to the wavelength of the emitted radiations and
+also its interaction time. Most of metals have an important
+absorption coefﬁcient in the UV range, the KrF laser beam is
+then absorbed and heats the surface of the sample. The small
+interaction time permits probing the extreme surface of the
+sample(severalhundrednanometres)whichmakesthismethod
+very suitable for the thermal characterization of thin ﬁlms.
+Finally, the use of UV radiations to heat the sample permits
+avoiding the perturbation of the IR thermal signal emitted from
+the surface of the sample.
+Figure 1 outlines the complete measurement system, the
+dashed path represents the UV laser beam detected by a
+phototube and the dotted one corresponds to the IR radiation
+trajectory.
+3. Elaboration technique of porous silicon
+A n-doped (1 0 0) single crystal silicon (sc-Si) and two types
+of porous Si, macroporous silicon (macro-Si) and mesoporous
+silicon (meso-Si) are studied in this work.
+Figure 1. Schematic view of the experimental set-up.
+The macro-Si sample (ﬁgure 2(a)) has pore diameter in the
+micrometre scale (100–1000 nm) and a porosity of 30%. This
+sample is elaborated by the sintering technique that consists
+in making ﬁne grinding of the sample before compressing
+under high pressure and annealing in order to obtain a compact
+sample.
+The meso-Si substrate (ﬁgure 2(b)) is prepared by the
+electrochemical etching technique. The porous silicon layers
+are formed by anodization of N-doped (0.012–0.015  cm)
+6 inches n-type single crystal silicon (1 0 0) oriented wafers
+with a thickness of 240 µm.
+The electrolytic etching is
+performed in a double tank electrochemical cell developed by
+AMMT Corporation (ﬁgure 3). The electrolyte is based on a
+HF (50%) : H2O : acetic acid (4.63 : 1.45 : 2.14) mixture. The
+electrochemical etching is carried out with a constant current
+density of 93 mA cm−2 during 10 min in the dark. The porosity
+of the samples is estimated using weight measurements [19].
+p-typeorn-typedopedsiliconisknowntoproducemesoporous
+materials in HF solutions corresponding to pore diameters
+varying from 2 to 50 nm [20].
+Moreover, the morphology
+is inﬂuenced by the crystal orientation with a preferred
+growth in the ⟨1 0 0⟩direction leading to columnar structures
+[21].
+In our case, the porosity is about 30%, the layer
+thickness is 50 µm and the average pore diameter ranges
+from 5 to 10 nm with the presence of secondary branches.
+This observation is in good accordance with a previous
+work [22].
+Note that during this study, sc-Si and meso-si samples
+are n-doped with the same concentration level ((5–10) ×
+1018 cm−3), the electrochemical technique does not change
+the dopant concentration.
+As for the macro-Si, it is made
+of polycrystal silicon with different sizes of crystals, after the
+compressing and annealing phases, the mophology and size of
+cristallytes changes [14]. As reported in [5, 6, 13, 14, 23, 24],
+for polycrystalline silicon thin ﬁlms, the thermal conductivity
+is varying from 1 to 35 W m−1 K−1. It is, however, difﬁcult
+to compare these results with the present case (macro-Si with
+300 µm thick).
+2
+
+
+--- FILE: ACLI27.pdf | PAGE 4 ---
+J. Phys. D: Appl. Phys. 44 (2011) 355401
+E Amin-Chalhoub et al
+Figure 2. Cross section SEM observation of macro-Si (a) prepared by sintering and meso-Si (b) prepared by electrochemical etching.
+Figure 3. Schematic view of the electrochemical etching process.
+4. Coating technique deposition
+With the PPT, thermal properties of materials (bulk or
+multilayer samples) can be determined if the laser beam
+energy is absorbed homogeneously on the surface of the
+sample.
+But in our case, the complex surface of porous
+silicon does not allow an homogeneous absorption of the
+photons arriving on the surface.
+When the laser beam
+heats the surface, the interaction area is not very well
+deﬁned either in the laser/phonon or laser/silicon case.
+In
+addition, when the UV beam irradiates the porous silicon,
+a signal of photoluminescence in the IR band is emitted
+[25]. The photoluminescence phenomenon masks the thermal
+signal, and it becomes very difﬁcult to differentiate between
+photoluminescenceandthermalradiations(2–12 µm). Forthis
+reason, the deposition of a thin metallic layer on the surface
+of each porous sample is necessary. In fact, this metallic layer
+absorbs the UV beam, creating a uniform heat source and
+transmits the photon energy towards the substrate by phonon
+vibrations.
+Absorbing layers were deposited on samples by physical
+vapour deposition technique (PVD). A 200 nm thick ﬁlm of
+titanium is deposited on (1 0 0) oriented single crystal silicon
+(sc-Si) by ion beam PVD in a commercial device Precision
+Etching Coating System (PECS) (ﬁgure 4). An Ar+ ion beam
+is used to erode the target. The sputtered metallic particles
+condensate on the sample to create the coating.
+Metallic thin ﬁlms are deposited on porous substrate by
+magnetron sputtering on a research device.
+The metallic
+Figure 4. Cross section SEM observation of Ti/sc-Si (sample 2)
+deposited by a commercial device precision etching coating system
+(PECS).
+targets were sputtered by the ionic species (Ar+) coming from a
+plasma created by a dc voltage. Titanium thin ﬁlm is deposited
+on the meso-Si substrate (ﬁgure 5(a)) and tungsten thin ﬁlm is
+deposited on the macro-Si (ﬁgure 5(b)). The use of tungsten
+insteadoftitaniumismainlyduetothebadadhesionoftitanium
+thin ﬁlm on the macro-Si (higher roughness and higher pore
+sizes). Table 1 summarizes the characteristics of the different
+samples studied in this work.
+The experimental protocol of thermal conductivity
+identiﬁcation is composed of four steps: ﬁrst, the thermal
+conductivity of sc-Si (sample 1) is measured to validate the
+measurement in the case of semi-inﬁnite surface (i.e. without
+coating).
+Second, the method is validated in the case of
+multilayer sample, Ti/sc-Si (sample 2) in order to obtain the
+same value of thermal conductivity of sc-Si.
+In the third
+and fourth steps, measurements are done on W/macro-Si
+(sample 3) and Ti/meso-Si (sample 4) in order to determine
+the thermal conductivity of the two types of porous silicon.
+Note that the optical absorptivity coefﬁcient of W is similar
+to Ti in the UV range and investigation of W thin ﬁlm
+was already done by our group using the photothermal
+method [16].
+3
+
+
+--- FILE: ACLI27.pdf | PAGE 5 ---
+J. Phys. D: Appl. Phys. 44 (2011) 355401
+E Amin-Chalhoub et al
+Figure 5. Cross section SEM observation of W/macro-Si (sample 3) (a) and Ti/meso-Si (sample 4) (b).
+Table 1. Characteristics of samples.
+Sample 1
+Sample 2
+Sample 3
+Sample 4
+Type
+sc-Si
+Ti/sc-Si
+W/macro-Si
+Ti/meso-Si
+Thickness
+500 µm
+200 nm/500 µm
+300 nm/µm
+600 nm/120 µm
+Substrate pore sizes ()nm
+—
+—
+100–1000
+5–10
+Method of ﬁlm deposition
+—
+Ion beam PVD (PECS)
+Magnetron sputtering
+Magnetron sputtering
+5. Results and discussion
+5.1. Calibration
+Thermal properties of thin ﬁlms are determined from the
+relaxation of the temporal surface temperature after one laser
+pulse. In order to deduce the surface temperature from the
+electrical signal of the IR sensor, a calibration process is
+necessary for each sample.
+In fact, the emissivity of each
+surface depends on the nature of the material, its surface state
+and thickness.
+For this purpose, an electrical resistance is
+located behind the sample holder in order to be in contact with
+the backside of the sample. Once the sample is heated by this
+resistance, it emits IR thermal radiations from the front of the
+surface. These radiations are measured by the IR detector. At
+the same time, a K-type thermocouple is put in contact with the
+sample. So the detector output variations (electrical voltage)
+can be plotted versus temperature values. Calibration curves
+are given in ﬁgure 6. As indicated, sample 1 and sample 2
+exhibit a similar thermal radiation because the emissivity of Ti
+and Si are both close to 0.5 in the spectral range 2–12 µm. Due
+to the porosity, thermal radiations emitted from sample 3 and 4
+are slightly under the previous ones. For example, at 250 ◦C,
+the amplitude of the IR signal emitted from the surface of sc-
+Si and Ti/sc-Si (samples 1 and 2) is 65 ± 5 mV which is more
+important than 50 ± 5 mV value that corresponds to the signal
+emitted from W/macro-Si (sample 3).
+The calibration method is performed in this work with the
+samples placed into an hemispherical cavity which ampliﬁes
+the apparent emissivity of the samples. The cavity eliminates
+ambient radiation reﬂections while acting almost as a black
+body (due to multiple reﬂections between the specular cavity
+surface and the measured sample) so that the effective
+emissivity is increased. It also allows measurements to be
+0
+50
+100
+150
+200
+250
+300
+350
+T (ºC)
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+U (mV)
+Ti/meso-Si
+W/macro-Si
+sc-Si
+Ti/sc-Si
+Figure 6. IR thermal signal calibration of sample 1 to sample 4.
+taken under vacuum, thus the absorption of particles of air
+especially CO2 and H2O can be avoided.
+5.2. Validation of the model
+In the case of thin ﬁlms, the time evolution of the apparent
+thermal effusivity (e(t)), taking into account the absorptivity
+of the material at 248 nm and the energy-time distribution of
+the laser pulse (in this study rectangular shape), is given by the
+following equation [26]:
+e(t) =
+Q
+T (t)√πt
+with e = √κ · ρcp.
+(1)
+The variation of surface temperature T (t) is obtained
+experimentally by PPT. Q is the absorbed laser beam energy
+4
+
+
+--- FILE: ACLI27.pdf | PAGE 6 ---
+J. Phys. D: Appl. Phys. 44 (2011) 355401
+E Amin-Chalhoub et al
+Figure 7. Schematic view of the considered 1D thermal multilayer
+model.
+density; κ (W m−1 K−1) is the thermal conductivity, ρ (kg m−3)
+is the density and cp (J Kg−1 K−1) is the speciﬁc heat.
+A
+one dimensional (1D) multilayer model [26] is used for the
+identiﬁcation of thermal properties, especially the effective
+thermal conductivity. As indicated in ﬁgure 7, this 1D model
+includes the thin ﬁlm and substrate media connected by a
+thermal contact resistance at the interface.
+The working
+conditions of the multilayer thermal model are well developed
+in [15, 26].
+The thermal transducer is a non-transparent medium at
+248 nm (the wavelength of the pump laser) and the IR detector
+is not collecting the reﬂected (UV) radiations emitted from
+the surface of the sample. Thermal losses from the surface
+are negligible versus the absorbed amount of the laser light
+[27–29].
+Samples 1 and 2 are tested ﬁrst in this protocol to check
+the consistency of the identiﬁcation model in the case of a
+semi-inﬁnite or a multilayer sample. In the following studies,
+the curves of the temporal temperature variation begin at the
+maximum value of the surface temperature.
+The surface
+temperature changes versus time for sc-Si (sample 1) is shown
+in ﬁgure 8 for a laser ﬂuence of 180 mJ cm−2. In this case, the
+maximum value of temperature after a laser shot is close to
+70 ◦C and the relaxation one (after a time delay of 400 ns)
+is around an adiabatic temperature of 10 ◦C. Despite the
+difﬁculty of such measurement (highly conductive medium,
+fast relaxation time and relatively low temperature amplitude)
+the identiﬁcation model allows us to estimate the thermal
+conductivity at 135 ± 20 W m−1 K−1, as indicated (in bold)
+in table 2. Note that the value of the thermal contact resistance
+has no physical meaning here because the environment is
+semi-inﬁnite; it is given here only for the virtually digital
+performance of the identiﬁcation model. The values of ρcp
+correspond to the theoretical data of sc-Si at room temperature.
+Shifting for the case of Ti/sc-Si (sample 2), the physical
+parameters given by the analytical model are very close to
+those obtained in other studies.
+The estimated values are
+130 W m−1 K−1 for κ2 and 1×10−8 K m2 W−1 for Rth2. These
+Figure 8. Relaxation of surface temperature of sc-Si (sample 1,
+circles) and Ti/Sc-Si (sample 2, diamonds) after a laser pulse of
+180 mJ cm−2 and 150 mJ cm−2, respectively, versus model values
+(continuous lines).
+values are obtained also for a laser ﬂuence of 180 mJ cm−2. As
+expected, the thermal conductivity of sc-Si is not affected by
+the presence of the Ti upper layer.
+A paremetric study is carried on sample 2 in order to
+evaluate the sensitivity of the model on two thermal parameters
+κ2 and Rth. This study indicates that changes in Rth affect
+stronglythemaximumofsurfacetemperatureanditsrelaxation
+slope (ﬁgure 9(a)).
+In this case, it becomes impossible to
+confuse with the experimental curve for incorrect values. In
+the case of κ2, the time relaxation does not change signiﬁcantly
+for different values of κ2 (110–150 W m−1 K−1) . On the other
+side, the maximum of the surface temperature increases to
+10 ◦C corresponding to a variation of 15% of the value of κ2
+(ﬁgure 9(b)). These last results evidence that estimation of
+the substrate thermal conductivity κ2 can be estimated with a
+precision better than 15%. Note that this sensitivity analysis
+is conducted on sample 2, because this is the case of the
+most difﬁcult to investigate due to the relatively high thermal
+conductivity of the substrate.
+5.3. Thermal properties determination
+As mentioned before, the macro-Si has an important pore
+diameter, which makes its surface very rough. The contact
+between the W thin ﬁlm and macro-Si substrate being not
+perfect, even a low laser ﬂuence may induce the removal of the
+layer. The mean laser ﬂuence used for thermal characterization
+is therefore decreased here to 50 mJ cm−2.
+Nevertheless,
+ﬁgure 10 shows a maximum of the surface temperature close
+to 140 ◦C. Combination of bad thermal contact resistance
+3.2×10−7 K m2 W−1 and high surface emissivity (close to 0.4)
+leads to this high amplitude. Note that the calculated value
+of the macro-Si thermal conductivity is about 73 W m−1 K−1
+and it is two times smaller than those of the theoretical
+value of crystalline silicon (145 W m−1 K−1).
+The values
+of the volumetric heat capacity of porous silicon (or any
+porous media) are calculated taking into account the porosity
+of the sample by applying a barycentre model according to
+5
+
+
+--- FILE: ACLI27.pdf | PAGE 7 ---
+J. Phys. D: Appl. Phys. 44 (2011) 355401
+E Amin-Chalhoub et al
+Table 2. Thermal conductivity and thermal contact resistance of all samples determined by the identiﬁcation model (in bold) and the
+volumetric heat capacity identiﬁed by the model and the weighted porosity equation (2).
+Sample 1
+Sample 2
+Sample 3
+Sample 4
+sc-Si
+Ti
+sc-Si
+W
+macro-Si
+Ti
+meso-Si(35%)
+meso-Si(15%)
+κ (W m−1 K−1)
+135
+30
+130
+200
+73
+22
+50 ± 10
+80 ± 15
+ρcp (J K−2 m−3) × 106
+1.5
+2.23
+1
+2.57
+1.00
+2.00
+1.06
+1.5
+Rth (K m2 W−1) × 10−8
+10−2
+1
+32
+0.3
+0.31
+Figure 9. Sensibility of the model versus Rth (a) and κ2 (b).
+equation (2) (weighted by porosity):
+(ρcp)eff = (ρcp)Si(1 −porosity)
+(2)
+In table 2, the experimental results of thermal conductivity
+and thermal contact resistance are listed as obtained by the
+model as well as the values of the volumetric heat capacity
+introduced in the model.
+Figure 11 shows the surface
+temperature changes for Ti/meso-Si (sample 4) for a laser
+ﬂuence of 150 mJ cm−2.
+The maximum of temperature is
+about 200 ◦C and the temperature relaxation is roughly reached
+after 1 µs duration time. There are no signiﬁcant differences
+between the surface temperature of sample 4 before laser
+0
+1
+2
+3
+4
+5
+6
+7
+8
+t (µs)
+-20
+0
+20
+40
+60
+80
+100
+120
+∆T(˚C)
+Figure 10. Surface temperature changes for W/macro-Si (sample 3)
+for a laser ﬂuence of 50 mJ cm−2.
+0
+0.2
+0.4
+0.6
+0.8
+1
+t (µs)
+0
+50
+100
+150
+200
+250
+∆ Τ 
+Figure 11. Variation of surface temperature of Ti/meso-Si
+(sample 4) after a laser pulse, at 150 mJ cm−2.
+interaction and after 1 µs delay. In contrast to sample 3, this
+different behaviour is explained by a good adhesion of Ti thin
+ﬁlm on meso-Si mainly due to the small pore size (see table 1).
+Asaconsequence, thethermalcontactresistanceis, inthiscase,
+comparatively small: (0.1–0.3) × 10−8 K m2 W−1. Moreover,
+this is reinforced by the high emissivity of Ti thin ﬁlm (0.5).
+The thermal conductivity of meso-Si is determined in this work
+is varying between 50 and 80 W m−1 K−1 depending on the
+porosity. The porosity is also an important parameter to be
+taken into account. Thermal conduction of air or any other type
+of residual gas does not evolve in the same manner depending
+on the size cavity in where it is conﬁned (micrometre size or
+6
+
+
+--- FILE: ACLI27.pdf | PAGE 8 ---
+J. Phys. D: Appl. Phys. 44 (2011) 355401
+E Amin-Chalhoub et al
+0
+0.2
+0.4
+0.6
+0.8
+1
+t (µs)
+0
+1
+2
+3
+4
+5
+6
+7
+T/Tinf
+Experimental result
+analytical result
+Figure 12. Variation of surface temperature normalized by the
+equilibrium temperature of Ti/meso-Si (sample 4) with a porosity of
+35% after a laser pulse, at 150 mJ cm−2, given by the analytical
+model (continuous line) confronted to the experimental results
+(circle).
+smaller). In this case (diameter of pores), there is no general
+theory that explains thermal changes, and no model can be
+directly applied in order to determine the thermal conductivity
+versus pore size.
+Since the porosity of meso-Si changes with the thickness,
+two different studies are carried out considering the two values
+of porosity: 15% and 35% for a thickness of 10 µm. Results
+show that for a porosity of 35%, the value of meso-Si thermal
+conductivity is about 50 ± 10 W m−1 K−1 and the value of
+the thermal contact resistance is 0.3 × 10−8 K m2 W−1. In
+the case of 15% of porosity, as the value of the thermal
+conductivity increases and becomes 80 ± 15 W m−1 K−1, and
+the thermal contact resistance value decreases slightly (0.1 ×
+10−8 K m2 W−1), which is probably due to a better adhesion
+of the ﬁlm when the porosity decreases. Wolf et al have also
+noticed that the value of thermal conductivity decreases when
+the porosity of the porous silicon samples elaborated under the
+same method increases [5]. Figures 12 and 13 show good
+agreement between the experimental temporal temperature
+relaxation versus the analytical model in these two cases of
+porosity.
+The value of the thermal conductivity of meso-Si is three
+times lower than the sc-Si sample having the same dopant
+type and concentration. Thus, the porosity and the thickness
+of the etched zone, as well as the morphology and structure
+of the pores signiﬁcantly affect the conduction process [6, 30].
+The value of thermal conductivity determined in this work
+is in the same order of magnitude of the one determined
+by another study using the same elaboration technique and
+porosity [5].
+In the case of macro-Si sample, the determination of the
+crystalite size is very difﬁcult, as mentioned before, due to the
+elaboration technique. The alignment and shape of crystallites
+play an important role in the value of the thermal conductivity.
+The thermal conductivity of polycrystalline silicon thin ﬁlms is
+determined in different studies and turned out to be about one
+order of magnitude smaller than the monocrystalline silicon
+0
+0.2
+0.4
+0.6
+0.8
+1
+t (µs)
+0
+1
+2
+3
+4
+5
+6
+7
+T/Tinf
+Analytical result
+Experimental result
+Figure 13. Variation of surface temperature normalized by the
+equilibrium temperature of Ti/meso-Si (sample 4) with a porosity of
+15% after a laser pulse, at 150 mJ cm−2, given by the analytical
+model (continuous line) confronted to the experimental results
+(circle).
+[14, 31] and sometimes two orders of magnitude [13]. These
+values cannot be compared with our results due to a big number
+of different parameters starting with the difference between
+thin ﬁlms and substrate, the elaboration technique and also
+the porosity, size of pores and other morphological parameters
+without forgetting the purity and grain boundary parameters.
+The value of the thermal conductivity of macro-Si is more
+important (73 W m−1 K−1) of the meso-Si (50 W m−1 K−1) one
+in the case of the same porosity (about 35%). The larger size of
+poresandtheirrandomsurfacedistributionmakesthemacro-Si
+slightly more conductive than the meso-Si sample.
+6. Conclusion
+In this work, the thermal conductivity of porous silicon was
+determined by the PPT. Two samples with different porosities
+were studied. The effect of porosity as well as the size of
+pores on the thermal conductivity is clearly established. In
+both cases, thermal conductivity of porous samples is found to
+be much lower than the sc-Si sample, due to the presence of air
+acting as insulator in the micro- and mesopores. Additionally,
+it is shown that 1D multilayer thermal model is well adapted to
+identify the apparent thermal properties, either for continuous
+phase or porous silicon samples. Estimation of Rth and κ2
+are achieved with variations less than 15%. Future works will
+concern the effect of porosity on the thermal conductivity with
+samples having the same pore size, as well as the effect of
+the presence or not of residual gas. Experiments can be done
+either under vacuum or by injection of a gas such as argon or
+helium in the hemispherical reactor.
+Acknowledgments
+The ‘R´egion CENTRE’ is acknowledged for its ﬁnancial
+support from the APR Nanotherm.
+7
+
+
+--- FILE: ACLI27.pdf | PAGE 9 ---
+J. Phys. D: Appl. Phys. 44 (2011) 355401
+E Amin-Chalhoub et al
+References
+[1] Fauchet P M 1996 Photoluminescence and
+electroluminescence from porous silicon J. Lumin.
+70 294–309
+[2] Hamadeh H, Naddaf M and Jazmati A 2008 Near infrared
+photoluminescence properties of porous silicon prepared
+under the inﬂuence of light illumination J. Phys. D: Appl.
+Phys. 41 245108
+[3] Wong H, Filip V, Wong C and Chung P 2007 Silicon
+integrated photonics begins to revolutionize Microelectron.
+Reliab. 47 1–10
+[4] Guillermain E 2007 Dispositifs nanophotoniques `a ondes de
+surface en silicium poreux: Technologie et application `a la
+bio-d´etection PhD Thesis Ecole doctorale Mat´eriaux De
+Lyon
+[5] Wolf A and Brendel R 2006 Thermal conductivity of sintered
+porous silicon ﬁlms Thin Solid Films 513 385–90
+[6] Lysenko V, Gliba V, Strikha V, Dittmar A, Delhomme G,
+Roussel P, Barbier D, Jaffrezic-Renault N and Martelet C
+1998 Nanoscale nature and low thermal conductivity of
+porous silicon layers Appl. Surf. Sci. 123/124 458-61
+[7] Kaltsas G and Nassiopoulou A 1999 Novel c-mos compatible
+monolithic silicon gas ﬂow sensor with porous silicon
+thermal isolation Sensors Actuators 76 133–8
+[8] Boutchich M, Ziouche K, Godts P and Leclercq D 2002
+Characterization of phosphorus and boron heavily doped
+lpcvd polysilicon ﬁlms in the temperature range 293–373 K
+IEEE Electron Device Lett. 23 139–41
+[9] Randrianalisoa J and Baillis D 2007 Pr´ediction de la
+conductivit´e thermique des ﬁlms de silicium poreux
+Thermique des Nanosyst`emes et Nanomat´eriaux ESPCI
+[10] Lin V S-Y, Motesharei K, Dancil K-P S, Sailor M J and
+Ghadiri M R 1997 A porous silicon-based optical
+interferometric biosensor Science 278 840–3
+[11] Raad P E, Komarov P L and Burzo M G 2008 Thermal
+characterization of embedded electronic features by an
+integrated system of CCD thermography and self-adaptative
+numerical modeling Microelectron. J. 39 1008–15
+[12] Pavel G K, Komarov L, Burzo N G and Raad P E 2003
+Transient thermo-reﬂectance measurements of the thermal
+conductivity and interface resistance of metallized natural
+and isotopically-pure silicon Microelectron. J. 34 1115–8
+[13] Seungjae Moon M L, Hatano M and Grigoropoulos C P 2002
+Thermal conductivity of amorphous silicon thin ﬁlms Int. J.
+Heat. Mass Transfer 45 2439–47
+[14] Uma S, McConnell A, asheghi M, Kurabayashi K and
+Goodson K 2001 Temperature-dependent thermal
+conductivity of undoped polycrystalline silicon layers Int. J.
+Thermophys. 22 605–16
+[15] Martan J, Semmar N, Leborgne C, Menn E L and Mathias J
+2005 Thermal properties characterization of conductive thin
+ﬁlms and surfaces by pulsed lasers Appl. Surf. Sci.
+247 57–63
+[16] Martan J, Semmar N, Leborgne C, Plantin P and Menn E L
+2006 Thermal characterization of tungsten thin ﬁlms by
+pulsed photothermal radiometry Nanoscale and Microscale
+Thermophysical Engineering 10 333–44
+[17] Dussart R, Mellhaoui X, Tillocher T, Lefaucheux P,
+Boufnichel M and Ranson P 2007 The passivation layer
+formation in the cryo-etching plasma process
+Microelectron. Eng. 84 1128–31
+[18] Gautier G, Leduc P, Semai J and Ventura L 2008 Thick
+microporous silicon isolation layers for integrated rf
+inductors Phys. Status Solidi. c 5 3667–70
+[19] Brumhead D, Canham L, Seekings D and Tufton P 1993
+Gravimetric analysis of pore nucleation and propagation in
+anodised silicon Electrochim. Acta 38 191–7
+[20] Sing K, Everett D, Haul R, Moscou L, Pierotti R, Rouquerol J
+and Siemieniewska T 1985 Reporting physisorption data for
+gas/solid systems with special reference to the
+determination of surface area and porosity Pure Appl.
+Chem. 57 603–19
+[21] Lehmann V, Stengl R and Luigart A 2000 On the morphology
+and the electrochemical formation mechanism of
+mesoporous silicon Mater Sci. Eng. B 69/70 11
+[22] Holze R 2003 Electrochemistry of silicon and its oxides
+J. Solid State Electrochem. 7 318–9
+[23] Xu G-B and Huang Q-A 2006 An online test microstructure
+for thermal conductivity of surface micromachined
+polysilicon thin ﬁlms IEEE Sensors J. 6 428–33
+[24] Alvarez F X, Jou D and Sellitto A 2010 Pore-size dependence
+of the thermal conductivity of porous silicon: a phonon
+hydrodynamic approach Appl. Phys. Lett. 97 033103
+[25] Wang J, Jiang H B, Wang W-C and Zheng J B 1992 Efﬁcient
+infrared up conversion luminescence in porous silicon: A
+quantum conﬁnement induced effect Phys. Rev. Lett.
+69 3252–5
+[26] Balageas D, Krapez J and Cielo P 1986 Pulsed photothermal
+modeling of layered materials J. Appl. Phys. 59 348–57
+[27] Semmar N and Boulmer-Leborgne C 2003 Metallic thin
+ﬁlms heated by pulsed lasers. numerical simulation of the
+thermal ﬁeld and the melting kinetics J. Physique. IV
+120 413–20
+[28] Martan J, Semmar N and Boulmer-Leborgne C 2007
+Optical system for fast ir radiometry: view factor and
+normal emissivity investigation Int. J. Thermophys.
+28 1342–52
+[29] Semmar N, Georges C and Boulmer-Leborgne C 2002
+Thermal behaviour of electric connector coating irradiated
+by a laser beam Microelctron. J. 33 705–10
+[30] Liu L-C and Huang M-J 2010 Thermal conductivity modeling
+of micro- and nanoporous silicon Int. J. Therm. Sci.
+49 1547–54
+[31] Jain A and Anil Kumar A 2004 Effect of surface and grain
+boundary on lattice thermal conductivity of polycrystalline
+silicon layers Int. Symp. on Reaserch Students on Materials
+Science and Engeneering (Chennai)
+8

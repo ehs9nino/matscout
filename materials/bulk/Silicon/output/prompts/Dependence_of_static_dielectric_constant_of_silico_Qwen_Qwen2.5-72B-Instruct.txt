@@ -1,0 +1,1521 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Silicon
+2. Extract information ONLY for Silicon
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "Dependence_of_static_dielectric_constant_of_silico.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Silicon, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Silicon
+
+PAPER_FILENAME:
+Dependence_of_static_dielectric_constant_of_silico.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 1 ---
+SERBIAN JOURNAL OF ELECTRICAL ENGINEERING 
+Vol. 1, No. 2, June 2004, 237 - 247 
+237 
+Dependence of Static Dielectric Constant of  
+Silicon on Resistivity at Room Temperature  
+Stojan Ristić1, Aneta Prijić2, Zoran Prijić3 
+ 
+Abstract: The static dielectric constant of the heavily doped silicon at room tem-
+perature is considered. By using phosphorus as an example, the existing expres-
+sion for the static dielectric constant at low temperatures is recast into a form 
+suitable for the application at room temperature. This is done by taking into ac-
+count the contribution of non-ionized impurities at room temperature to the static 
+dielectric constant behavior. 
+Keywords: Static dielectric constant, Heavily doped silicon, Room temperature. 
+1 
+Introduction 
+Heavily doped regions are present in every semiconductor device of practical inter-
+est today. It is also generally accepted that the existence of heavy doping effects in 
+silicon strongly affects the behavior of all bipolar devices. In most of theoretical works 
+so far, the static dielectric constant in silicon has been assumed to be independent of the 
+impurity concentration at room temperature (although this dependence has been clearly 
+shown to exist at low temperatures). In this paper it is shown that the static dielectric 
+constant of heavy doped silicon at room temperature is not constant. 
+The idea that static dielectric constant in silicon depends on impurity concentration 
+(the increase of the static dielectric constant with increasing impurity) is not new. This 
+phenomenon has been treated by several authors [1 - 5], all of them having discussed it 
+at low temperatures (except in [6]), where a large number of non-ionized impurity at-
+oms, responsible for the increase in the value of static dielectric constant, are present [7 - 
+11]. However, in spite of the fact that non-ionized impurities also exist at room tem-
+perature [12] the influence of the impurity concentration (resistivity) dependent static 
+dielectric constant (denoted henceforth as ICDSDC) on effects of heavy doping in 
+silicon has been typically neglected. 
+ICDSDC effect has been clearly pointed out by Castellan and Setz [1]. Considering 
+the contribution of the impurity atoms to the polarization they obtained the static 
+dielectric constant of the impure material as: 
+                                                          
+1 Faculty of Electronic Engineering, University of Niš, Beogradska 14, 18000 Niš, Serbia & Montenegro,  
+   Phone: +381 18 529 403, Fax: +381 18 524 931, E-mail: sristic@elfak.ni.ac.yu 
+2 Faculty of Electronic Engineering, University of Niš, Beogradska 14, 18000 Niš, Serbia & Montenegro, 
+3 Faculty of Electronic Engineering, University of Niš, Beogradska 14, 18000 Niš, Serbia & Montenegro, 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 2 ---
+Stojan Ristić, Aneta Prijić, Zoran Prijić 
+ 
+238
+ 
+ 
+const
+const
+s
+N
+N
+N
+ε
+α
+α
+ε
+ε
+3
+1
+)
+(
+−
++
+=
+, 
+(1) 
+where α  is the polarizability of the impurity atom, 
+const
+ε
+ the dielectric constant of Si 
+(
+const
+ε
+ = 11.7), and N the concentration on non-ionized impurity atoms. Expression (1) 
+has been used in several works to explain the properties of heavily doped silicon [9], and 
+also when the material is considered to exhibit a metal-nonmetal transition [7]. 
+Dhar and Marshak [5] have extended (1) by taking into account the polarization of 
+the host atoms and its effect on the polarization of the impurity atoms (and vice versa). 
+They obtained the static dielectric constant of the impure material as: 
+ 
+(
+)(
+)
+(
+)
+2
+9
+1
+4
+2
+)
+(
++
+−
+−
++
++
+=
+const
+const
+const
+const
+const
+s
+N
+N
+N
+ε
+α
+ε
+ε
+ε
+α
+ε
+ε
+, 
+(2) 
+where α is impurity dependent and given by: 
+ 
+3
+/
+1
+1
+4
+BN
+A
+−
+= π
+α
+, 
+(3) 
+with A  and B  being constants which, for silicon, depend on the type of impurity. 
+Expression (2) has been shown to be in agreement with experimental data obtained by 
+Castner et al. [7]. It is important to note that (1) and (2) are derived for low temperatures 
+(T → 0 K) where all impurity atoms assumed to be non-ionized. This is also in consis-
+tency with the experimental conditions of Bethin et al. [2]. 
+The only relationship for ICDSDC which is supposed to be valid at room tempera-
+ture, up to this author’s knowledge, has been given by Andrews et al. [10] as  
+(
+)
+D
+s N
+ε
+ = 11.7 for the concentration of donors 
+D
+N < 1016 cm-3 and 
+ 
+(
+)
+(
+)
+D
+D
+s
+DN
+C
+N
+exp
+=
+ε
+, for 
+D
+N
+ ≥ 1016 cm-3, 
+(4) 
+where C and D are constants. Expression (4) has been used in calculations of the 
+electrostatic potential and charge density in graded n+-p structures [10]. Also, Theng and 
+Li [11] used (4) for theoretical calculations of the depletion layer width and the depletion 
+capacitance in a heavily doped p-n junction diode. However, although (4) is sufficient to 
+show trends in the static dielectric constant behavior its practical validity is limited for 
+dopant densities up to approximately 5⋅1018 cm-3 [11]. Namely, for larger dopant densi-
+ties, with the proposed constants C and D [10], the exponential nature of (4) indicates a 
+possible divergence of the static dielectric constant, which is similar to the singular be-
+havior of (1) and (2) (usually called “polarization catastrophe”) [2, 5]. However, no clear 
+evidence has been given that such an effect would occur in heavily doped silicon at room 
+temperature. 
+In this paper, the importance of taking into account the non-constant static dielectric 
+constant in heavily doped silicon is pointed out. The most important quantities that char-
+acterize heavily doped silicon, such as screening length, standard deviations and density 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 3 ---
+Dependence of Static Dielectric Constant of ... 
+ 
+239
+of states of conduction, valence, donor and acceptor bands are calculated taking into 
+account the impurity concentration dependent static dielectric constant. A simple expres-
+sion that describes dependence of static dielectric constant on resistivity of phosphorus 
+doped silicon at room temperature is proposed.  
+2 
+ICDSDC model 
+Here we consider phosphorus - doped silicon in the range ND = 1017 cm-3 to  
+5⋅1020 cm-3 at temperature T = 300 K, with position dependent band structure. Thus, we 
+assume that NA = 0 and, for thermal equilibrium, we can write [13, 14] 
+ 
+(
+)
+(
+)
+∫
++∞
+∞
+−
+=
+E
+E
+E
+f
+E
+E
+N
+F
+n
+D
+c
+D
+d
+,
+)
+(
+),
+(
+max
+ρ
+ρ
+, 
+(5) 
+where 
+(
+)
+F
+n
+E
+E
+f
+,
+ is Fermi-Dirac function for electrons, 
+F
+E  the Fermi energy, while 
+c
+ρ  
+and 
+D
+ρ
+ are the densities of states in the conduction and donor bands, respectively.  
+In non-degenerate semiconductor conduction and valence band density of states 
+functions are parabolic with respect to energy. At high impurity concentrations (donors 
+in this case), density of states functions have “tails” extending into the band gap. Fur-
+thermore, as impurity concentrations increases, the impurity level splits into a large 
+number of close levels, eventually merging into an impurity band with the corresponding 
+density of states. Finally, due to the interactions among carriers and impurity ions, con-
+duction and valence band edges shift towards each other. As a result of these effects, the 
+band structure in heavily doped semiconductor is position dependent and the band gap 
+narrows with increasing impurity concentration. 
+Expressions that describe non-parabolic conduction and valance band density of 
+states are given by [14]: 
+ 
+(
+)
+⎟⎟
+⎠
+⎞
+⎜⎜
+⎝
+⎛
+−
+⋅
+=
+∗
+CV
+c
+CV
+n
+c
+E
+E
+y
+h
+m
+E
+σ
+σ
+π
+ρ
+3
+2
+/
+3
+2
+4
+)
+(
+ 
+(6) 
+and 
+ 
+(
+)
+⎟⎟
+⎠
+⎞
+⎜⎜
+⎝
+⎛
+−
+⋅
+=
+∗
+CV
+v
+CV
+p
+v
+E
+E
+y
+h
+m
+E
+σ
+σ
+π
+ρ
+3
+2
+/
+3
+2
+4
+)
+(
+, 
+(7) 
+respectively, with y(x) given as 
+ 
+(
+)
+∫
+∞
+−
+−
+−
+=
+x
+u
+u
+u
+x
+x
+y
+d
+exp
+1
+)
+(
+2
+π
+. 
+(8) 
+Standard deviation 
+CV
+σ
+, in equations (6) and (7), is given by [14] 
+ 
+(
+)
+⎟⎟
+⎠
+⎞
+⎜⎜
+⎝
+⎛−
+⋅
++
+=
+λ
+π
+λ
+ε
+ε
+σ
+2
+exp
+4
+0
+2
+s
+A
+D
+s
+CV
+a
+N
+N
+q
+, 
+(9) 
+where λ  is screening length and 
+sa  silicon lattice constant. 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 4 ---
+Stojan Ristić, Aneta Prijić, Zoran Prijić 
+ 
+240
+The donor and acceptor band density of states functions, 
+D
+ρ  and 
+A
+ρ  respectively, 
+are given by [14]: 
+ 
+(
+)
+⎟
+⎟
+⎠
+⎞
+⎜
+⎜
+⎝
+⎛
+−
+−
+⋅
+=
+2
+2
+,
+,
+,
+exp
+2
+)
+(
+DA
+A
+D
+DA
+A
+D
+A
+D
+E
+E
+N
+E
+σ
+σ
+π
+ρ
+, 
+(10) 
+where 
+ 
+(
+)
+⎟⎟
+⎟
+⎠
+⎞
+⎜⎜
+⎜
+⎝
+⎛
+⋅
+⋅
+⋅
+−
+⋅
+⋅
+⋅
++
+=
+3
+0
+2
+3206
+.
+11
+1
+exp
+0344
+.1
+4
+λ
+π
+π
+λ
+ε
+ε
+σ
+D
+A
+D
+s
+DA
+N
+N
+N
+q
+. 
+(11) 
+The total conduction and valence band density of states can be found as 
+(
+))
+(
+),
+(
+max
+)
+(
+E
+E
+E
+D
+c
+e
+ρ
+ρ
+ρ
+=
+ and  
+(
+))
+(
+),
+(
+max
+)
+(
+E
+E
+E
+A
+v
+h
+ρ
+ρ
+ρ
+=
+. 
+Both 
+)
+(E
+c
+ρ
+and 
+)
+(E
+D
+ρ
+ are functions of the screening length λ : 
+ 
+ion
+D
+F
+o
+F
+o
+s
+kT
+N
+E
+p
+E
+n
+q
++
++
+∂
+∂
++
+∂
+∂
+=
+0
+1
+ε
+ε
+λ
+, 
+(12) 
+where 
+ion
+T
+= 9000 K [15], 
+0
+ε , 
+o
+n  and 
+o
+p  are permittivity of free space, electron and 
+hole concentration in thermal equilibrium, respectively.  
+Equation (5) is usually solved for the Fermi level 
+F
+E by assuming total ionization 
+of impurities at room temperature (i.e. 
++
+=
+=
+D
+D
+o
+N
+N
+n
+) and 
+s
+ε = 
+const
+ε
+ = 11.7 [13, 15]. In 
+that case the screening length can be considered as a function of the impurity concentra-
+tion (curve (a) in Fig. 1) [14]. However, it should be pointed out here that both 
+)
+(E
+c
+ρ
+and 
+)
+(E
+D
+ρ
+ in (5) are affected by ICDSDC due to the incomplete activation of 
+impurity atoms. Hence, for the case when the static dielectric constant is a function of 
+the concentration of non-ionized impurities N, (5) can be rewritten as 
+ 
+(
+)
+(
+)
+∫
++∞
+∞
+−
+=
+E
+E
+E
+f
+N
+E
+N
+E
+N
+F
+n
+s
+D
+s
+c
+D
+d
+,
+))
+(
+,
+(
+)),
+(
+,
+(
+max
+ε
+ρ
+ε
+ρ
+. 
+(13) 
+Since, up to our knowledge, there is a lack of experimental data for ICDSDC at 
+room temperature we assume that (2) can be used at T = 300 K with appropriate concen-
+tration of non-ionized impurities. Using (3) with A = 1.907⋅10-20 cm3 and B = 4.698⋅10-7 cm 
+[5] we can rearrange (2) with 
+const
+ε
+= 11.7 as 
+ 
+N
+N
+N
+N
+s
+18
+3
+/
+1
+5
+16
+10
+283
+.3
+10
+9469
+.4
+3.
+105
+10
+5.1
+7.
+11
+)
+(
+−
+−
+−
+⋅
+−
+⋅
+−
+⋅
++
+=
+ε
+, 
+(14) 
+with N being in cm-3. Note that (14) is a substantial part of (13). 
+Obviously, there are two dependent variables (N and EF) in (13) which implies a 
+family of λ(ND) dependencies. In order to find a physically valid solution, we employ the 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 5 ---
+Dependence of Static Dielectric Constant of ... 
+ 
+241
+following two constraints on λ(ND). The first constraint is that in the whole range of 
+impurity concentrations considered the condition 
+ 
+sa
+>
+λ
+, 
+(15) 
+is fulfilled. Namely, the static dielectric constant, as a macroscopic quantity, makes 
+sense as long as the screening length stays larger than the lattice constant [16]. It is 
+noteworthy that by using 
+=
+=
+const
+s
+ε
+ε
+11.7 in (12) for impurity concentrations over  
+1020 cm-3 the screening length becomes less than the lattice constant, as can be seen from 
+curve (a) in Fig. 1. 
+The second constraint is that the screening length is assumed to be a monotonically 
+decreasing function, that is 
+ 
+0
+d
+d
+<
+D
+N
+λ
+, 
+(16) 
+in order to avoid any possibility of the polarization catastrophe for real impurity concen-
+trations (which is obviously the case when (4) is used, as shown by curve (c) in Fig.1). 
+ND (cm-3)
+1017
+1018
+1019
+1020
+1021
+λ (cm)
+10-8
+10-7
+10-6
+10-5
+(a)
+(b)
+(c)
+as
+ 
+Fig. 1 - Screening length vs. impurity concentration in silicon at T = 300 K:  
+(a) 
+s
+ε = 
+const
+ε
+= 11.7, (b) 
+)
+(
+D
+s
+s
+N
+ε
+ε
+=
+ calculated using (14),  
+(c) 
+)
+(
+D
+s
+s
+N
+ε
+ε
+=
+ calculated  using (4); as is the silicon lattice constant. 
+Expression (13), along with (15) and (16), can be numerically solved by a self-con-
+sistent procedure as a constrained problem. The solution of (13) which fulfils (15) and 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 6 ---
+Stojan Ristić, Aneta Prijić, Zoran Prijić 
+ 
+242
+(16) is shown by curve (b) in Fig. 1. It also gives the concentration of non-ionized 
+impurities. Ratio of the concentration of non-ionized impurities to the impurity concen-
+tration versus impurity concentration is shown in Fig. 2. It is noteworthy that, although 
+the percentage of non-ionized impurities at higher impurity concentrations is relatively 
+small, their concentration is high enough to affect the static dielectric constant behavior.  
+ 
+Fig. 2 - Ratio of the concentration of non-ionized impurities to  
+the  impurity concentration vs. impurity concentration in silicon at T = 300 K. 
+By substituting N shown in Fig. 2 into (14) we obtain the dependence of the static 
+dielectric constant on impurity concentration which is shown in Fig. 3, along with that 
+obtained by using (4). Note that our results also show the general trend of the static di-
+electric constant to increase but with a much smaller magnitude. Moreover, the occur-
+rence of the polarization catastrophe is avoided for all impurity concentrations of practi-
+cal interest. For practical calculation purposes the ICDSDC effect for phosphorus can be 
+approximated from curve (b) in Fig. 3 as follows: 
+ 
+(
+)
+D
+D
+D
+s
+N
+N
+N
+21
+19
+10
+172
+.1
+1
+10
+635
+.1
+688
+.
+11
+−
+−
+⋅
++
+⋅
++
+=
+ε
+, 
+(17) 
+with 
+D
+N  in cm-3. 
+Assuming that the resistivity ρ (Ωcm) of phosphorus doped silicon is predomi-
+nantly affected by electrons as majority carriers, it can be calculated by:  
+ 
+D
+n N
+qµ
+ρ
+1
+≅
+, 
+(18) 
+where 
+n
+µ (cm2/Vs) is the drift mobility of electrons.  
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 7 ---
+Dependence of Static Dielectric Constant of ... 
+ 
+243
+ND (cm-3)
+1017
+1018
+1019
+1020
+1021
+εs (ND)
+10
+20
+30
+40
+50
+60
+70
+80
+(a)
+(b)
+ 
+Fig. 3 - Static dielectric constant vs. impurity concentration in  
+silicon at T = 300 K: (a) calculated from (4); (b) calculated from (7). 
+In our calculations we have used mobility model which takes into account lattice 
+and ionized impurity scattering, while deviation from ohmic-law field mobility is found 
+to be neglectable. With these assumptions mobility model for electrons 
+n
+µ (cm2/Vs) can 
+be expressed as [17]: 
+ 
+72
+.0
+17
+10
+12
+.1
+1
+1350
+80
+⎟⎟
+⎠
+⎞
+⎜⎜
+⎝
+⎛
+⋅
++
++
+=
+D
+n
+N
+µ
+, 
+(19) 
+with 
+D
+N  in cm-3. 
+From (17), (18) and (19) we obtain the dependence of the resistivity ρ  in Ωcm on 
+the static dielectric constant (solid line in Fig. 4): 
+ 
+(
+)
+s
+s
+s
+ε
+ε
+ε
+ε
+ρ
+172
+.1
+5.
+163
+688
+.
+11
+)
+172
+.1
+5.
+163
+(
+)
+688
+.
+11
+(
+700
+1
+1350
+80
+10
+25
+.6
+72
+.0
+3
+−
+−
+⎟⎟
+⎠
+⎞
+⎜⎜
+⎝
+⎛
+−
+−
++
++
+⋅
+=
+−
+. 
+(20) 
+For practical calculation of the dependence of static dielectric constant on the resis-
+tivity expression (20) can be approximated as follows (dashed line in Fig. 4): 
+ 
+ρ
+ρ
+ρ
+ε
++
+⋅
++
+=
+−5
+10
+15
+.9
+6.
+11
+0125
+,0
+)
+(
+, 
+(21) 
+with ρ  in Ωcm. 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 8 ---
+Stojan Ristić, Aneta Prijić, Zoran Prijić 
+ 
+244
+ρ (Ωcm)
+0.0001
+0.001
+0.01
+0.1
+εs(ρ)
+10
+20
+30
+40
+50
+60
+70
+80
+ 
+Fig. 4 - Static dielectric constant of silicon vs. resistivity at T = 300 K:  
+solid line − calculated from (20); dashed line − calculated from (21). 
+ 
+Fig. 5 - Standard deviations for conduction and valence band and donor and acceptor band vs. 
+impurity concentration in phosphorus doped silicon. 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 9 ---
+Dependence of Static Dielectric Constant of ... 
+ 
+245
+1015
+1016
+1017
+1018
+1019
+1020
+1021
+1022
+1023
+1017
+1018
+1019
+1020
+1021
+-0.3
+-0.2
+-0.1
+0.0
+0.1
+0.2
+ρe  (cm
+-3/eV)
+ND (cm
+-3)
+E-EC0 (eV)
+     
+1015
+1016
+1017
+1018
+1019
+1020
+1021
+1022
+1023
+1017
+1018
+1019
+1020
+1021
+-0.3
+-0.2
+-0.1
+0.0
+0.1
+0.2
+ρe (cm-3/eV)
+ND (cm-3)
+E-EC0 (eV)
+ 
+(a) 
+ 
+ 
+ 
+ 
+(b) 
+Fig. 6 - Total conduction band density of states vs. energy in phosphorus doped silicon  
+(a) 
+.
+s
+const
+ε =
+; (b) 
+(
+)
+s
+s
+D
+N
+ε
+ε
+=
+. 
+1015
+1016
+1017
+1018
+1019
+1020
+1021
+1022
+1017
+1018
+1019
+1020
+1021
+-0.3
+-0.2
+-0.1
+0.0
+0.1
+0.2
+ρh  (cm
+-3/eV)
+ND (cm
+-3)
+EV0-E (eV)
+     
+1015
+1016
+1017
+1018
+1019
+1020
+1021
+1022
+1017
+1018
+1019
+1020
+1021
+-0.3
+-0.2
+-0.1
+0.0
+0.1
+0.2
+ρh (cm-3/eV)
+ND (cm-3)
+EV0-E (eV)
+ 
+(a) 
+ 
+ 
+ 
+ 
+(b) 
+Fig. 7 - Total valence band density of states vs. energy in phosphorus doped silicon (a) 
+.
+s
+const
+ε =
+; (b) 
+(
+)
+s
+s
+D
+N
+ε
+ε
+=
+. 
+3 
+Impact of ICDSDC on Density of States Functions 
+Values of static dielectric constant that differ from 
+const
+ε
+ = 11.7 at high impurity 
+concentrations (Fig. 3.) i.e. at low resistivity of silicon (Fig. 4.) have impact on various 
+semiconductor characteristic variables. For example, calculated standard deviations 
+CV
+σ
+ 
+- equation (9) and 
+DA
+σ
+- equation (11) are shown in Fig.5 for both impurity independent 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 10 ---
+Stojan Ristić, Aneta Prijić, Zoran Prijić 
+ 
+246
+and impurity dependent static dielectric constant. The difference between these two 
+cases can be easily observed and it implicates the discrepancies between total conduction 
+and valence band density of states functions, which are depicted in Fig.6 and Fig.7, re-
+spectively. 
+4 
+Conclusion 
+The well-known effect of the impurity concentration dependent static dielectric 
+constant (ICDSDC) in silicon has been so far analyzed at low temperatures [1, 2, 3, 5] 
+while its existence at room temperature was only a matter of qualitative judgment [6]. A 
+way to obtain a reasonable quantitative estimation for ICDSDC at room temperature is 
+suggested in this paper. Moreover, a framework for the theoretical explanation of density 
+of states in heavily doped silicon is provided. 
+It is demonstrated that in heavily doped silicon the concentration of non-ionized 
+impurities at room temperature, although small in comparison to the impurity concentra-
+tion, is high enough to govern the behavior of static dielectric constant. The concentra-
+tion of non-ionized impurities at room temperature is numerically calculated under con-
+straints related to the screening length. The proposed constraints are established in such a 
+way to retain the macroscopic nature of the static dielectric constant and to avoid the 
+polarization catastrophe in the range of real impurity concentrations. In this procedure, 
+the existing relation for ICDSDC for phosphorus doped silicon at low temperatures [5], 
+is utilized and recalculated taking into account non-ionized impurities at room tempera-
+ture. As a result, a compact expression for the dependence of static dielectric constant on 
+the resistivity of silicon at room temperature is given. 
+5 
+References 
+[1] G. W. Castellan, F. Seitz: On the Energy States of Impurities in Silicon, in Semiconducting 
+Materials, Butterworths, London, 1951. 
+[2] J. Bethin, T. G. Castner, N. K. Lee: Polarizabilities of Shallow Donors in Silicon, Solid State 
+Communications, Vol. 14, 1974, pp.1321 - 1324. 
+[3] T. Castner: The Dielectric Anomaly as the Insulator-Metal Transition is Approached from the 
+Insulating Side, Philosophical Magazine B, Vol. 42, 1980, pp. 873 - 893. 
+[4] K. W. Teng. S. S. Li: Theoretical Calculations of Debye Length, Built-In Potential and 
+Depletion Layer Width versus Dopant Density in Heavily Doped p-n Junction Diode, Solid-
+State Electronics, Vol. 28, 1985, pp. 277 - 285. 
+[5] S. Dhar, A. H. Marshak: Static Dielectric Constant of Heavily Doped Semiconductors, Solid-
+State Electronics, Vol. 28, 1985, pp. 763 - 766. 
+[6] H. M. Andrews, A. H. Marshak, R. Shrivastava: The Effects of Position-dependent Dielectric 
+Constant on the Electric Field and Charge Density in a p-n Junction, J. Appl. Phys., Vol. 52, 
+1981, pp. 6783 - 6787. 
+[7] T. S Castner, N. K. Lee, G. S. Cielozyk, G. L. Salinger: Dielectric Anomaly and the Metal-
+Insulator Transition in n-Type Silicon, Physical Review Letters, Vol. 34, 1975, pp. 1627 - 
+1630. 
+ 
+ 
+
+
+--- FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 11 ---
+Dependence of Static Dielectric Constant of ... 
+ 
+247
+[8] P. L. Hugon, A. Ghazali: Insulating Side of the Metal-Insulator Transition in Doped Semicon-
+ductors and the Dielectric Constant Enhancement, Physical Review B, Vol. 42, 1976, pp. 602 
+- 605. 
+[9] M. Takeshima: Unified Treatment of Dielectric Enhancement and Conduction-electron 
+Screening in the Mott Transition in Semiconductors, Physical Review B, Vol. 17,  1978, pp. 
+3996 - 4003. 
+[10] H. M. Andrews, A. H. Marshak, R. Shrivastava: The Effects of Position-dependent Dielectric 
+Constant on the Electric Field and Charge Density in a p-n Junction, J. Appl. Phys., Vol. 52, 
+1981, pp. 6783 - 6787. 
+[11] K. W. Teng. S. S. Li: Theoretical Calculations of Debye Lenght, Built-In Potential and 
+Depletion Layer Width versus Dopant Density in Heavily Doped p-n Junction Diode, Solid-
+State Electronics, Vol. 28, 1985, pp. 277 - 285. 
+[12] W. Kuzmicz: Ionization of Impurities in Silicon, Vol. 29, 1986, pp. 1223 - 1227. 
+[13] R. J. Van Overstraeten, H. J. De Man, R. P. Mertens: Transport Equations in Heavy Doped 
+Silicon, IEEE Trans. on Electron Devices, Vol. ED-20, 1973,  pp. 290 - 298. 
+[14] S. Selberherr: Analysis and Simulation of Semiconductor Devices, Springer-Verlag, Wien, 
+1984. 
+[15] M. Mock: On Heavy Doping Effects and the Injection Efficiency of Silicon Transistors, 
+Solid-State Electronics, Vol. 17, 1974, pp. 819 - 824. 
+[16] B. I. Sklowskiy, A. L. Efros: Electrical Properties of Doped Semiconductors, Nauka, 
+Moskow, 1987. 
+[17] "Minimos 6.0", User’s Guide, Tehnical University Wien, Wien, 1994.

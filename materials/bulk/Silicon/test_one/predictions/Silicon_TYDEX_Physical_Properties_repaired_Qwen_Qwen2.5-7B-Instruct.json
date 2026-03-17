@@ -1,0 +1,125 @@
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+    "extraction_model": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 1.14,
+      "Eg_units": "eV",
+      "Eg_temperature": "300 K",
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "youngs_modulus",
+      "E_value": 18900000000.0,
+      "E_units": "Pa",
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": 7,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 159,
+      "kappa_units": "W/(m x K)",
+      "kappa_temperature": "27°C",
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 712,
+      "Cp_units": "J/(kg x K)",
+      "Cp_temperature": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": 2.55e-06,
+      "alpha_units": "1/K",
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": 2.329,
+      "density_units": "g/cm3",
+      "density_type": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 1412,
+      "Tm_units": "°C",
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": 11.67,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 3.416,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}

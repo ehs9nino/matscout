@@ -1,0 +1,1381 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Silicon
+2. Extract information ONLY for Silicon
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "electronics-08-00886.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Silicon, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Silicon
+
+PAPER_FILENAME:
+electronics-08-00886.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: electronics-08-00886.pdf | PAGE 1 ---
+electronics
+Article
+Permittivity of Undoped Silicon in the Millimeter
+Wave Range
+Xiaofan Yang 1, Xiaoming Liu 2,3,*
+, Shuo Yu 2, Lu Gan 2,3, Jun Zhou 4,* and Yonghu Zeng 1
+1
+State Key Laboratory of Complex Electromagnetic Environment Eﬀects on Electronics and Information
+System, Luoyang 471003, China
+2
+School of Physics and Electronic Information, Anhui Normal University, Wuhu 241002, China
+3
+Anhui Provincial Engineering Laboratory on Information Fusion and Control of Intelligent Robot,
+Wuhu 241002, China
+4
+Terahertz Research Centre, School of Electronic Science and Engineering, University of Electronic Science
+and Technology of China, Chengdu 610054, China
+*
+Correspondence: xiaoming.liu@ahnu.edu.cn (X.L.); zhoujun123@uestc.edu.cn (J.Z.)
+Received: 18 July 2019; Accepted: 8 August 2019; Published: 10 August 2019
+
+
+Abstract: With the rapid development of millimeter wave technology, it is a fundamental requirement
+to understand the permittivity of materials in this frequency range. This paper describes the dielectric
+measurement of undoped silicon in the E-band (60–90 GHz) using a free-space quasi-optical system.
+This system is capable of creating local plane wave, which is desirable for dielectric measurement in
+the millimeter wave range. Details of the design and performance of the quasi-optical system are
+presented. The principle of dielectric measurement and retrieval process are described incorporating
+the theories of wave propagation and scattering parameters. Measured results of a sheet of undoped
+silicon are in agreement with the published results in the literature, within a discrepancy of 1%. It is
+also observed that silicon has a small temperature coeﬃcient for permittivity. This work is helpful
+for understanding the dielectric property of silicon in the millimeter wave range. The method is
+applicable to other electronic materials as well as liquid samples.
+Keywords: millimeter wave; quasi-optics; free space method; undoped silicon; permittivity;
+temperature
+1. Introduction
+Dielectric permittivity plays a fundamental role in describing the interaction of electromagnetic
+waves with matter. The boundary conditions, wave propagation in matter, and wave reﬂection/
+transmission on interfaces all involve this parameter. In practical applications, the processes of
+link budget (wave attenuation), channel characterization (wave dispersion), and multi-path eﬀect
+(reﬂection/transmission) are representative examples of wave interaction with media [1]. Understanding
+these phenomena is a fundamental requirement in communication system design.
+With the rising of millimeter wave technology, for example, 5G communication [2], millimeter
+wave radar and sensing [3], accurate characterization of electronic materials for these applications is of
+fundamental signiﬁcance. Although the dielectric properties have been widely investigated in the
+microwave range or below, the work in the millimeter wave range is much less thorough. The reason
+is that it has been a long period that the operation frequency of communication systems has been
+limited to the low frequency range [4]. However, problems such as frequency shift and increased
+insertion loss are often observed in the millimeter wave circuit design due to inaccurate permittivity [5].
+In view of these facts, it is necessary to investigate the dielectric property of materials in the millimeter
+wave range. Particularly, we restricted our study in the E-band (60–90 GHz), mainly due to the fact
+Electronics 2019, 8, 886; doi:10.3390/electronics8080886
+www.mdpi.com/journal/electronics
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 2 ---
+Electronics 2019, 8, 886
+2 of 12
+that many applications fall in the range, such as the planned unlicensed 64–71 GHz band for 5G
+communication in the USA [6] and 77 GHz vehicle radar [7]. In addition, we selected silicon as the
+representative materials for measurement since it is one of the most important semiconductor materials
+in electronic systems.
+There are many publications focused on the complex permittivity of silicon [8–17]. Reference [8]
+used a capacitive method, which was suitable for measurement in low frequency range. Reference [9]
+investigated the n-type silicon at 107.3 GHz using a non-focusing free-space system. Afsar and
+his colleagues [10,11] measured several semiconductor samples using dispersive Fourier transform
+spectroscopy (DFTS) and presented data over 100–450 GHz [10,11]. It was found that the permittivity
+slightly increased with frequency from 100 to 180 GHz and then decreased with frequency. In contrast,
+the loss tangent decreased with the frequency monotonically. However, for silicon of resistivity
+11,000 Ω·cm, the loss tangent increases with frequency (see Figure 3 in Reference [11]). The Fabry–Perot
+resonator was also utilized for silicon characterization over the frequency range of 30–300 GHz [12].
+Additionally, it was found that the permittivity had a slight tendency of linear decreasing over the
+frequency range. An extensive investigation was conducted by Krupka and his colleagues [12–16].
+These measurements used resonator techniques at various frequency ranges below 50 GHz. It was
+demonstrated that the loss tangent decreased with increasing frequency, and in most cases on the order
+of 10−4. Temperature eﬀects were also systematically investigated over the range of 10–370 K. The real
+part showed very stable properties over the investigated frequency and temperature ranges, in the
+worst case in the range of 11.46–11.71. These ﬁndings provide valuable reference to the permittivity
+of silicon.
+In these studies the E-band is covered in [12], where it was stated that the refractive index decreased
+linearly with frequency. Although it is in a small magnitude, such a statement is slightly diﬀerent
+from other publications. Considering that many applications have been developed in the E-band, it is
+best to conduct the measurement in this band. In consideration of these facts, this paper introduces
+a broadband method for dielectric measurement on semiconductor materials, with measurement
+conducted on undoped silicon. A detailed description on the condition of creating quasi-plane wave
+is given. Plane wave is very desirable in free space measurement. The retrieval of the permittivity
+incorporates the theories of wave propagation and scattering parameters. Temperature dependent
+characteristics are examined at 20, 25, and 30 ◦C.
+The remaining parts are organized as follows: Section 2 is devoted to a general description on the
+permittivity and measurement techniques; Section 3 describes the method generating a quasi-plane
+wave; Section 4 is the retrieval method and Section 5 is the measurement results; the last part Section 6
+concludes this work.
+2. Permittivity and Measurement Techniques
+Dielectric permittivity is a macroscopic description of many microscopic processes, such as
+dipole relaxation, lattice vibration, and electronic polarization. These processes take eﬀect at diﬀerent
+characteristic frequency ranges, as illustrated in Figure 1.
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 3 ---
+Electronics 2019, 8, 886
+3 of 12
+106
+109
+1012
+1015
+(Hz)
+103
+Ions effect
+Polar molecules
+( )
+rε
+ω
+′
+( )
+rε
+ω
+Lattice
+Electronic 
+Polarization
+Microwave   Terahertz   Visible and purple
+( )
+rε
+ω
+′′
+No ions effect
+Figure 1. An illustration of frequency dependent dielectric eﬀect.
+The permittivity is actually a complex quantity. The imaginary part is due to dielectric loss.
+One representative mechanism of loss is the dipole relaxation [1]. When a dipole tries to follow the
+alternating electric ﬁeld, friction between dipoles would cause loss of energy. Other mechanisms
+include conductive loss and lattice loss. These mechanisms can be incorporated into a single parameter
+the complex permittivity
+εr = ε′r −jε′′ r,
+(1)
+where the real part is the relative permittivity and the imaginary part is referred to as the loss factor.
+Since these mechanisms fall in diﬀerent frequency ranges, the permittivity exhibits a dependency
+on frequency
+εr(ω) = ε′r(ω) −jε′′ r(ω).
+(2)
+Referring back to Figure 1, it has to be noted that the ticks on the axes are not to exact scale, only
+for illustrative purposes.
+Methods of dielectric measurement shall vary with frequency due to the frequency dependent and
+electrical size eﬀects. Several methods can be used for dielectric measurement in the millimeter wave
+range, such as resonator method, transmission line method, and free space method [18]. The resonator
+technique is an eﬃcient way for low-loss single frequency measurement. The transmission line method
+imposes considerable challenge on sample preparation with the increase of frequency. Therefore, the
+free space system is more preferred for measurement spanning over a whole frequency band.
+Free space measurement requires ideally a plane wave system. However, plane wave is merely an
+ideal model that can be approximated using the far ﬁeld of an antenna, but the far ﬁeld would require a
+space too large to use. Alternatively, we used a quasi-optical (QO) system to create a quasi-plane wave
+for dielectric measurement. The QO technique is particularly suitable for millimeter wave system due
+to its low-loss and wideband nature. It is also possible for multi-polarization measurement. In addition,
+the size of a QO system is controllable.
+3. Generating Quasi-Plan Wave
+The QO technique was originally developed for radio astronomy for low-loss and wideband
+receivers [19]. Transferring the QO technique to dielectric measurement is a good attempt. The QO
+theory is based on Gaussian beam description of an electromagnetic wave. The propagation and
+refocusing of a Gaussian beam are illustrated in Figure 2. A Gaussian beam can be described using [20]
+E(r, z) = w
+w0
+exp
+ 
+−r2
+w2 −jkz −jπr2
+λR + jφ0
+!
+,
+(3)
+where w0 is the beam waist located at z = 0, w is the beam radius, R is the radius of curvature and φ0 is
+the phase shift. These parameters can be written as
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 4 ---
+Electronics 2019, 8, 886
+4 of 12
+R = z + 1
+z
+
+
+πw2
+0
+λ
+
+,
+(4)
+w = w0
+
+1 +
+
+
+λz
+πw2
+0
+
+
+2
+
+0.5
+,
+(5)
+tan φ0 = λz
+πw2
+0
+.
+(6)
+It is seen from Equation (4) that the radius of curvature of the wave front is inﬁnite at the beam
+waist. This is a property of plane wave. However, as the beam propagates, the size of the beam
+increases with the propagation distance due to the diﬀraction eﬀect of the electromagnetic wave,
+gradually forming a spherical wave front. Therefore, a focusing unit has to be used to refocus the beam
+to a beam waist. The beam transformation by a focusing unit can be analyzed using the ABCD matrix.
+ 
+Beam waist
+Focusing Unit
+Focusing Unit
+Beam waist
+Beam waist
+Gaussian beam profile
+2
+0
+1
+w
+R
+z
+z
+π
+λ
+
+
+=
++
+
+
+
+
+0.5
+2
+0
+2
+0
+1
+z
+w
+w
+w
+λ
+π
+
+
+
+
+=
++
+
+
+
+
+
+
+
+
+
+Wave front
+2
+2
+0
+2
+0
+j
+( , )
+exp
+j
+j
+w
+r
+r
+E r z
+kz
+w
+w
+R
+π
+φ
+λ
+
+
+−
+=
+−
+−
++
+
+
+
+
+Gaussian beam:
+Radius of 
+wave front:
+Beam 
+radius:
+0 in
+w
+0 out
+w
+0 mid
+w
+f1
+f2
+in
+d
+out_mid
+d
+in_mid
+d
+out
+d
+d
+Figure 2. The propagation of a Gaussian beam through free space and the refocusing eﬀect by
+focusing units.
+In a general case, the transform by a focusing unit of focal length f can be calculated by
+
+dout
+f
+= 1 +
+din/ f−1
+(din/ f−1)2+z2c/ f 2
+w0 out =
+w0 in
+[(din/ f−1)2+z2c/ f 2]
+0.5
+,
+(7)
+where din, dout, w0 in, and w0 out are the input distance, output distance, input beam waist, and output
+beam waist, respectively. Additionally, zc is the confocal distance
+zc =
+πw2
+0 in
+λ
+.
+(8)
+It is seen that given din = f, the output distance dout is always f, independent of the working
+frequency. Such a feature enables broadband operation.
+For a special case, if two identical focusing units are used and placed 2f apart, i.e., f1 = f2 = f
+and d1 + d2 = 2f (see Figure 2), the output beam waist will be the same as the input beam waist
+w0 out = w0 in. Therefore, the transmitting and receiving horns can be fabricated to be the same. Such a
+special case gives one a symmetrical structure and is referred to as Gaussian telescope. The system in
+this paper is in the form of Gaussian telescope.
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 5 ---
+Electronics 2019, 8, 886
+5 of 12
+For a free space system, low cross polarization, low transmission loss, low reﬂection, and good
+bandwidth are preferred. To meet these requirements, metallic reﬂectors can be used as focusing units.
+Although a dielectric lens can also be used for focusing, the inherent reﬂection loss and dielectric loss as
+well as its narrower bandwidth make it less preferred. To obtain low cross polarization, a high-quality
+horn antenna is always plausible. Corrugated horns are good candidates to the transmitting/receiving
+units since good bandwidth and polarization purity can be achieved [21]. In addition, the system has
+to be capable of creating a local plane wave with acceptable transverse size. Additionally, the ﬁeld
+should be close enough to a plane wave over a longitudinal distance to ensure that thick samples can
+also be measured. Such requirements may demand the reﬂector to be a paraboloidal surface. However,
+the ellipsoidal surface is more common in a QO system [20].
+Considering these requirements, the following parameters were used for the system design (see
+Table 1). Parameters R1, R2, and θ are illustrated in Figure 3a, and f is the equivalent focal length of M1
+and M2
+f =
+R1R2
+R1 + R2
+.
+(9)
+Table 1. Key parameters for the Quasi-Optical System, Frequency 90 GHz.
+Parameters
+w
+R1
+R2
+θ
+f
+Tx-Horn
+8.25
+-
+-
+-
+-
+M1
+33.19
+500
+500
+45
+250
+Sample
+32.15
+-
+-
+-
+-
+M2
+33.19
+500
+500
+45
+250
+Rx-Horn
+8.25
+-
+-
+-
+-
+ 
+ 
+(a) 
+(b)
+0 8.25
+w =
+z
+w
+0 8.25
+w =
+0 mid 32.15
+w
+=
+33.19
+w=
+250
+z=
+500
+z=
+750
+z=
+1000
+z=
+33.19
+w=
+M1
+M2
+Figure 3. The photograph of the quasi-optical system for dielectric measurement. (a) The photograph,
+(b) the beam waist as beam propagation.
+The parameter w is the beam radius along propagation, as indicated in Figure 3b.
+The fabricated system is shown in Figure 3a, and the beam radius (solid curves) and wave front
+(dashed curves) are plotted in Figure 3b. The beam radius at the location of M1/M2 is 33.19 mm, which
+requires the reﬂector to be 132.76 mm (4w criterion) in length. To accommodate lower frequency of the
+E-band, the size of the reﬂector is fabricated to be 200 mm. At the location of the sample, the beam
+radius is 32.15 mm, which requires the reﬂector to be 128.60 mm in length. Again, the length of the
+sample would be suggested to be 200 mm for low frequency consideration.
+The dashed lines in Figure 3b are calculated wave fronts using a computer program based on
+Equation (5). Noticeably, the wave front between M1 and M2 is very close to a plane wave. This is a
+very good property for dielectric measurement since phase error will be minimized. It is calculated
+that the phase diﬀerence between the edge of the reﬂector to that of the on-axis phase is only within
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 6 ---
+Electronics 2019, 8, 886
+6 of 12
+10◦. The extenders are VDI VNAX standard, working at waveguide band WR-12, corresponding to
+60–90 GHz. The horns are corrugated ones launching Gaussian beams. The Gaussianities of the horns
+are obtained by calculating the power coupling between an ideal Gaussian beam and the measured
+results, giving 98.5%.
+4. Retrieval Model
+Since we created a quasi-plane wave, the analysis can be conducted using the plane wave
+method. Such assumption would introduce limited measurement error while signiﬁcantly reducing the
+complexity of mathematic manipulation. Reﬂection on an air-medium interface is an important part
+in electromagnetism. The reﬂection model, however, is based on an ideal case where the medium is
+inﬁnitely long. To apply the ideal model to dielectric measurement, a more precise model has to be built
+based on the ideal model. This can be simply done by introducing a second interface. The structure
+can be described by an air-interface-medium-interface-air model, as illustrated in Figure 4.
+ 
+21
+T
+L
+21 12e
+L
+T T
+γ
+−
+21e
+L
+T
+γ
+−
+12
+R
+21
+21e
+L
+T R
+γ
+−
+2
+21
+21 12e
+L
+T R T
+γ
+−
+3
+4
+21
+21 12e
+L
+T R T
+γ
+−
+2
+3
+21
+21 12e
+L
+T R T
+γ
+−
+r
+r
+,
+ε µ
+(
+)
+2
+12
+2
+2
+12
+1
+e
+1
+e
+L
+L
+R
+R
+R
+γ
+γ
+−
+−
+−
+=
+−
+(
+)
+2
+12
+2
+2
+12
+1
+e
+1
+e
+L
+L
+R
+T
+R
+γ
+γ
+−
+−
+−
+=
+−
+Interface - 1 
+Interface - 2 
+Figure 4. Multi-reﬂection model.
+The interaction of the electromagnetic wave with matter on interfaces 1 and 2 is actually the same
+as the ideal model. Diﬀerently, the reﬂected wave inside the medium will bounce forward and back.
+Additionally, these multi-reﬂection/transmission eﬀects have to be included in calculating the total
+reﬂection and transmission coeﬃcients. Using the same mathematical manipulation of [22], the total
+reﬂection and transmission coeﬃcients were found to be
+
+R = (1−e−2γL)R12
+1−R2
+12e−2γL
+T = (1−R2
+12)e−γL
+1−R2
+12e−2γL
+,
+(10)
+where the reﬂection of a plane wave on interface 1 is
+R12 = 1 −√εr
+1 + √εr
+,
+(11)
+and the wave propagation coeﬃcient is
+γ = j2π √εr/λ.
+(12)
+Such a structure is identical to a two-port microwave network, where the elements of S11, S21 are
+the reﬂection and transmission coeﬃcients of port 1, and S22, S12 are the reﬂection and transmission
+coeﬃcients of port 1, respectively. Interface 1 and interface 2 are similar to port 1 and port 2 of a
+two-port microwave network, so that the scattering parameters S11 and S21 measured using a vector
+network analyzer (VNA) can be correlated to the reﬂection and transmission coeﬃcients, respectively.
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 7 ---
+Electronics 2019, 8, 886
+7 of 12
+To correlate the transmission coeﬃcient to S21, a measurement on open air has to be conducted prior
+to sample measurement. In comparison, to correlate the reﬂection coeﬃcient to S11, a reference
+measurement of planar metallic plate has to be used. To this end, a link between the wave propagation
+in a sample and the scattering parameters measured by a vector network analyzer was established.
+In Figure 5, we present the ﬁrst few terms in comparison to the total reﬂection/transmission
+coeﬃcients to examine the wave interference at diﬀerent frequencies. It is seen that the ﬁrst two or three
+terms make up most of the reﬂection/transmission. It is also found that at 160 GHz, the ﬁrst reﬂection
+R1 has a phase of −180◦, while the second term R2 and the third term R3 are 0◦in phase. Therefore, a
+destructive interference is formed. At 80 GHz, a constructive interference is formed. Although the
+third term is out of phase with the ﬁrst term, the amplitude of R3 is 13 dB smaller than R1, therefore,
+it would not contribute too much to the interference. The constructive point of the reﬂection is the
+destructive point of transmission and vice versa.
+(a) 
+(b) 
+-30
+-20
+-10
+0
+Amplitude/dB
+Reflection
+0
+50
+100
+150
+200
+250
+-180
+-90
+0
+90
+180
+Freq/GHz
+Phase/deg
+R1
+R2
+R3
+R=ΣRn
+R1+R2+R3
+R1+R2
+-180°
+0°
+-180°
+0°
+R3
+R2
+R1
+Constructive 
+interference
+Destructive 
+interference
+-30
+-20
+-10
+0
+Amplitude/dB
+Transmission
+0
+50
+100
+150
+200
+250
+-180
+-90
+0
+90
+180
+Freq/GHz
+Phase/deg
+T1
+T2
+T3
+T1+T2
+T1+T2+T3
+T=ΣTn
+Destructive 
+interference
+Constructive 
+interference
+180°
+90°
+-90°
+T3
+T2
+T1
+Figure 5. Reﬂection/transmission of a medium having εr = 10 −j0.01. (a) Reﬂection; (b) transmission.
+Retrieve of dielectric permittivity can be fulﬁlled using Equation (10). For non-magnetic materials,
+a simple mathematic manipulation can be employed as shown in Reference [23]. The error function
+can be deﬁned as
+E(εr) = S21 −T.
+(13)
+Or using a weighted error function
+E(εr) = S21 −T + w(S11 −R).
+(14)
+These numerical techniques are available in the literature [22]. In this work, Equation (13) was
+used as the error function. A ﬂow chart of the Newton–Raphson method for numerical solving is
+shown in Figure 6.
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 8 ---
+Electronics 2019, 8, 886
+8 of 12
+ 
+Initialization
+A first guess value
+Using Newton-Raphson 
+method to calculate F(εr)
+Calculating 2×2 Jacobian 
+Matrix
+Calculating εr and F(εr)
+Convergence?
+Next εr
+Calculating J－1 ε
+Calculating the inverse of 
+Jacobian matrix J－1
+End
+No
+Yes
+Figure 6. The ﬂow chart of Newton–Raphson method solving for the permittivity.
+5. Experiment and Results
+The undoped silicon wafer was used for representative measurement. Silicon is a very common
+material in semiconductor circuits. The provided value of resistivity is 70 kΩ·cm. The diameter of the
+wafer is 300 mm and the thickness is 660 ± 10 µm. Such a size is suﬃciently large for measurement.
+Both sides of the silicon wafer were polished. Measurement was conducted at 25 ◦C. The measurement
+was ﬁrst conducted on open air. Such a measurement was to remove the background eﬀects, including
+atmospherical absorption. However, since the atmospherical absorption in the E-band is less than
+16 dB/km according to the ITU standard (ITURP.676-11-201609), the total attenuation due to air is less
+than 0.03 dB given that the path length of this system is smaller than 2 m. In addition, the reference
+measurement will introduce a phase diﬀerence of 2πLc/ f, which should be subtracted from the
+resulting phase. The corrected raw data of S21 are plotted in Figure 7. It is seen that the transmission
+response is close to a sinusoidal function. To eliminate the noise, the third and ﬁfth order polynomial
+ﬁttings were used. Using the Tailor expansion, it is found
+(
+T3( f) ≈a0 + a1 f + a2 f 2 + a3 f 3
+T5( f) ≈a0 + a1 f + a2 f 2 + a3 f 3 + a4 f 4 + a5 f 5 .
+(15)
+If the ﬁfth order polynomial ﬁtting was used, the diﬀerence to the third order is only 0.14 dB in
+the worst case, and the phase diﬀerence is only 1◦, as shown in Figure 7. The seventh order can also be
+used, but no signiﬁcant diﬀerence was observed. This is a piece of evidence that the ﬁfth order ﬁtting
+provides adequate accuracy.
+The ﬁtting data were used for permittivity retrieve. In addition, the permittivity versus the
+frequency is plotted in Figure 8. The real part is plotted in solid line, the imaginary part is plotted in
+dotted line, and the loss tangent is plotted in dash-dot line. The imaginary part is scaled by 100 and
+the loss tangent is scaled by 1000.
+It is seen that the real part of the permittivity is 11.801 at 60 GHz and gradually decreases to
+11.702 at 90 GHz for the third order ﬁtting. For the ﬁfth order ﬁtting, it is 11.755 at 60 GHz and slightly
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 9 ---
+Electronics 2019, 8, 886
+9 of 12
+changes to 11.717. The diﬀerence of the third order and ﬁfth order ﬁtting is about 0.5%. Such results are
+in line with the published data of 11.74 [12], and is slightly smaller than the provided value of 11.9 at
+1 MHz. The loss tangent of the intrinsic silicon is on the order of 10−3, showing not too much diﬀerence
+between the third and ﬁfth order ﬁtting. However, it has to be mentioned that being constrained
+by the accuracy of the free space method on the loss factor, it is one order larger than the results in
+References [14–16]. It is probably due to this reason that the tendency of loss factor with frequency
+was not exhibited.
+(a) 
+(b) 
+60
+70
+80
+90
+-5
+-4
+-3
+-2
+-1
+0
+1
+Freq-GHz
+S21 Amp-dB
+ 
+ 
+Measurement
+3rd order fitting
+5th order fitting
+60
+60.5
+-0.8
+-0.6
+ 
+ 
+89.9 89.95 90
+-4.32
+-4.3
+-4.28
+-4.26
+-4.24
+ 
+ 
+60
+70
+80
+90
+100
+120
+140
+160
+180
+200
+220
+Freq-GHz
+S21 Phase-deg
+ 
+ 
+Measurement
+3rd order fitting
+5th order fitting
+60
+60.1 60.2
+210
+211
+212
+ 
+ 
+89.6 89.8 90
+102
+104
+106
+ 
+ 
+300
+Figure 7. Raw data and ﬁtting results of S21. (a) Amplitude; (b) phase.
+ 
+60
+65
+70
+75
+80
+85
+90
+0
+2
+4
+6
+8
+10
+12
+Freq-GHz
+60
+65
+70
+75
+80
+85
+90
+11.7
+11.72
+11.74
+11.76
+11.78
+11.8
+Freq-GHz
+r
+100
+ε′′
+×
+1000
+tanδ
+×
+11.801@60GHz
+11.702@90GHz
+100×2.5×10-2
+1000×2.1×10-3
+11.755@60GHz
+11.717@60GHz
+3rd order
+5th order
+Figure 8. The permittivity in the E-band at 25 ◦C.
+To examine the uncertainty due to the magnitude and phase, we followed the error model in
+Reference [22], (see Equations (27)–(37) in Section III). The magnitude stability of the VDI modules is
+0.10 dB, and the phase stability would be 5◦. In addition, the ﬁtting model may introduce an extra
+0.10 dB magnitude error and 1◦phase error. Feeding these values into the error model would give a
+maximal uncertainty of 5%, and an average error of 3% can be expected.
+To investigate the temperature dependent nature of undoped silicon, the temperature was set to
+20, 25, and 30 ◦C. The test bench was placed in a temperature controllable room. The temperature
+around the sample was measured using a Fiber Optical Sensor (OMEGA FOB-102), with the sensitivity
+of ±0.1 ◦C. Using the same procedure and taking the ﬁfth order ﬁtting, the retrieved data are plotted in
+Figure 9. There is a tendency for the real part to decrease with frequency, though not noticeably. It is
+also found that with the increase in temperature, the real part tends to increase with the increase of
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 10 ---
+Electronics 2019, 8, 886
+10 of 12
+temperature. This is in line with the results of References [13,15], where a more broadband temperature
+range was considered. However, it has to be mentioned that the variation of the permittivity with
+frequency and temperature is very small, and the overall variation is within 11.75 ± 0.06. It implies
+that the undoped silicon has a very good temperature property, or very small temperature coeﬃcient.
+This is a very preferential property for electronic systems.
+ 
+60
+65
+70
+75
+80
+85
+90
+11.5
+11.6
+11.7
+11.8
+11.9
+12
+Freq-GHz
+@30°C
+@25°C
+@20°C
+Figure 9. The temperature dependent permittivity in the E-band using the ﬁfth ﬁtting.
+A comparison of this work and the published work is shown in Table 2. The extracted data at
+25 ◦C are plotted in comparison in Figure 10. It is noted that as the silicon samples used are from
+diﬀerent vendors, diﬀerences in resistivity may exist. However, it is seen that the measured results
+from diﬀerent groups are in the range of 11.63–11.76, showing a discrepancy of ±0.6%. The measured
+results in this work are in agreement with the results in the literature [10–14], within a discrepancy of
+1.0%. It is also seen that the variation of the permittivity of silicon is very small below 450 GHz. In
+view of this fact, the dispersion of silicon is very weak, if there is any.
+Table 2. A comparison of the measured permittivity of undoped silicon.
+Ref.
+Freq. (GHz)
+Method
+Temp.
+ε
+′
+r
+tanδ
+Remarks
+[8]
+0.03
+Capacitive method
+77 K
+11.7 ± 0.2
+-
+High-purity
+silicon
+[9]
+107.3
+Free space non-focusing
+horn system
+23 ◦C
+11–12
+< 0.4
+n-type
+silicon
+[10]
+120–400
+Dispersive Fourier
+transform spectroscopy
+27 ◦C
+11.68
+< 2 × 10−3
+Gen. Diode
+Silicon
+[11]
+140
+Dispersive Fourier
+transform spectroscopy
+25 ◦C
+11.65–11.71
+< 2 × 10−3
+-
+[12]
+30–300
+Fabry–Perot resonator
+30–300 K
+11.74–11.66
+< 2 × 10−4
+High-purity
+silicon
+[13]
+6–18
+Cylindrical dielectric
+resonator
+10–370 K
+11.46–11.715
+≈2 × 10−3
+High-purity
+silicon
+[14]
+1–15
+Split post dielectric
+resonator
+-
+11.65
+1.4 × 10−4
+High-purity
+silicon
+[15]
+1–4
+Whispering gallery mode
+resonator
+10–350 K
+11.46–11.71
+< 10−4
+High-purity
+silicon
+[16]
+20–50
+Whispering gallery mode
+resonator
+Room
+temperature
+11.627–11.653
+< 10−4
+Relative
+error: ±3%
+[17]
+9–12
+Waveguide measurement
+-
+11.4–12.0
+< 10−3
+-
+This
+work
+60–90
+Quasi-optical system
+20–30 ◦C
+11.717–11.755
+≈2.1 × 10−3
+Relative
+error: ±5%
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 11 ---
+Electronics 2019, 8, 886
+11 of 12
+ 
+0.01
+0.1
+1
+10
+100
+1000
+11.6
+11.65
+11.7
+11.75
+11.8
+Freq-GHz
+[8]
+[14]
+[10]
+[11]
+This work
+[16]
+[13]
+[12]
+25°C
+Figure 10. A comparison of the measured permittivity of silicon at diﬀerent frequency ranges.
+6. Conclusions
+The permittivity of undoped silicon was measured using a quasi-optical system. The system was
+designed to create a quasi-plane wave that was preferable for the dielectric measurement millimeter
+wave range. A multi-layer model was employed for parameter retrieval. The process takes into
+account multi-path propagation and equals the reﬂection and transmission coeﬃcients to the scattering
+parameters in a two-port network. Undoped silicon was measured at the E-band (60–90 GHz). It was
+found that the undoped silicon exhibited stable permittivity over the whole band and in the temperature
+range of 20–30 ◦C. It was found that the measurement was in agreement with the provided value and
+results in the literature. In addition, it was demonstrated that silicon has very weak dispersion below
+450 GHz.
+Author Contributions: Data curation, X.Y. and S.Y.; Investigation, X.L.; Methodology, L.G. and J.Z.; Resources,
+Y.Z.; Writing—original draft, X.L.; Writing—review and editing, X.Y., and J.Z.
+Funding: This work was supported by the National Natural Science Foundation of China, Grant Numbers:
+61871003, 61601472, 61505022, the Open Project of the State Key Laboratory of Complex Electromagnetic
+Environment Eﬀects on Electronics and Information System under the number of CEMEE2019Z0203B, and the
+Natural Science Foundation of Anhui province under the contract number of 1708085QF133.
+Conﬂicts of Interest: The authors declare no conﬂict of interest.
+References
+1.
+Sulyman, A.I.; Nassar, A.T.; Samimi, M.K.; MacCartney, G.R.; Rappaport, T.S.; Alsanie, A. Radio propagation
+path loss models for 5G cellular networks in the 28 GHZ and 38 GHZ millimeter-wave bands. IEEE Commun. Mag.
+2014, 52, 78–86. [CrossRef]
+2.
+Balanis, C.A. Advanced Engineering Electromagnetics, 2nd ed.; Wiley: New York, USA, 2012.
+3.
+Wang, Q.; Liu, S.; Chanussot, J.; Li, X. Scene classiﬁcation with recurrent attention of VHR remote sensing
+images. IEEE Trans. Geosci. Remot. 2019, 52, 1155–1167. [CrossRef]
+4.
+Staecker, P. Microwave industry outlook—Overview. IEEE Trans. Microw. Theory Tech. 2002, 50, 1034–1036.
+[CrossRef]
+5.
+Zhang, L.; Zhang, Q.; Hu, C. The inﬂuence of dielectric constant on bandwidth of U-notch microstrip patch
+antenna. In Proceedings of the 2010 IEEE International Conference on Ultra-Wideband, Nanjing, China,
+20–23 September 2010.
+6.
+FCC. Use of Spectrum Bands Above 24 GHz For Mobile Radio Services, et al. Report and Order, FCC 16-89.
+14 July 2016. Available online: https://www.federalregister.gov/documents/2016/07/14/2016-16620/open-
+commission-meeting-thursday-july-14-2016 (accessed on 1 August 2019).
+
+
+--- FILE: electronics-08-00886.pdf | PAGE 12 ---
+Electronics 2019, 8, 886
+12 of 12
+7.
+Kwon, O.-Y.; Cui, C.; Kim, J.-S.; Park, J.-H.; Song, R.; Kim, B.-S. A Compact Integration of a 77 GHz FMCW
+Radar System Using CMOS Transmitter and Receiver Adopting On-Chip Monopole Feeder. IEEE Access
+2019, 7, 6746–6757. [CrossRef]
+8.
+Dunlap, W.C., Jr.; Watters, R.L. Direct measurement of the dielectric constants of silicon and germanium.
+Phys. Rev. 1953, 92, 1396–1397.
+9.
+Kinasewitz, R.T.; Senitzky, B. Investigation of the complex permittivity of n-type silicon at millimeter
+wavelengths. J. Appl. Phys. 1983, 54, 3394. [CrossRef]
+10.
+Afsar, M.N.; Button, K.J. Precise millimeter-wave measurements of complex refractive index, complex
+dielectric permittivity and loss tangent of GaAs, Si, SiO2, Al2O3, BeO, macor, and glass. IEEE Trans. Microw.
+Theory Thic. 1983, 31, 217–223. [CrossRef]
+11.
+Afsar, M.N.; Chi, H. Millimeter wave complex refractive index, complex dielectric permittivity and loss
+tangent of extra high purity and compensated silicon. Int. J. Infrared Millim. Waves 1994, 15, 1181–1188.
+[CrossRef]
+12.
+Parshin, V.V.; Heidinger, R.; Andreev, B.A.; Gusev, A.V.; Shmagin, V.B. Silicon as an advanced window
+material for high power gyrotrons. Int. J. Infrared Millim. Waves 1995, 16, 863–877. [CrossRef]
+13.
+Krupka, J.; Breeze, J.; Centeno, A.; Alford, N.; Claussen, T.; Jensen, L. Measurements of Permittivity,
+Dielectric Loss Tangent, and Resistivity of Float-Zone Silicon at Microwave Frequencies. IEEE Trans. Microw.
+Theory Thic. 2006, 54, 3995–4001. [CrossRef]
+14.
+Krupka, J.; Kami´nski, P.; Kozłowski, R.; Surma, B.; Dierlamm, A.; Kwestarz, M. Dielectric properties of
+semi-insulating silicon at microwave frequencies. Appl. Phys. Lett. 2015, 107, 082105. [CrossRef]
+15.
+Krupka, J.; Karcz, W.; Kami´nski, P.; Jensen, L. Electrical properties of as-grown and proton-irradiated high
+purity silicon. Nucl. Instrum. Methods Phys. Res. Sect. B Beam Interact. Mater. Atoms 2016, 380, 76–83.
+[CrossRef]
+16.
+Krupka, J.; Kaminski, P.; Jensen, L. High Q-Factor Millimeter-Wave Silicon Resonators. IEEE Trans. Microw.
+Theory Tech. 2016, 64, 1–6. [CrossRef]
+17.
+Ismail, K.; Baba, N.H.; Awang, Z.; Esa, M. Microwave Characterization of Silicon Wafer Using Rectangular
+Dielectric Waveguide. In Proceedings of the 2006 International RF and Microwave Conference, Putra Jaya,
+Malaysia, 12–14 September 2006.
+18.
+Kaatze, U. Techniques for measuring the microwave dielectric properties of materials. Metrologia 2010, 47,
+S91–S113. [CrossRef]
+19.
+Cole, T. IV Quasi-Optical Techniques of Radio Astronomy. Prog. Opt. 1977, 15, 187–244.
+20.
+Goldsmith, P.F. Quasioptical Systems: Gaussian Beam Quasioptical Propagation and Applications; Wiley-IEEE
+Press: New York, NY, USA, 1998.
+21.
+McKay, J.E.; Robertson, D.A.; Speirs, P.J.; Hunter, R.I.; Wylde, R.J.; Smith, G.M. Compact corrugated feedhorns
+with high Gaussian coupling eﬃciency and -60 dB sidelobes. IEEE Trans. Antennas Propag. 2016, 64, 1.
+[CrossRef]
+22.
+Baker-Jarvis, J.; Vanzura, E.; Kissick, W. Improved technique for determining complex permittivity with the
+transmission/reﬂection method. IEEE Trans. Microw. Theory Tech. 1990, 38, 1096–1103. [CrossRef]
+23.
+Liu, X.; Chen, H.-J.; Yang, B.; Chen, X.; Parini, C.; Wen, D. Dielectric Property Measurement of Gold
+Nanoparticle Dispersions in the Millimeter Wave Range. J. Infrared Millim. Terahertz Waves 2013, 34, 140–151.
+[CrossRef]
+© 2019 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access
+article distributed under the terms and conditions of the Creative Commons Attribution
+(CC BY) license (http://creativecommons.org/licenses/by/4.0/).

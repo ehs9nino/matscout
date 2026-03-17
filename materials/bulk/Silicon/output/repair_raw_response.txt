@@ -1,0 +1,56 @@
+{
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Method": "Kramers-Kronig analysis"
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": 11.67,
+      "eps_inf_temperature": 25,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_temperature": 296.24,
+      "source": {
+        "paper": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf",
+        "doi": "10.1080/14786435908233340",
+        "year": 1959
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "temperature": 293,
+      "source": {
+        "paper": "J_Synchrotron_Radiation_Vol_21_pp_507.pdf",
+        "doi": "10.1107/S1600577514004962",
+        "year": 2014
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": 7,
+      "hardness_scale": "Mohs",
+      "hardness_units": "Mohs scale",
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_temperature": 27,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    }
+  ]
+}

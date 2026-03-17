@@ -1,0 +1,21 @@
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "heat_capacity",
+      "Cp_value": 4.796,
+      "Cp_units": "cal/g atom deg",
+      "Cp_temperature": 296.24,
+      "source": {
+        "paper": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf",
+        "doi": "10.1080/14786435908233340",
+        "year": 1959
+      }
+    }
+  ]
+}

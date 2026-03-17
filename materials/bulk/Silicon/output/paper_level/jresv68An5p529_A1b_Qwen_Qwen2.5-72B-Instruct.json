@@ -1,0 +1,21 @@
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "jresv68An5p529_A1b.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "density",
+      "density_value": 2.329002,
+      "density_units": "g/cm3",
+      "density_type": "average",
+      "source": {
+        "paper": "jresv68An5p529_A1b.pdf",
+        "doi": null,
+        "year": 1964
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "material": "Si",
+  "material_type": "bulk",
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 1.14,
+      "Eg_units": "eV",
+      "Eg_temperature": 300,
+      "gap_type": "indirect",
+      "Method": "tabulated",
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "density",
+      "density_value": 2.329,
+      "density_units": "g/cm^3",
+      "density_type": "tabulated",
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "youngs_modulus",
+      "E": 1.89e10,
+      "E_units": "Pa",
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": 7,
+      "hardness_scale": "Mohs",
+      "hardness_units": null,
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 1685,
+      "Tm_units": "K",
+      "Tm_method": "tabulated",
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_300K": 159,
+      "kappa_units": "W/(m·K)",
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 712,
+      "Cp_units": "J/(kg·K)",
+      "Cp_temperature": 300,
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": 2.55e-6,
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": { "T_min": 298, "T_max": 298 },
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "refractive_index",
+      "wavelength_um": 1.40,
+      "n": 3.4900,
+      "spectral_region": "infrared",
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": 11.67,
+      "source": { "document": "TYDEX Silicon datasheet", "page": 2 }
+    }
+  ]
+}

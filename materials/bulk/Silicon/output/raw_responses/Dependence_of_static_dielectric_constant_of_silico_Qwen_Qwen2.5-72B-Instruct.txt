@@ -1,0 +1,20 @@
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "Dependence_of_static_dielectric_constant_of_silico.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "static_permittivity",
+      "eps0": 11.7,
+      "eps0_temperature": 300,
+      "source": {
+        "paper": "Dependence_of_static_dielectric_constant_of_silico.pdf",
+        "doi": null,
+        "year": 2004
+      }
+    }
+  ]
+}

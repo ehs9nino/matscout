@@ -1,0 +1,56 @@
+{
+  "material": "Silicon",
+  "extractor": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 8,
+    "property_coverage": 0.571,
+    "complete_properties": [
+      "static_permittivity",
+      "refractive_index",
+      "dc_electrical_conductivity",
+      "density",
+      "melting_temperature",
+      "decomposition_temperature",
+      "heat_capacity",
+      "linear_thermal_expansion"
+    ],
+    "incomplete_properties": [
+      "band_gap_energy",
+      "high_frequency_permittivity",
+      "absorption_coefficient",
+      "elastic_tensor",
+      "hardness",
+      "thermal_conductivity"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "repaired": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 14,
+    "property_coverage": 1.0,
+    "complete_properties": [
+      "band_gap_energy",
+      "static_permittivity",
+      "high_frequency_permittivity",
+      "refractive_index",
+      "absorption_coefficient",
+      "dc_electrical_conductivity",
+      "density",
+      "melting_temperature",
+      "decomposition_temperature",
+      "elastic_tensor",
+      "hardness",
+      "thermal_conductivity",
+      "heat_capacity",
+      "linear_thermal_expansion"
+    ],
+    "incomplete_properties": [],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "improvement_in_complete_properties": 6,
+  "improvement_in_coverage": 0.429
+}

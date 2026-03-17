@@ -1,0 +1,2119 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Silicon
+2. Extract information ONLY for Silicon
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Silicon, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Silicon
+
+PAPER_FILENAME:
+The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 1 ---
+Philosophical Magazine
+ISSN: 0031-8086 (Print) Journal homepage: www.tandfonline.com/journals/tphm19
+The heat capacity of pure silicon and germanium
+and properties of their vibrational frequency
+spectra
+P. Flubacher, A. J. Leadbetter & J. A. Morrison
+To cite this article: P. Flubacher, A. J. Leadbetter & J. A. Morrison (1959) The heat capacity
+of pure silicon and germanium and properties of their vibrational frequency spectra,
+Philosophical Magazine, 4:39, 273-294, DOI: 10.1080/14786435908233340
+To link to this article:  https://doi.org/10.1080/14786435908233340
+Published online: 12 Oct 2010.
+Submit your article to this journal 
+Article views: 1145
+View related articles 
+Citing articles: 23 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=tphm19
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 2 ---
+273 1 
+The Heat Capacity of Pure Silicon and Germanium 
+and Properties of their Vibrational Frequency Spectrat 
+By P. FLUBACHER~, 
+A. J. LEADBETTERS 
+and J. A. MORRISON 
+Division of Pure Chemistry, National Research Council, Ottawa, Canada 
+[Received September 30, 19581 
+ABSTRACT 
+Heat capacities of pure silicon and germanium have been measured between 
+2.5' and 300'~. The estimated accuracies of the meamrements are f. 0.5 % 
+for 10' < T i  2 0 ' ~  and 
+The results for silicon were 
+anomalous in the region T < 7'11; 
+it is suggested that this behaviour resulted 
+from adsorption and desorption of exchange gas in the calorimeter vessel. 
+No anomalies were observed in the measurements on germanium; their 
+accuracy at the lowest temperatures is estimated to be 
+2 %. The results for 
+both substances are significantly different from previously published values. 
+The temperature variation of OD of both silicon and germanium below 
+about T= @ ~ / 3  
+is consistent with general harmonic theory, but at high 
+temperatures OD decreases with increasing temperature. This appears to he 
+a clearly marked anharmonic effect of a type that cannot be explained by 
+change of volume alone. The results for T < @ ~ / 3  
+are therefore extrapolated 
+to high temperatures to give a heat capacity consistent with harmonic theory 
+a t  all temperatures. From this, propertios of an effective harmonic spectrum 
+are derived; these include the low frequency expansion and a number of 
+positive and negative moments. The apparent anharmonic contribution 
+AC,=[Cv-C, 
+(harmonic)] is found for both elements to be approximately a 
+linear function of the temperature in the region between @ ~ / 3  
+and room 
+terdperature. The possible significance of this result is discussod in the light 
+of anharmonic theory. 
+The results are compared whwo possiblo with vibrational properties 
+determined from other experiments and the agreement is very satisfactory. 
+0.2 % for T > 2 0 ' ~ .  
+3 1. INTRODUCTION 
+THE diamond structure elements (diamond, silicon, germanium and grey 
+tin) present attractive features for an investigation of lattice vibrations. 
+Their lattices have a simple crystal structure and their interatomic forces 
+should not be very complex. It might be hoped therefore that appro- 
+priate models for the crystals could be devised and tested adequately 
+with Merent measured vibrational properties. A model for diamond 
+based on short-range forces has been proposed (Smith 1948) but it does 
+not seem to give thermodynamic properties in agreement with experiment 
+(Desnoyers and Morrison 1958). The same model applied to silicon and 
+Communicated by the Authors. 
+$ Nation4 Research Council Postdoctorate Fellow. 
+P.M. 
+9 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 3 ---
+274 
+P. Flubacher, A. J. Leadbetter and J. A. Morrison on the 
+germanium (Hsieh 1954) shows an even wider disagreement. Recently 
+Lax (1958) has suggested that longer range interactions of a special type 
+may need to be considered. 
+Although at present a satisfactory model has not been developed there 
+is now the possibility of correlating all measurements of vibrational 
+properties of silicon and germanium without specific reference to a model. 
+Recent work on neutron scattering by germanium (Brockhouse and 
+Iyengar 1957, 1958, Pelah et al. 1957) has yielded among other things 
+frequency -wave number relations for lattice waves in certain directions in 
+the crystal. These have been compared (Brockhouse and Iyengar 1957, 
+1958) with measured elastic properties (McSkimin 1953) and infra-red 
+absorption (Collins and Fan 1954, MacFarlane et aE. 1957) and the agree- 
+ment is found to be excellent. As a further development Phillips (1959) 
+has deduced a lattice frequency spectrum for germanium by a moment- 
+singularity method using the dispersion relations found by neutron 
+spectrometry. The way is therefore clear to include thermodynamic 
+properties in the comparision of vibrational properties since, in the 
+harmonic approximation, they depend only upon the frequency spectrum, 
+Existing values of the heat capacity of silicon (Pearlman and Keesom 
+1952) and of germanium (Esterman and Weertman 1952, Hill and Parkin- 
+son 1952, Keesom and Pearlman 1953) cove1 only limited temperature 
+regions and where the measurements have been duplicated the agreement is 
+hardly satisfactory. Hence it has seemed valuable to obtain new results 
+for as wide a temperature range as possible. In the present paper we report 
+measurements for both substances in the temperature region 2.5' to 300'9. 
+The specimens used were of such pnrity that electronic contributions to 
+the heat capacity were entirely negligible below 300"~. 
+Since it is the heat capacity at constant volume which is directly related 
+to the lattice frequency spectrum, this quantity must be comp%ted from 
+the experimentally measured heat capacity at constant pressure. For 
+both silicon and germanium the difference can be determined accurately 
+because both the thermal expansion and the compressibility of the lattices 
+are well known for a wide temperature range below room temperature. 
+There is, however, an additional factor to be considered which introduces 
+unavoidable uncertainty ; this concerns possible effects of anharmonicity 
+in the lattices. In the present examples of silicon and germanium we 
+shall see that 0, decreases with increasing temperature at higher tempera- 
+tures. This behaviour cannot be accounted for by harmonic lattice 
+theory. A heat capacity compatible at high temperatures with harmonic 
+theory can be obtained by extrapolation of the results from lower tempera- 
+tures (T < @D/3) ; such a procedure was used previously in the analysis of 
+heat capacity results for ionic crystals (Barron et al. 1957, 1959). 
+The heat capacity is taken to correspond to the effective harmonic 
+spectrum of the lattice and the good agreement of the derived properties 
+with those obtained from other work suggests that this is a fruitful concept. 
+The detailed interpretation of the anharmonic effect is not simple but a 
+general discussion is given in 9 4.2. 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 4 ---
+Heat Capacity of Pure Silicon and Germanium 
+2 75 
+5 2. EXPERIMENTAL 
+2.1. Catorimetric Specimens 
+The silicon (duPont Hyperpure grade) was obtained in the form of 
+eleven. single crystal slabs whose average resistivity at room temperature 
+was approximately 100 ohm cm. This corresponds to a carrier concen- 
+tration of not more than lO15cm-3. 
+The germanium (supplier: Soci&t& 
+des Mines et Fonderies de Zinc de la Vieille Montagne, S.A., Belgium) 
+was received in the form of rods and was stated to have a minimum 
+resistivity of 50 ohm cm. The resistivities of the particular rods used for 
+the calorimetric work were determined by G. Fischer of the Division of 
+Pure Physics and found to be 59ohmcm at room temperature. Low 
+temperature resistivity meaurements indicated a carrier concentration 
+of not more than 1014 ~ 1 1 1 ~ ~ .  
+For both the silicon and germanium specimens 
+the electronic contribution to the heat capacity was negligible down to 
+the lowest temperatures. 
+The specimens were broken into pieces of about 3 mm in size for filling 
+the calorimeter vessels. The filled vessels for both calorimeter assemblies 
+used were evacuated to a pressure of 
+mm of mercury and then sealed 
+with a small amount of helium exchange gas inside. The amounts of the 
+specimens and exchange gas are given in table 1. 
+Calorimeter I 
+Specimen 
+Helium 
+(g atom) 
+g atom) 
+-- 
+6.0318 
+2.5 
+2.8698 
+2.7 
+Silicon 
+Germanium 
+Calorimeter I1 
+Specimen 
+Helium 
+(g atom) 
+g atom) 
+5.1658 
+4.8 
+2.8729 
+4.7 
+Table 1. Calorimeter Fillings 
+2.2. Calorimetry 
+The higher temperature calorimeter (calorimeter IT) was used exactly 
+as in previous experiments (Berg and Morrison 1957) and no further 
+description of it is necessary here. 
+The essential features of the lower temperature calorimeter (calorimeter 
+I) have been described previously (Morrison et al. 1955). We shall, 
+however, discuss briefly the establishment of the temperature scale for 
+the measurements with this calorimeter in the temperature range 2" to 
+2 0 " ~ .  The working thermometer, a carbon resistor (Allen Bradley 10 ohms 
+4 watt) attached to the calorimeter vessel, was calibrated for each set of 
+experiments by comparing it against a normal hydrogen vapour pressure 
+thermometer at five temperatures and a helium vapour pressure thermo- 
+meter at at least one temperature. The same vapour pressure thermo- 
+meter bulb, attached to the adiabatic shield, was used for both sets of 
+measurements. 
+The heating of the shield was so adjusted that the 
+8 2  
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 5 ---
+276 
+P. Flubacher, A. J. Leadbetter and J. A. Morrison on the 
+temperature of the calorimeter vessel did not change significantly during 
+a comparison. Three of the fixed points (at about 4", 14" and 20°K) 
+were used to determine constants of an interpolation formula (Clement 
+and Quinnell 1952) which gave a working temperature scale; the rest 
+of the fixed points served as checks. Liquid hydrogen temperatures 
+were calculated from the vapour pressure equation of normal hydrogen 
+(Woolley et al. 1948) and liquid helium temperatures from vapour pressure 
+data for the TLSS 
+scale (van Dijk and Durieux 1955). 
+It remained to relate the working-temperature scale to the thermo- 
+dynamic scale ; this'was accomplished by attaching a gas thermometer 
+bulb to the calorimeter vessel and by comparing the gas thermometer with 
+the carbon thermometer at about twenty points between 2-6' and 20°K. 
+Below 2 . 5 " ~  
+the gas thermometer was turned into a vapour pressure 
+thermometer. At the same time the two thermometers were compared 
+where possible with the vapour pressure thermometer on the shield. 
+In this way small temperature differences due to thormal gradients and to 
+vibrational energy appearing in the calorimeter vessel were automatically 
+taken into account. Although the resistance of the carbon thermometer 
+at a given temperature generally changed each time the thermometer 
+was cooled from room temperature, the sensitivity did not alter signifi- 
+cantly. In principle, therefore, one series of gas thermometer comparisons 
+would have sufficed. Actually three sets of comparisons were made 
+during the course of the heat capacity measurements. 
+Their consistency 
+suggests that the h a 1  temperature scale used agreed with the thermo- 
+dynamic scale to within f 0.02" from 2" to 2 0 " ~ .  The slope of the scale 
+is estimated to be correct within 5 1% at the lowest temperature and 
+2 0.5% for T > 1 0 " ~ .  
+$ 3 .  RESULTS 
+3.1, The Heat Capacity Measurements 
+The primary experimental results (the heat capacity at constant 
+pressure) are tabulated in the Appendix. 
+The temperature intervals 
+used in the measurements were 0.5' (2" < I' < 7 OK), 
+1 " (7 " < T < 2 0 " ~ )  
+and 
+3" (T > 2 0 " ~ ) .  Curvature corrections were applied where necessary. 
+The thermochemical calorie (4.1840 abs. joule) is used throughout. 
+Results for silicon for T < 7.7'11 are not given in the table because in this 
+region anomalous effects appeared which can be attributed to adsorption of 
+exchange gas in the calorimeter vessel. The details are discussed in $ 3.3.2. 
+The internal consistency of the results may be judged from figs. 1 and 2 
+where the apparent Debye characteristic temperatures (0,) coriesponding 
+to the experimental heat capacities of silicon and germanium are plotted 
+as a function of temperature. The sensitivity of the graphs are indicated. 
+The values of 0, were obtained from C, which was deduced from Cp 
+by means of the usual thermodynamic formula 
+, . . . . 
+* 
+. . (3.1) 
+cp-cv= - 
+a2T V 
+Y 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 6 ---
+Heat Capacity of Pure Xilicon and Germanium 
+277 
+where a is the cubical coefficient of thermal expansion, V the molar volume 
+and x the isothermal compressibility. Thermal expansion data obtained 
+by Gibbons (1958) for silicon and germanium were used ; their estimated 
+accuracy is 1 yo. The compressibilities were calculated from measured 
+elastic constants (McSkimin 1953) and a m  probably reliable to at least 
+3%. Hence the values of C,-C, would seem to be accurate to 5%. 
+I 
+650 
+600 
+- 
+Y 
+a v 
+n 
+Q 
+55c 
+50C 
+45c 
+Fig. 1 
+I 
+200 
+250 
+300 
+I 
+I 
+I 
+I 
+0.2 x I of c, 
+t 
+I 
+I 
+\ 
+50 
+100 
+150 
+T (OK) 
+The apparent Debye characteristic temperature of silicon as a function of the 
+absolute temperature. 
+Calorimeter I. 
+0 
+u 
+Calorimeter I1 (12" < T < 170"~). 
+Calorimeter I1 ( 1 7 0 " ~  
+< T <300"~). 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 7 ---
+278 
+P. Flubacher, A. J. Lesdbetter and J. A. Morrison on the 
+I 
+375 
+350 
+325 
+- 
+Y 
+0 
+Y 
+a 
+Q 
+30C 
+275 
+25C 
+fig. 2 
+I 
+200 
+250 
+300 
+I 
+I 
+I 
+D 
+0 
+0 
+1 
+I x f of c, 
+I 
+I 
+I 
+50 
+too 
+150 
+T ('K) 
+The apparent Debye characteristic temperature of germanium it6 a function of 
+the absolute temperature. 
+Calorimeter I1 ( 1 2 ' ~  
+T < 170"~). 
+Calorimeter I1 (170" < T c 300"~). 
+0 
+Calorimeter I. 
+0 
+c] 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 8 ---
+Heat Capacity of Pure Silicon and Germanium 
+279 
+Smoothed values of C, and of C, - C, for both silicon and germanium are 
+given in table 2. Since the actual values of C,-C, 
+are so small, their 
+uncertainty does not affect C, significantly. 
+Table 2. Cp and G, - G, at Rounded Values of the Temperatures 
+[Units - 
+cal/g atom deg] 
+2-5 
+5 
+10 
+15 
+20 
+25 
+30 
+35 
+40 
+50 
+60 
+70 
+80 
+90 
+100 
+120 
+140 
+160 
+180 
+200 
+220 
+240 
+260 
+280 
+300 
+Silicon 
+CD 
+(0.000027 1) 
+(0.000219) 
+0.001845 
+0-007300 
+0.02265 
+0-05702 
+0.1149 
+0-1962 
+0.2957 
+0-5272 
+0.7725 
+1.019 
+1.261 
+1.502 
+1.739 
+2.205 
+2.650 
+3.057 
+3.420 
+3.735 
+4.009 
+4-246 
+4.455 
+4.638 
+4.796 
+0.00 1 
+0.001 
+0.001 
+0.002 
+0.002 
+0.003 
+0.004 
+Germanium 
+0.000141 3 
+0.001 199 
+0.01394 
+0.07672 
+0.2174 
+0.4140 
+0-6316 
+0-8531 
+1.067 
+1,479 
+1.879 
+2.269 
+2-640 
+2.989 
+3-302 
+3.838 
+4.261 
+4.587 
+4.837 
+5.033 
+5190 
+5.318 
+5.423 
+5.51 1 
+5.590 
+c;, - c, 
+0.001 
+0.001 
+0-003 
+0.005 
+0.007 
+0.009 
+0.01 1 
+0.013 
+0.015 
+0.017 
+0.020 
+0.023 
+The accuracy of the measurements is therefore determined primarily 
+by uncertainties in the temperature scales. The estimates for these for 
+calorimeter I suggest that the heat capacity results are accurate to rt 2% 
+at the lowest temperatures and +0.5yo in the region 1 0 " < T < 2 0 " ~ .  
+Previous work with calorimeter I1 (Berg and Morrison 1957, Morrison and 
+Patterson 1956) indicates its accuracy to be +0.5% for 1 2 " < T < 2 0 " ~  
+and k 0.2% for T > 2 0 " ~ .  The results for the two calorimeters agree to 
+better than & 0.5% between 12" and 2 0 " ~ .  
+3.2. Comparison with Other Measurements 
+There are several previous reports of heat capacity measurements on 
+silicon and germanium for more limited temperature ranges than have 
+been covered in the present work. Except for low temperature results 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 9 ---
+280 
+P. Flubacher, A. J. Leadbetter and J. A. Morrison on the 
+10 
+0 
+e0 
+4 
+-10 
+-20 
+Fig. 3 
+0 
+n 
+0 
+o
+o
+o
+~
+o
+ 
+- 
+0 
+o
+n
+ 
+0 
+n o  
+0 
+0 
+0 
+0
+0
+ 
+0 0  
+o o o o o o o  O O O o  
+0 0  
+8 ° o o o o o  
+I 
+i
+"
+ 
+8 f 
+- 
+I Y. I of C" 
+1 
+I % 1 O f  c, 
+1 
+0 
+0 
+0 0  
+-lo/ 
+Ooo0 
+o
+o
+o
+o
+ 0 
+0 
+0 
+0 
+0 
+0 
+0 
+-20 
+0 
+I 
+I 
+I 
+0 
+1 
+1 
+0 
+20 
+40 
+60 
+80 
+100 
+T (OK) 
+A comparison of smoothed OD values for silicon. 
+OD (Pearlman and Keesom 1952) - OD (present results)]. 
+Fig. 4 
+0 
+I 
+I 
+1 
+1 
+0 
+50 
+too 
+150 
+200 
+T ( O K )  
+A comparisoii of the present results for germanium with previously published 
+values. The graph gives differences between smoothed OD values. 
+----- Keesom and Pearlman (1953). 
+0 Hill and Parkinson (1952). 
+0 Esterman and Weertman (1 952). 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 10 ---
+Heat Capacity of Pure Silicon and Germanium 
+28 1 
+for germanium (Keesom and Pearlman 1953) only smoothed values of the 
+heat capacity are given. We have therefore chosen to compare the 
+available results through difference graphs using as references smoothed 
+OD-T relations which reproduce the present results to well within their 
+estimated accuracies. A comparison with the results of Pearlman and 
+Keesom (1952) for silicon is shown in fig. 3, and it is evident that the 
+deviations are large. It should be pointed out, however, that the speci- 
+mens used by Pearlman and Keesom contained appreciable amounts of 
+electronically active impurities. 
+The results for germanium are shown in fig. 4. Here, the values obtained 
+by Hill and Parkinson (1952) and by Esterman and Weertman (1952) 
+deviate for the most part in opposite directions. Over the major portion 
+of the temperature region covered the agreement between the present 
+results and those of Esterman and Weertman is close to what one might 
+expect for totally independent calorimetric measurements. The results of 
+Keesom and Pearlman (1 953) for the temperature rangc 1 " to 4 " ~  
+were 
+fitted to the T3 law. The present results, however, show that 0, is not 
+constant in this region. 
+Additional heat capacity results for germanium in the temperature 
+range 12 to 2 7 0 " ~  
+have recently been obtained by Clusius and Piesbergen 
+(1958)t. Between 20" and 2 7 0 " ~  
+they agree with the present values 
+within about 1%. Below 20°K the difference increases, becoming about 
+10% at 1 2 " ~ .  
+3.3. Analysis of the Experimental .Results 
+3.3.1. General remarks 
+The type of analysis to be outlined in the next section has been fully 
+described previously (Barron et al. 1957, 1959). Its object is to deduce 
+properties of the vibrational frequency spectrum from measured heat 
+capacities. An essential factor is the recognition of and correction for 
+anharmonic effects. 
+In approximate general shape the OD curves for silicon and germanium 
+(figs. 1 and 2) are of the form of 0, curves found for potassium halides 
+(Berg and Morrison 1957). Starting from the lowest temperatures 0, 
+first decreases to a minimum, then increases to a flat maximum and Snally 
+decreases slowly. The decrease at high temperatures cannot be accounted 
+for by harmonic lattice theory which requires that 0, should increase 
+asymptotically to a constant value. We propose to adopt the view taken 
+previously that the'decrease in 0, is to be associated with an anharmonic 
+effect of a type which cannot be explained by change of volume alone; 
+we shall further assume that below T = OD/3 the only anharmonic effect due 
+to thermal energy which needs to be considered is thermal expansion. 
+~~ 
+~~~ 
+-~ 
+f We should like to thank Professor Clusius for sending UB these results. 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 11 ---
+282 
+P. Flubacher, A. J. Leadbetter and J. A. Morrison on the 
+- 
+- 
+- 
+3.3.2. Properties of the vibrational spectra 
+infinite temperature is illustrated in fig. 5. 
+the fitting of the results to the Thirriiig expansion which has the form 
+The extrapolation of the results for intermediate temperatures to 
+The solid curves represent 
+4.4 
+4.0 
+3.6 
+- 
+The values of 0, used here have all been reduced to a fixed volume, namely, 
+the volume of the crystal at O'K. 
+The intercepts of the solid curves at 
+1/T2 
+= 0 give values of 0, and hence values of the second moments, p2. 
+The dashed curves represent estimates of limits on the extrapolations. 
+The most probable values of 0, are 674 & 4OK for silicon and 395 & 3'9 
+for germanium. 
+Fig. 5 
+0 
+2 
+4 
+6 
+8 
+I 
+I 
+I 
+I 
+4.8 
+I 
+I 
+I 
+I 
+I 
+J
+,
+ 
+0 
+5 
+10 
+15 
+20 
+IOYT' 
+The estimation of 0,. 
+0 Silicon. 
+Germanium. 
+The coefficients A and B in eqn. (3.2) are related to pa and pG (see Barron 
+et al. 1957); their values have been estimated graphically, but the 
+details are not given here. 
+The results obtained for very low temperatures have been used to 
+determine the coefficients of the low frequency expansions of the spectra 
+of silicon and germanium : 
+G(v) = N ( a v 2  + /3v4 + yvG + . . .). 
+. . . . . (8.3) 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 12 ---
+Heat Capacity of Pure Silicon and Germanium 
+Pig. 6 
+283 
+0 
+0 
+200 
+400 
+600 
+T* 
+A graph of C,{T3 against T2 
+for silicon. 
+0 Calorimeter I. 
+0 Calorimeter 11. 
+Pig. 7 
+25 
+1 .  
+0 
+e 
+V 
+5 
+i 
+"" 
+I ?  
+; 
+2c 
+> 
+d 
+0 
+I- \ 
+> 
+u 
+0 
+IC 
+5 
+t 
+t 
+I 
+I
+t
+ 
+I 
+LOO 
+200 
+300 
+T* 
+A graph of C,/T3 against T2 
+for germanium. 
+0 Calorimeter I. 
+0 Calorimeter 11. 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 13 ---
+284 
+P. Flubacher, A. J. Leadbetter and J. A. Morrison on the 
+The corresponding expansion for the heat capacity is 
+C, = aT3 + bT5 + cT' + . . . ; . . . . . . (3.4) 
+the determination of the coefficients a, b and c is illustrated in figs. 6 and 7. 
+The fitting of experimental results to eqn. (3.4) has been discussed 
+elsewhere (Barron and Morrison 1957). All oi the experimental results 
+for silicon are included in fig. 6 and those for T < 7 ' ~  
+show an unexpected 
+behaviour. In the experiments with silicon between 2 O  and 4 " ~  
+it was 
+observed that .the equilibrium time after the heating of the calorimeter 
+vessel was very 1ong;which indicated that the helium exchange gas was 
+all adsorbed because normally the observed equilihrium time was a few 
+seconds. If thermal equilibrium was not being attained, the apparent 
+heat capactiy would be too small as was found. Desorption of helium 
+would be expected to produce too large apparent heat, capacities over a 
+limited temperature range and it is significant that the observed heat 
+capacities lead to a maximum in C,lT3 at about 6 " ~  
+(fig. 6). No anomalies 
+were observed in the experiments with germanium (fig. 7) where the surface 
+area of the specimen was much smaller (less than half) and the total heat 
+capacity of the system was some six times larger. It therefore seems 
+probable that the anomalous results for silicon are to be accounted for by 
+effects of adsorption and desorption of the exchange gas. 
+Hence, it is 
+justifiable to ropresent the true heat capacity of silicon for tho region 
+T < ~
+O
+K
+ by the extrapolated portion of the solid curve shown in fig. 6. 
+Table 3. The Coefficients in Eqns. (3.3) and (3.4), 0, and @(elastic) 
+a (cd g atoniL1deg-4) 
+b (cal g atom-' deg-6) 
+c (cal g at0rn-l deg-8) 
+OL (sec3) 
+B @ecS) 
+Y (set') 
+0, (previous work) 
+0, (present work) 
+@(elastic) 5 
+Silicon 
+1.73 & 0.04 x 10-6 
+5 & 5 x 10-lO 
+6.0 & 1.4 x 
+3.71 f 0.08 x 10-39 
+9 * 9 x 10-65 
+4.4 1.0 x 10-89 
+645 & 5" 
+647.8" 
+658" 
+-f 
+Germanium 
+8.90 f 0.16 x 10-8 
+2.0 0.7 x lo-* 
+3.0 f 0.5 x lO-'O 
+1.91 ~fr 0.03 x 10-38 
+3.6 & 1.2 x 10-63 
+2-2 0.4 x 10-87 
+362&6" 
+$ 
+374 f 2" 
+374.0" 
+7 Pearlman and Keesom (1952). 
+3 Keesom and Pearlman (1953). 
+de Launay (1956). 
+The values of the coefficients occurring in eqns. (3.3) and (3.4) are given 
+in table 3. Also shown are values of 0, based on the present and on earlier 
+results and @(elastic) as calculated by de Launay (1956). For both 
+silicon and germanium 0, from the present heat capacity measurement 
+and @(elastic) agree within the, probable errors assigned to 0,. 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 14 ---
+Heat Capacity of Pure Silicon and Germanium 
+285 
+Other moments of the frequency spectra, in addition to the even positivc 
+moments derived from the Thirring expansion, have been calculated 
+from expansions involving integrals of the form 
+- 
+Silicon 
+Germanium 
+(for details, see Barron et al. 1957). 
+with their estimated accuracies, are given in table 4. 
+illustrated by graphs of the function 
+A.ll of the computed moments, together 
+They are also 
+So at 298.15"~ 
+(cal/g atom deg) 
+(cal/g atom) 
+Zero point energy 
+4.497 * 0.009 
+7.432 & 0.015 
+1435 & 5 
+833 & 3 
+in fig. 8. This function would be a constant for a Debye spectrum; its 
+primary usefulness is to serve as a check for internal consistency in the 
+calculations. 
+Table 4. Derived Moments of the Frequency Spectra 
+I 
+Silicon 
+1.355 k 0.004 x 10 -32 
+2,450 k 0.006 x lo-" 
+5.361 k 0.01 1 x loW2' 
+1.304 _+ 0.002 x 10-13 
+8.93 +O-02 x lo1' 
+1-003 k 0.004 x 1013 
+1.182 F 0.014 x 
+2.03 kO.13 x los2 
+3.9 ko.6 
+x 1078 
+Germanium 
+--- 
+5.73 k0.03 x 10-32 
+7.82 kO.02 x 
+1.277 & 0.003 x 
+2.314 & 0.004 x 
+5.110 & 0.015 x 10" 
+5.82 +0.02 x 10l2 
+4.06 &0-06 x 
+2.50 50.15 x 1O6I 
+1.75 rt0-21 x 1 0 7 7  
+Table 5. The Entropy and Zero Point Energy 
+I 
+I 
+The moment p1 is related to the internal energy of the lattice and vg, the 
+geometric mean frequency, to the entropy. p1 gives the zero point energy 
+directly (Barron et al. 1957) and numerical values of this quantity for 
+silicon and germanium are given in table 5. Also shown me values of the 
+entropies at 298.15'9, which have been calculated from Cp. 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 15 ---
+286 
+P. Flubacher, A. J. Leadhet,ter alnd J. A. Morrison on the 
+Fig. 8 
+8 -  
+6 -  
+1 
+I 
+I 
+I 
+The function V D ( ~ )  
+= ("; - 
+p,,) l"' for silicon and germanium. 
+0 Silicon. 
+0 
+Germanium. 
+The heights of the vertical bars indicate the estimated uncertainties. Where 
+no bar is shown, the uncertainty is less than the diameter of the plotted 
+circles. 
+5 4. DISCUSSION 
+4.1. Correhtion of Vibrational Properties 
+It is appropriate now to see if the harmonic vibrational properties 
+deduced from the heat eapacity results are consistent with the results of 
+other measurements. A difficulty here is that neutron scattering and 
+some optical absorption meawrements have only been made at room 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 16 ---
+Heat Capacity of Pure Silicon and Germanium 
+287 
+temperature where anharmonic effects appear in the heat capacity. 
+Care 
+must be taken, therefore, in making direct comparisons. On the other 
+hand, measurements of elastic properties (McSkimin 1953) have been 
+carried down to low temperatures and a direct comparison of elastic and 
+thermal properties is possible through @(elastic) and 0,. As we have 
+seen (table 3)) the agreement between these two quantities is excellent for 
+both silicon and germanium. 
+Brockhouse and Iyengar (1 95%) have compared their frequency-wave 
+number relations for germanium with elastic properties corresponding to 
+room temperature and with infra-red absorption results and have shown 
+that all of the data are mutually consistent. They have also included 
+existing heat capacity results in the Comparisons but only to a limited 
+extent and without specific consideratioii of anharmonicity. 
+Concurrently 
+with the present work, Phillips (1959) has determined a vibrational 
+frequency spectrum for germanium and this allows a better comparison 
+to be made with the heat capacity. Phillips used the experimental data 
+of Brockhouse and Iyengar to determine critical points occurring in the 
+spectrum and constructed the remaining parts of the spectrum by his 
+interpolation method (Phillips 1956). The resulting spectrum gave 
+0, values some 3% larger than those calculated from the experimental 
+heat capacities for the temperature range 15" to 1 2 5 " ~  
+(Phillips 1959). 
+By reducing all of the neutron frequencies by an amount within their 
+probable error, Phillips has constructed a second spectrum for which'the 
+0, vatues are within 1 yo of those derived from our exporiments. 
+It is satisfying that Phillips's spectrum, which has been derived assuming 
+harmonic vibrations, fits the heat capacity results rather well in the 
+temperature region where we have supposed the behaviour of the lattice 
+vibrations to be harmonic. The limiting high temperature behaviour is 
+also similar ; Phillips's modified spectrum gives 0, = 3 9 2 " ~  compared 
+with 0, = 395 & 3OK obtained by extrapolation of the heat capacity results 
+from the region T <  
+0,/3. 
+Marcus and Kennedy (1959)t have used the neutron results of Brock- 
+house and Iyengar (1958) to deduce other features of the vibrational 
+frequency spectrum of germanium. In particular, they have been 
+concerned with the dispersion of the lattice waves of low frequency and 
+have estimated the coefficient /3 of eqn. (3.3). Their result agrees with 
+that given in table 3 within the uncertainty assigned to the latter quantity. 
+Rather less can be said about results for silicon because the frequency- 
+wave number relations for it have yet to be measured. As is apparent 
+from the discussion of the germanium results, these relations contain the 
+most important information about vibrational properties. 
+However, 
+certain deductions about the frequency spectrum for silicon can be made. 
+Rrockhouse (195%) has suggested that to a useful degree of approximation 
+the spectra of germanium and silicon are related by a constant factor. 
+This may be seen from a reduced plot of 0, against T (fig. 9), but it is also 
+f We appreciate Dr. Marcus's courtesy in sending us a preprint, 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 17 ---
+288 
+P. Flubacher, A. J. Leadbetter and J. A. Morrison on the 
+evident that there must be small differences between the two spectra. 
+Phillips (1959) has shown that apart from the change of scale only small 
+changes in the positions of peaks need to be made to obtain a spectrum 
+for silicon which is in good agreement with the measured heat capacity. 
+Fig. 9 
+L 
+I 
+! 
+I I
+'Po 
+0 
+0.2 
+0.4 
+0.6 
+0.8 
+A reduced plot of OD against T for: 
+diamond - - - - - - - - - - - - 
+and germanium - - - - - -. 
+silicon 
+We can summarize this section by saying that the present heat capacity 
+results for silicon and germanium are consistent with other measured 
+vibrational properties. However, full use of the accuracy of the heat 
+capacity measurements has not been made in the comparison with other 
+results because of uncertainties inherent in dealing with anharmonic 
+effects. AU of the results are inconsistent with the Smith model (Smith 
+1948) as it has been applied to silicon and germanium by Hsieh (1954). 
+This inconsistency has been dealt with in detail by Rrockhouse and 
+Iyengar (1958). On the other hand, the behaviour of the properties of 
+diamond is quite different, as may be seen from fig. 9. It is not clear at 
+present to what extent the Smith model is applicable to diamond because 
+Smith's detailed calculations (1948) were made before accurate values of 
+the elastic constants of diamond were available. 
+4.2. Anhrmonic Eflects 
+In the foregoing sections we have suggested that the decrease of 0, 
+of both silicon and germanium at higher temperatures is an anharmonic 
+effect of a type which cannot be explained by change of volume alone, 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 18 ---
+Heut Capacity of Pure Silicon and Germanium 
+289 
+It is unlikely that the effect is due to an under-estimation of C,-C,. 
+ils we have seen, C, - C, for both soIids is small and is known sufficiently 
+accurately. It seems certain also that the decrease of OD cannot be 
+accounted for by the thermal creation of imperfections in the lattices ; 
+the energies involved are much too large to give an observable effect on 
+C, in the temperature region below 300°C. 
+Therefore, the only obvious 
+remaining possibility is that, in the region T > OD/3, the thermal energy is 
+sufficient to make the vibrations markedly anharmonic. When we 
+examine this possibility in more detail, two difficulties become apparent. 
+In the first place, one would expect the ratio of the amplitude of the 
+vibrations to the interatomic spacing to be the relevant parameter ; 
+this ratio is some 30% larger for silicon than it is for germanium, yet the 
+departures of the 0,’s 
+from the Thirring expansion occur at about the same 
+reduced temperature for both. By contrast it should be mentioned that 
+this parameter correlated reasonably well with similar departures found for 
+alkali halide crystals (Barron et aE. 1957). 
+The second difficulty arises from the fact that the crystals have appre-. 
+ciable zero point energy (table 5). In the region of T - OD/3 tho thermal 
+energy is only about a third of the zero point energy. Hence, we must 
+suppose that zero point energy also introduces anharmonicity in the 
+lattice vibrations even at the lowest temperatures ; this point has been 
+stressed previously (Bmron et al. 1957, 1959). In particular, it has been 
+pointed out that while the analysis of experimental heat capacities gives 
+properties of an effective harmonic frequency spectrum, this spectrum 
+cannot be identified with the spectrum usually derived in theoretical work 
+using only second order terms in the potential energy. 
+The striking feature of the observed effect at high temperatures is the 
+abruptness with which it appears (fig. 5). This is illustrated in another 
+way in figs. 10 and 11 where differences between C, computed from C, 
+and C, corresponding to the supposed harmonic beliaviour of the crystals 
+are plotted against the absolute temperature. Within the precision of 
+the measurements AC, is a linear function of the temperature and dAC,/dT 
+is nearly the same for both silicon and germanium. 
+An extensive theoretical study of the effect of anharmonicity on the 
+properties of crystalline lattices has recently been carried out by Ludwig 
+(1958). His results predict for high temperatures an additional term in 
+the heat capacity which is directly proportional to the absolute tempera- 
+ture. A similar result is obtained (Peierls 1955) from a purely classical 
+consideration of the problem and Eastabrook (1957), using it simplified 
+treatment, has estimated that the magnitude of the anharmonic contribu- 
+tion should be less than that of C,-C,. 
+Reference to figs. 10 and 11 
+and to table 2 shows that AC,, is very much larger than C, - C,. 
+More 
+important is the fact that AC, is not directly proportional to the absolute 
+temperature. 
+It would indeed be surprising if AC, did agree with the above predictions 
+which should hold only in the general temperature region T > 0,; the 
+P.M. 
+T 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 19 ---
+0.05 
+& 0.04 
+U 
+c 
+E 
+D 
+0.03 
+> 
+u 
+5 
+0 
+a 0.02 
+0.01 
+Fig. 11 
+/ 
+1 
+O/ 
+/ '  
+/ 
+- 
+/ 
+O /  
+/ 
+/ 
+/ 
+- 
+P/ 
+/ 
+/ 
+/ 
+- 
+/ 
+/o 
+/ 
+- 
+/ 
+/ 
+/o 
+/ 
+I 
+/ 
+/ 
+0.1% l o t  c, 
+1 
+/" 
+- 
+o
+/
+ 
+- I 
+I 
+200 
+250 
+300 
+0.00 I 
+$ 0.06 
+c 
+0 
+E < 
+A 0.04 
+> 
+V 4 
+0.02 
+- 
+/ / 
+0.1 */.I of C" 
+/ 
+- f 
+I 
+I 
+I 
+100 
+200 
+300 
+T 
+( O K )  
+The difference between C,( V,) and C,( 7,) (harmonic) for germanium 
+its a function of T. 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 20 ---
+Heat Capacity of Pure Silicon and Germanium 
+291 
+highest temperature reached in the experiments was less than 0,) even for 
+germanium. Quantum effects in the region T < 0, will reduce the magni- 
+tude of ACu below that given by classical mechanics but the precise tempera- 
+ture dependence to be expected is not known. From the experimental 
+evidence alone it is difficult to reach a definite conclusion regarding the 
+exact temperature dependence. This would require either greater precision 
+in the measurements or an extension of the measurements to higher 
+temperatures. Ludwig’s work appears to provide the general basis for 
+the treatment of anharmonicity but has so far only been applied in detail 
+to a model of the face centred cubic lattice. A detailed comparison with 
+our results awaits an analysis of Ludwig’s theory for the particular case of 
+the diamond structure elements. 
+ACKN 
+OWLE DOMEN TS 
+We are greatly indebted to Dr. T. H. K. Barron and Dr. G. K. Horton 
+for numerous helpful discussions and for their criticisms of this paper. 
+We have benefited from correspondence with Dr. D. F. Gibbons and Dr. 
+J. C. Phillips and we should like to thank them for sending us results in 
+advance of publication. 
+REFERENCES 
+BARRON, 
+T. H. K., BERG, W. T.,  MORRISON, ON, J. A., 1957, Proc. roy. SOC. A, 
+BARRON, 
+T. H. K., and MORRISON, J. A., 1957, Canad. J .  Phys., 35, 799. 
+BERG, W. T., and MORRISON, J. A., 1957, Proc. roy. SOC. A, 242,467. 
+BXOCKHOUSE, 
+B. N., 1958, International Conference on Semiconductors, 
+BROCKHOUSE, 
+B. N., and IYENQAR, 
+P. K., 1957, Phys. Rev., 108, 894; 1958, 
+CLEMENT, J. It., and QUTNNELL, E. H., 1952, Rev. sci. Instrum., 23, 213. 
+COLLINS, R. J., and FAN, H. Y., 1954, Phys. Rev., 93, 674. 
+CLUSIUS, K., and PIESBERGEN, 
+TI., 1958, 2. Nuturf. (to be published). 
+DESNOYERS, 
+J. E., and MORRISON, J. A., 1958, Phil. Mag., 3, 42. 
+VAN DIJK, H., and DURIEUX, M., 1955, Confkrence de physique des basses. 
+temperatures (Annexe 1955-3, Suppl. Bull. Inst. Int. d u  Froid) (Paris), 
+242, 478; 1959, Ibid. (in the press). 
+University of Rochester, Rochester, N.Y. 
+Ibid., Ill, 747. 
+p. 595. 
+EASTABROOK, 
+J. N., 1957, Phil. Mag., 2, 1415. 
+ESTERMAN, 
+I., and WEERTMAN, 
+J. R., 1952, J .  chem. Phys., 20, 972. 
+GIBBONS, D. F., 1958, Phys. Rev., 112, 136. 
+HILL, R. W., and PARKINSON, 
+D. H., 1952, Phid. Hag., 43,309. 
+HSIEH, Y-C., 1954, f .  &em. Phys., 22, 306. 
+REESOM, 
+P. H., and PEARLMAN, 
+N., 1953, Phys. Rev., 91, 1347. 
+DE LAUNAY, J., 1956, J .  chem. Phys., 24, 1071. 
+LAX, M., 1958, Phys. Rev. Letters, 1, 133. 
+LUDWIG, 
+W., 1958, J .  Yhys. Chem. Solids, 4, 283. 
+MACFARLANE, 
+G. G., MCLEAN, T. P., QUARRINGTON, J. E., and ROBERTS, 
+V., 
+MCSRIMIN, 
+H. J., 1953, J .  appl. Phys., 24, 988. 
+MARCUS, P. M., and KENNEDY, 
+A. J., 1959 (to be published). 
+1957, Phys. Rev., 108, 1377. 
+T 2  
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 21 ---
+292 
+On the Heat Capacity of Pure Silicon and Germanium 
+MORRISON, 
+J. A., and PATTERSON, 
+D., 1956, Trans. Faraday Soc., 52, 764. 
+MORRISON, J. A., PATTERSON, 
+D., and DUGDALE, 
+J. S., 1955, Canad. J .  Chem., 
+PEARLMAX, 
+N., and KEESOM, 
+P. H., 1952, Phys. Rev., 88,398. 
+PEIERLS, 
+It. E., 1955, Quantum theory of solids (Oxford: University Press), 
+PELAH, I., EISENHAUER, 
+C. M., HuaHEs, D. J., ~ ~ ~ P ~ E v s K Y ,  
+H., 1957, Phys. 
+PHILLIPS, 
+J. C., 1956, Phys. Rev., 104, 1263; 1959, Ibid. (to be published). 
+SMITH, 
+H. M. J., 1948, Phil. Tram. A, 241, 105. 
+WOOLLEY, 
+H. W., SCOTT, R. B., and BRICKWEDDE, 
+I?. G., 1948, J .  Research 
+33, 375. 
+pp. 34-39. 
+Rev., 108, 1091. 
+N.B.S., 41, 379. 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 22 ---
+A P P E N D I X  
+Measured Heat Capacities (units - 
+cal/g atom deg) 
+1' 
+7.720 
+8.122 
+8.465 
+9.001 
+9.471 
+9.941 
+10.455 
+10.894 
+11.501 
+11.908 
+12.435 
+12.592 
+13.649 
+12.927 
+12.995 
+13.032 
+13.618 
+14.590 
+14.941 
+15.527 
+15.302 
+15.420 
+16.256 
+16.605 
+17.221 
+17.529 
+17.694 
+18.489 
+18.686 
+19.543 
+19.551 
+19.606 
+20.253 
+2 1.967 
+21.101 
+22.959 
+23.058 
+25-1 7 
+26.47 
+28.48 
+29.80 
+31.62 
+32.90 
+34-67 
+36.15 
+37.75 
+39.43 
+40.88 
+42-59 
+43.96 
+45.75 
+46-02 
+0.0008235 
+0.0009686 
+0-001090 
+0.001330 
+0*001541 
+0-001814 
+0.002133 
+0.002439 
+0.002889 
+0-003274 
+0-003671 
+0.003926 
+0.004151 
+0.004176 
+0.004283 
+0-004467 
+0.005165 
+0.006620 
+0-007559 
+0.008367 
+0.008035 
+0-008216 
+0.01004 
+0-01050 
+0.01262 
+0.01330 
+0.01380 
+0.01 641 
+0-01 737 
+0-02038 
+0.0 2 0 5 8 
+0.02094 
+0.02416 
+0.03348 
+0.03465 
+0-04054 
+0.041 11 
+0.05811 
+0.07150 
+0.09537 
+0.1 121 
+0.1387 
+0.1594 
+0.1903 
+0.2175 
+0.2490 
+0.2841 
+0.3140 
+0.3519 
+0.3827 
+0.4249 
+0.4522 
+I. Silicoii 
+T 
+48-63 
+49.80 
+50.50 
+51.96 
+54.38 
+55.43 
+58.09 
+59-01 
+61.66 
+62.71 
+65.10 
+66.27 
+6867 
+69-74 
+72-16 
+73-32 
+75.57 
+76.82 
+80.40 
+83.95 
+86-29 
+89.73 
+93.20 
+96-71 
+100.07 
+101.46 
+103.46 
+106.87 
+110.15 
+113.53 
+117.02 
+120.39 
+123.85 
+124.65 
+12845 
+131.42 
+134.75 
+138.00 
+141-16 
+144.42 
+147-78 
+151.05 
+154.26 
+157.51 
+159.72 
+160-8 1 
+162.97 
+166.35 
+169.87 
+173.16 
+176.39 
+179.72 
+c, 
+0.4957 
+0.5241 
+0.5380 
+0.5741 
+0.6315 
+043575 
+0.7271 
+0.7488 
+0.8136 
+0.8396 
+0.9001 
+0.9309 
+0.9852 
+1.008 
+1.069 
+1.101 
+1.152 
+1.180 
+1-269 
+1.359 
+1-413 
+1.502 
+1.579 
+1.662 
+1.740 
+1-772 
+1.819 
+1.902 
+1.977 
+2.054 
+2.137 
+2.214 
+2.293 
+2.311 
+2.388 
+2.463 
+2.537 
+2.608 
+2.677 
+2-744 
+2.815 
+2.879 
+2.944 
+3.010 
+3.052 
+3.076 
+3.116 
+3.178 
+3.243 
+3.300 
+3.358 
+3.423 
+T 
+183.00 
+184.61 
+186-40 
+188.08 
+189.94 
+191*$9 
+193.25 
+194.86 
+196.69 
+198.18 
+200.08 
+201.45 
+203.42 
+204.95 
+206.71 
+208.67 
+210.03 
+212-34 
+213.38 
+216.88 
+220.56 
+224.19 
+227.78 
+231.26 
+231.33 
+234.77 
+238.24 
+241.68 
+245.09 
+24864 
+252.36 
+256.03 
+259.68 
+263.29 
+266.88 
+270.43 
+273.77 
+277.38 
+280.85 
+283-36 
+284-30 
+287.71 
+287.68 
+291.08 
+292.90 
+294.69 
+295.52 
+296.63 
+296.73 
+298.41 
+300.33 
+300.45 
+3.470 
+3.492 
+3.526 
+3.550 
+3.582 
+3.607 
+3.631 
+3.655 
+3.684 
+3.707 
+3.738 
+3.760 
+3.787 
+3-804 
+3.827 
+3-862 
+3.877 
+3.921 
+3.984 
+3.970 
+4.017 
+4.063 
+4.107 
+4.149 
+4.147 
+4.186 
+4.230 
+4.264 
+4.309 
+4.338 
+4.379 
+4.41 8 
+4.460 
+4-489 
+4.521 
+4.558 
+4.582 
+4.621 
+4.646 
+4-652 
+4.680 
+4.696 
+4.712 
+4.735 
+4.733 
+4.767 
+4.770 
+4.770 
+4.764 
+4.785 
+4.790 
+4.796 
+
+
+--- FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 23 ---
+11. Germanium 
+T 
+2.461 
+2.675 
+2.971 
+3.175 
+3.481 
+3.713 
+3.961 
+4.364 
+4.47 1 
+4.814 
+4-963 
+5.283 
+5.503 
+5.774 
+6.024 
+6.284 
+6.506 
+6.784 
+7.131 
+7.510 
+7.974 
+8.465 
+8.948 
+9.434 
+10.006 
+10.442 
+11.015 
+11.458 
+12.011 
+12.366 
+12-471 
+12.902 
+13.008 
+13.478 
+14.002 
+14-536 
+15.002 
+15.192 
+15.579 
+15.945 
+15-961 
+16-578 
+16.979 
+17-579 
+17.588 
+18.051 
+18.493 
+18-628 
+19.041 
+19-632 
+20.233 
+21.449 
+23.186 
+c, 
+0.0001283 
+0.0001 766 
+0.0002337 
+0-0003008 
+0.0003918 
+0.0004876 
+0.0005763 
+0.0007935 
+0.0008362 
+0.001077 
+0.001170 
+0-001446 
+0.001 636 
+0.001 915 
+0.0021 88 
+0-002513 
+0.002802 
+0.003247 
+0.003845 
+0-004668 
+0.005757 
+0*007220 
+0*008950 
+0-01 104 
+0.01391 
+0-01679 
+0-02103 
+0.02479 
+0.03039 
+0.03512 
+0.03559 
+0-041 87 
+0.04265 
+0.04946 
+0.05829 
+0.06767 
+047647 
+0.08112 
+0.08827 
+0.09754 
+0.09828 
+0.1 127 
+0-1231 
+0-1402 
+0-1399 
+0-1534 
+0.1675 
+0-1701 
+0.1826 
+0.2027 
+0.2256 
+0.2709 
+0.3392 
+T 
+24-548 
+25.86 
+27-22 
+28-46 
+29.87 
+31-16 
+32.68 
+33.91 
+35.72 
+36.93 
+39-00 
+40.46 
+42-43 
+44.29 
+45.89 
+47.87 
+49-37 
+51-90 
+53-59 
+55-63 
+57.15 
+59.02 
+60.39 
+62.35 
+63.76 
+65.81 
+67-30 
+69.22 
+70.73 
+72.54 
+74.07 
+76.00 
+77.45 
+79.38 
+81-09 
+82-75 
+84.36 
+86-97 
+87.50 
+89.06 
+90.70 
+92.22 
+93-98 
+95.46 
+97.17 
+98.76 
+100.27 
+103.23 
+106.87 
+110.39 
+113.82 
+117.17 
+120.44 
+c9 
+0.3950 
+0-4504 
+0.5094 
+0-5631 
+0-6267 
+0-6839 
+0-7509 
+0.8049 
+0.8848 
+0.9376 
+1-026 
+1.087 
+1.168 
+1.240 
+1.312 
+1.393 
+1.453 
+1.557 
+1.622 
+1.703 
+1.765 
+1.840 
+].a895 
+1 *974 
+2.029 
+2.111 
+2.169 
+2.239 
+2.293 
+2.363 
+2.421 
+2.491 
+2.546 
+2.617 
+2.681 
+2.743 
+2.801 
+2.859 
+2.911 
+2.973 
+3.015 
+3.057 
+3.120 
+3.165 
+3.216 
+3.266 
+3.309 
+3-392 
+3.502 
+3.596 
+3.682 
+3.768 
+3.849 
+T 
+123.84 
+127.36 
+30.81 
+34.18 
+35-93 
+39.22 
+42.42 
+45-75 
+49-23 
+52-66 
+56-05 
+59.39 
+62.69 
+66.06 
+69.50 
+72.90 
+76.26 
+78-49 
+83.82 
+189.31 
+192-91 
+196.48 
+200.02 
+203-54 
+207.02 
+210.49 
+213.92 
+217-34 
+222.82 
+226.53 
+230.21 
+233.87 
+237.50 
+241.11 
+244.70 
+246-40 
+249.98 
+253.51 
+257.02 
+262.81 
+268.85 
+272.84 
+276.81 
+280-72 
+280-90 
+284.80 
+286.55 
+288.66 
+292.38 
+292.48 
+296.23 
+296.24 
+300-01 
+300.05 
+c9 
+3.928 
+4.006 
+4-079 
+4.150 
+4.178 
+4.245 
+4.308 
+4-363 
+4.427 
+4.475 
+4.529 
+4.577 
+4.630 
+4.668 
+4.712 
+4.753 
+4.796 
+4.824 
+4.880 
+4.931 
+4.967 
+4.999 
+5.034 
+5.065 
+5.091 
+5-1 19 
+5-145 
+5-1 73 
+5.219 
+5.232 
+5.256 
+5.286 
+5.299 
+5.325 
+5.349 
+5-349 
+5.374 
+5.390 
+5-41 5 
+5.437 
+5.461 
+5.478 
+5.494 
+5.510 
+5.515 
+5.525 
+5.537 
+5-546 
+5-557 
+5.560 
+5-581 
+5.572 
+5-609 
+5.600 
+NOTE: The number of significant figures given reflects the precision of the 
+measurements rather than their absolute accuracy.

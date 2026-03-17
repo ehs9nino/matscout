@@ -1,0 +1,14 @@
+{
+  "material_match": true,
+  "material_type_match": true,
+  "missing_properties": [
+    "band_gap_energy",
+    "youngs_modulus",
+    "hardness",
+    "thermal_conductivity",
+    "heat_capacity",
+    "linear_thermal_expansion"
+  ],
+  "extra_properties": [],
+  "missing_keys": {}
+}

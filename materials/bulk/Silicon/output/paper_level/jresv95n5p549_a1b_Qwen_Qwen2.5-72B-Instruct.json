@@ -1,0 +1,22 @@
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "jresv95n5p549_a1b.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 3105,
+      "alpha_units": "cm^-1",
+      "alpha_region": "633 nm",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "jresv95n5p549_a1b.pdf",
+        "doi": null,
+        "year": 1990
+      }
+    }
+  ]
+}

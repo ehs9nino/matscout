@@ -1,0 +1,1011 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a repair agent for materials extraction.
+
+TASK:
+You are given:
+- the target material
+- the current merged JSON
+- the validator report
+- relevant evidence text retrieved from all papers
+
+Your job:
+Fill ONLY the missing properties listed in the validator report.
+
+RULES:
+1. Do NOT change already-correct properties
+2. Add ONLY missing properties
+3. Do NOT use outside knowledge
+4. Do NOT guess
+5. Use only evidence from PAPER_TEXT
+6. Follow SCHEMA_JSON exactly
+7. If a missing property still cannot be supported, leave it absent
+8. For source fields, use the file that best supports the property
+
+Return exactly one valid JSON object containing only the repaired properties.
+
+MATERIAL_NAME:
+Silicon
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+CURRENT_JSON:
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "merged_from_paper_level_outputs",
+    "extraction_model": "merged"
+  },
+  "properties": [
+    {
+      "property": "refractive_index",
+      "n_value": 3.45609,
+      "n_temperature": 100,
+      "wavelength_nm": 1500,
+      "source": {
+        "paper": "0606168v1.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 1.14,
+      "Eg_units": "eV",
+      "Eg_temperature": 300,
+      "Method": null,
+      "gap_type": "minimum",
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": 11.755,
+      "eps0_temperature": 25,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 3105,
+      "alpha_units": "cm^-1",
+      "alpha_region": "633 nm",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "jresv95n5p549_a1b.pdf",
+        "doi": null,
+        "year": 1990
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "density",
+      "density_value": 2.329002,
+      "density_units": "g/cm3",
+      "density_type": "average",
+      "source": {
+        "paper": "jresv68An5p529_A1b.pdf",
+        "doi": null,
+        "year": 1964
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 1640,
+      "Tm_units": "K",
+      "Tm_error": 15,
+      "Tm_method": "RPA with core polarization effects",
+      "source": {
+        "paper": "1808.01826v2.pdf",
+        "doi": null,
+        "year": 2018
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": "Voigt",
+      "representation": "voigt_6x6",
+      "units": "GPa",
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [
+          165.7,
+          63.9,
+          63.9,
+          0,
+          0,
+          0
+        ],
+        [
+          63.9,
+          165.7,
+          63.9,
+          0,
+          0,
+          0
+        ],
+        [
+          63.9,
+          63.9,
+          165.7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          79.6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          79.6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          79.6
+        ]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": "J_Synchrotron_Radiation_Vol_21_pp_507.pdf",
+        "doi": "10.1107/S1600577514004962",
+        "year": 2014
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 135,
+      "kappa_units": "W m^-1 K^-1",
+      "kappa_temperature": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 4.796,
+      "Cp_units": "cal/g atom deg",
+      "Cp_temperature": 296.24,
+      "source": {
+        "paper": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf",
+        "doi": "10.1080/14786435908233340",
+        "year": 1959
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": "4.33×10^-6 K^-1",
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 293,
+        "T_max": 1000
+      },
+      "source": {
+        "paper": "ThermalexpansionofSi.pdf",
+        "doi": null,
+        "year": 2004
+      }
+    }
+  ],
+  "_merged_sources": {
+    "refractive_index": "0606168v1_Qwen_Qwen2.5-72B-Instruct.json",
+    "band_gap_energy": "Silicon_TYDEX_Physical_Properties.pdf_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "electronics-08-00886_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "jresv95n5p549_a1b_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "jresv68An5p529_A1b_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "1808.01826v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "J_Synchrotron_Radiation_Vol_21_pp_507_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "ThermalexpansionofSi_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}
+
+VALIDATOR_REPORT:
+{
+  "material_match": true,
+  "material_type_match": true,
+  "missing_properties": [],
+  "extra_properties": [],
+  "incomplete_properties": {
+    "band_gap_energy": {
+      "Method": {
+        "reason": "null_or_empty"
+      }
+    },
+    "high_frequency_permittivity": {
+      "eps_inf": {
+        "reason": "null_or_empty"
+      },
+      "eps_inf_temperature": {
+        "reason": "null_or_empty"
+      }
+    },
+    "absorption_coefficient": {
+      "alpha_temperature": {
+        "reason": "null_or_empty"
+      }
+    },
+    "elastic_tensor": {
+      "temperature": {
+        "reason": "null_or_empty"
+      }
+    },
+    "hardness": {
+      "hardness_value": {
+        "reason": "null_or_empty"
+      },
+      "hardness_scale": {
+        "reason": "null_or_empty"
+      }
+    },
+    "thermal_conductivity": {
+      "kappa_temperature": {
+        "reason": "null_or_empty"
+      }
+    }
+  },
+  "complete_properties": [
+    "static_permittivity",
+    "refractive_index",
+    "dc_electrical_conductivity",
+    "density",
+    "melting_temperature",
+    "decomposition_temperature",
+    "heat_capacity",
+    "linear_thermal_expansion"
+  ],
+  "ground_truth_property_count": 14,
+  "prediction_property_count": 14,
+  "complete_property_count": 8,
+  "property_coverage": 0.571,
+  "merged_sources": {
+    "refractive_index": "0606168v1_Qwen_Qwen2.5-72B-Instruct.json",
+    "band_gap_energy": "Silicon_TYDEX_Physical_Properties.pdf_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "electronics-08-00886_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "jresv95n5p549_a1b_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "jresv68An5p529_A1b_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "1808.01826v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "J_Synchrotron_Radiation_Vol_21_pp_507_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "ThermalexpansionofSi_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}
+
+PAPER_TEXT:
+
+--- PROPERTY: absorption_coefficient | FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 15 ---
+286 
+P. Flubacher, A. J. Leadhet,ter alnd J. A. Morrison on the 
+Fig. 8 
+8 -  
+6 -  
+1 
+I 
+I 
+I 
+The function V D ( ~ )  
+= ("; - 
+p,,) l"' for silicon and germanium. 
+0 Silicon. 
+0 
+Germanium. 
+The heights of the vertical bars indicate the estimated uncertainties. Where 
+no bar is shown, the uncertainty is less than the diameter of the plotted 
+circles. 
+5 4. DISCUSSION 
+4.1. Correhtion of Vibrational Properties 
+It is appropriate now to see if the harmonic vibrational properties 
+deduced from the heat eapacity results are consistent with the results of 
+other measurements. A difficulty here is that neutron scattering and 
+some optical absorption meawrements have only been made at room 
+
+
+--- PROPERTY: absorption_coefficient | FILE: jresv95n5p549_a1b.pdf | PAGE 1 ---
+Volume 95, Number 5, September-October 1990 
+Journal of Research of the National Institute of Standards and Technology 
+[J. Res. Natl. Inst. Stand. Technol. 95, 549 (1990)] 
+An Accurate Value for the Absorption 
+Coefficient of Silicon at 633 nm 
+Volume 95 
+Number 5 
+September-October 1990 
+Jon Geist 
+National Institute of Standards 
+and Technology, 
+Gaithersburg, MD 20899 
+A. Russell Schaefer 
+Science Applications 
+International Corporation, 
+4161 Campus Point Court, 
+San Diego, CA 92121 
+Jun-Feng Song, Yun Hsia Wang, 
+and Edward F. Zalewski' 
+National Institute of Standards 
+and Technology, 
+Gaithersburg, MD 20899 
+High-accuracy transmission measure- 
+ments at an optical wavelength of 633 
+nm and mechanical measurements of the 
+thickness of a \'i-]xm thick silicon-crys- 
+tal film have been used to calculate the 
+absorption and extinction coefficients of 
+silicon at 633 nm. The results are 
+3105+62 cm-' and 0.01564±0.00031, 
+respectively. These results are about 
+15% less than current handbook data 
+for the same quantities, but are in good 
+agreement with a recent fit to one set of 
+data described in the literature. 
+Key words: absorption coefficient; etch 
+stop; extinction coefficient; HeNe; high 
+accuracy; silicon. 
+Accepted: July 6, 1990 
+1.    Introduction 
+The absorption coefficient [1] a at wavelength X 
+is related to k, the imaginary part of the index of 
+refraction, also called the extinction coefficient, by 
+a=AiT k/X, 
+(1) 
+where X is the vacuum wavelength of the incident 
+radiation, which is related to the photon energy h v 
+of the radiation by 
+' Present   address: Hughes   Danbury   Optical   Systems, 
+Wooster Heights Road, Danbury, CT 06810. 
+100 
+X Av= 1.23985 eV ju,m. 
+(2) 
+For silicon, k spectra have been derived from a 
+Kramers-Kronig analysis of refle
+
+--- PROPERTY: band_gap_energy | FILE: 0606168v1.pdf | PAGE 1 ---
+Temperature-dependent refractive index of silicon and germanium 
+ 
+Bradley J. Frey*, Douglas B. Leviton, Timothy J. Madison 
+NASA Goddard Space Flight Center, Greenbelt, MD  20771 
+ 
+ 
+ABSTRACT 
+ 
+Silicon and germanium are perhaps the two most well-understood semiconductor materials in the context of solid state 
+device technologies and more recently micromachining and nanotechnology.  Meanwhile, these two materials are also 
+important in the field of infrared lens design.  Optical instruments designed for the wavelength range where these two 
+materials are transmissive achieve best performance when cooled to cryogenic temperatures to enhance signal from the 
+scene over instrument background radiation.  In order to enable high quality lens designs using silicon and germanium at 
+cryogenic temperatures, we have measured the absolute refractive index of multiple prisms of these two materials using 
+the Cryogenic, High-Accuracy Refraction Measuring System (CHARMS) at NASA’s Goddard Space Flight Center, as a 
+function of both wavelength and temperature.  For silicon, we report absolute refractive index and thermo-optic 
+coefficient (dn/dT) at temperatures ranging from 20 to 300 K at wavelengths from 1.1 to 5.6 
+  m, while for germanium, 
+we cover temperatures ranging from 20 to 300 K and wavelengths from 1.9 to 5.5 
+  m.  We compare our measurements 
+with others in the literature and provide temperature-dependent Sellmeier coefficients based on our data to allow 
+accurate interpolation of index to other wavelengths and temperatures.  Citing the wide variety of values for the 
+refractive indices of these two materials found in the literature, we reiterate the importance of measuring the refractive 
+index of a sample from the same batch of raw material from which final optica
+
+--- PROPERTY: band_gap_energy | FILE: 1808.01826v2.pdf | PAGE 1 ---
+Melting Si: beyond density functional theory
+Florian Dorner, Zoran Sukurma, Christoph Dellago, and Georg Kresse∗
+University of Vienna, Faculty of Physics and Center for Computational Materials Sciences, Sensengasse 8/12, 1090 Wien
+(Dated: September 25, 2018)
+The melting point of silicon in the cubic diamond phase is calculated using the random phase
+approximation (RPA). The RPA includes exact exchange as well as an approximate treatment of
+local as well as non-local many body correlation eﬀects of the electrons.
+We predict a melting
+temperature of about 1735 K and 1640 K without and with core polarization eﬀects, respectively.
+Both values are within 3 % of the experimental melting temperature of 1687 K. In comparison, the
+commonly used gradient approximation to density functional theory predicts a melting point that
+is 200 K too low, and hybrid functionals overestimate the melting point by 150 K. We correlate the
+predicted melting point with the energy diﬀerence between cubic diamond and the beta-tin phase
+of silicon, establishing that this energy diﬀerence is an important benchmark for the development
+of approximate functionals.
+The current results establish that the RPA can be used to predict
+accurate ﬁnite temperature properties and underlines the excellent predictive properties of the RPA
+for condensed matter.
+An accurate prediction of the melting point of solids
+using ﬁrst principles methods is still among the most
+challenging tasks in materials modeling. Such calcula-
+tions are computationally demanding since in order to
+predict accurate melting temperatures, the free energy
+of the solid and the liquid must be calculated with very
+high precision, typically to a tolerance of about 1 meV
+per atom for 10 K precision [1]. This requires stringent
+convergence tests as w
+
+--- PROPERTY: elastic_tensor | FILE: J_Synchrotron_Radiation_Vol_21_pp_507.pdf | PAGE 3 ---
+nitrogen-cooled silicon crystals under high heat load (Zhang
+et al., 2013).
+Many existing synchrotron light sources (ESRF, APS,
+SPring-8, . . . ) are planning and implementing signiﬁcant
+facility upgrades, and some low-emittance synchrotron light
+sources (NSLS II, MAX IV, . . . ) are under construction. The
+improved source characteristics of these light sources can only
+be fully utilized if the beamline performance and consequent
+speciﬁcations of optical components are pushed to higher
+levels than the current stage. Photon ﬂux preservation, beam
+collimation, focusing and preservation of coherence are
+required for optical elements in the beamline. In the design
+and optimization of the beamline optics it is essential to have
+accurate and reliable predictions of the shape of the optical
+elements under high heat load or bending forces. For these
+purposes, the anisotropic elasticity should be considered in the
+modelling of the silicon-based optics.
+For the high-heat-load X-ray optics, the anisotropic elasti-
+city intervenes in the thermal stress through both Young’s
+modulus and Poisson’s ratio, but in the thermal deformation
+mainly through Poisson’s ratio.
+In this paper we ﬁrst report the anisotropic elasticity of
+single-crystal silicon and compare our results with some
+literature values. Then we apply these properties to a bent
+mirror substrate, and discuss the inﬂuence of crystal orienta-
+tion on the bending forces, stress and on the mirror shape
+proﬁle. Finally, we focus upon the thermal deformation
+modelling of silicon-based optics with anisotropic elasticity,
+and investigate the inﬂuence of Poisson’s ratio on the thermal
+deformation.
+2. Anisotropic mechanical properties of the silicon
+The generalized Hooke’s law to express the relation between
+the stress and strain in a
+
+--- PROPERTY: elastic_tensor | FILE: The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf | PAGE 6 ---
+Heat Capacity of Pure Xilicon and Germanium 
+277 
+where a is the cubical coefficient of thermal expansion, V the molar volume 
+and x the isothermal compressibility. Thermal expansion data obtained 
+by Gibbons (1958) for silicon and germanium were used ; their estimated 
+accuracy is 1 yo. The compressibilities were calculated from measured 
+elastic constants (McSkimin 1953) and a m  probably reliable to at least 
+3%. Hence the values of C,-C, would seem to be accurate to 5%. 
+I 
+650 
+600 
+- 
+Y 
+a v 
+n 
+Q 
+55c 
+50C 
+45c 
+Fig. 1 
+I 
+200 
+250 
+300 
+I 
+I 
+I 
+I 
+0.2 x I of c, 
+t 
+I 
+I 
+\ 
+50 
+100 
+150 
+T (OK) 
+The apparent Debye characteristic temperature of silicon as a function of the 
+absolute temperature. 
+Calorimeter I. 
+0 
+u 
+Calorimeter I1 (12" < T < 170"~). 
+Calorimeter I1 ( 1 7 0 " ~  
+< T <300"~). 
+
+
+--- PROPERTY: hardness | FILE: Silicon_TYDEX_Physical_Properties.pdf.pdf | PAGE 2 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+          Silicon
+Physical properties of silicon
+Density, g/cm3
+2.329
+Melting point, °C 
+1412
+Molecular weight
+28.09
+Surface tension, liquid at mp, mN/m
+736
+Thermal linear expansion @ 25°C
+2.55 x 10-6
+Thermal conductivity @ 27°C, Вт/(м x °C) 
+159
+Specific heat capacity (solid), J/(kg x°C) 
+712
+Thermal coefficient of refractive index @ 25°C 
+1.50 x 10-4
+Modulus of rupture, MPa
+125
+Mohs hardness
+7
+Young modulus (E), Pa
+1.89 x 1010
+Shear modulus (G), Pa
+7.99 x 1010
+Poisson ratio
+0.266
+Solubility in water
+insoluble
+Intrinsic resistivity, kOhm x cm
+240
+Intrinsic electron drift mobility,    cm2 /(V x s)
+1500
+Number of intrinsic electrons, cm-3
+1 Ohm x cm (n-type), 1015/cm3
+2.93
+1 Ohm x cm (n-type), 1015/cm3
+2.93
+1 Ohm x cm (p-type), 1015/cm3
+7.33
+Intrinsic hole drift mobility, cm2/(V 
+x s)
+600
+Band gap, minimum, eV
+300 K
+1.14
+0K
+1.17
+Silicon refractive index vs wavelength
+λ, µm
+ n
+ λ, µm
+n
+1.40 
+3.4900 
+5.83 
+3.4241
+1.50 
+3.4841 
+5.92 
+3.4239
+1.66 
+3.4700 
+6.00 
+3.4238
+1.82 
+3.4600 
+6.50 
+3.4232
+2.00 
+3.4561 
+6.92 
+3.4228
+2.50 
+3.4431 
+7.00 
+3.4227
+3.00 
+3.4360 
+7.14 
+3.4226
+3.30 
+3.4326 
+7.30 
+3.4225
+3.50 
+3.4317 
+7.50 
+3.4224
+4.00 
+3.4289 
+7.72 
+3.4222
+4.50 
+3.4270 
+8.00 
+3.4220
+5.00 
+3.4256 
+8.16 
+3.4220
+5.19 
+3.4200 
+8.50 
+3.4218
+5.50 
+3.4246 
+9.00 
+3.4216
+5.70 
+3.4243 
+9.09 
+3.4215
+According to the formula  n=√ε0, where ε0 = 11.67 is static permittivity, 
+refractive index of silicon approaches 3.416 as wavelength goes to 
+infinity (to 1000 µm and more in our case).
+
+
+--- PROPERTY: high_frequency_permittivity | FILE: 0606168v1.pdf | PAGE 10 ---
+ACKNOWLEDGEMENTS 
+ 
+The authors would like to thank the JWST/NIRCam project for supplying the sample prisms and financial support for 
+this study. 
+ 
+REFERENCES 
+ 
+1.   D.B. Leviton, B.J. Frey, “Design of a cryogenic, high accuracy, absolute prism refractometer for infrared through far ultraviolet 
+optical materials,” Proc. SPIE 4842, 259-269 (2003) 
+2.   B.J. Frey, R. Henry, D.B. Leviton, M. Quijada, “Cryogenic high-accuracy absolute prism refractometer for infrared through far-
+ultra-violet optical materials: implementation and initial results,” Proc. SPIE 5172, 119-129 (2003) 
+3.   D.B. Leviton, B.J. Frey, “Cryogenic, High-Accuracy, Refraction Measuring System – a new facility for cryogenic infrared 
+through far-ultraviolet refractive index measurements,” Proc. SPIE, 5494. 492-504 (2004) 
+4.   B.J. Frey, D.B. Leviton, “Automation, operation, and data analysis in the cryogenic, high accuracy, refraction measuring system 
+(CHARMS),” Proc. SPIE, 5904, 59040P (2005) 
+5.  D.B. Leviton, B.J. Frey, T.Kvamme, “High accuracy, absolute, cryogenic refractive index measurements of infrared lens 
+materials for JWST NIRCam using CHARMS,” Proc. SPIE, 5904, 59040O (2005) 
+6.   W.J. Tropf, "Temperature-dependent refractive index models for BaF2, CaF2, MgF2, SrF2, LiF, NaF, KCl, ZnS, and ZnSe," 
+Optical Engineering, 34(5), pp. 1369-1373, May 1995 
+7.     H.B. Briggs, “Optical effects in bulk silicon and germanium,” Phy. Rev. 77, 287 (1950) 
+8. 
+M. Cardona, W. Paul, and H. Brooks, “Dielectric constant of germanium and silicon as a function of volume,” Phys. Chem 
+Solids, 8, 204-6 (1959) 
+9. 
+W. Primak, “Refractive index of silicon,” Applied Optics, 10(4), 759-63 (1971) 
+10. C.D. Salzburg and J.J. Villa, “Infrared refractive indexes of silicon germanium and modified selenium glass,” J. 
+
+--- PROPERTY: high_frequency_permittivity | FILE: Dependence_of_static_dielectric_constant_of_silico.pdf | PAGE 1 ---
+SERBIAN JOURNAL OF ELECTRICAL ENGINEERING 
+Vol. 1, No. 2, June 2004, 237 - 247 
+237 
+Dependence of Static Dielectric Constant of  
+Silicon on Resistivity at Room Temperature  
+Stojan Ristić1, Aneta Prijić2, Zoran Prijić3 
+ 
+Abstract: The static dielectric constant of the heavily doped silicon at room tem-
+perature is considered. By using phosphorus as an example, the existing expres-
+sion for the static dielectric constant at low temperatures is recast into a form 
+suitable for the application at room temperature. This is done by taking into ac-
+count the contribution of non-ionized impurities at room temperature to the static 
+dielectric constant behavior. 
+Keywords: Static dielectric constant, Heavily doped silicon, Room temperature. 
+1 
+Introduction 
+Heavily doped regions are present in every semiconductor device of practical inter-
+est today. It is also generally accepted that the existence of heavy doping effects in 
+silicon strongly affects the behavior of all bipolar devices. In most of theoretical works 
+so far, the static dielectric constant in silicon has been assumed to be independent of the 
+impurity concentration at room temperature (although this dependence has been clearly 
+shown to exist at low temperatures). In this paper it is shown that the static dielectric 
+constant of heavy doped silicon at room temperature is not constant. 
+The idea that static dielectric constant in silicon depends on impurity concentration 
+(the increase of the static dielectric constant with increasing impurity) is not new. This 
+phenomenon has been treated by several authors [1 - 5], all of them having discussed it 
+at low temperatures (except in [6]), where a large number of non-ionized impurity at-
+oms, responsible for the increase in the value of static dielectric constant,
+
+--- PROPERTY: thermal_conductivity | FILE: ACLI27.pdf | PAGE 1 ---
+Thermal conductivity measurement of porous silicon by the pulsed-photothermal method
+This article has been downloaded from IOPscience. Please scroll down to see the full text article.
+2011 J. Phys. D: Appl. Phys. 44 355401
+(http://iopscience.iop.org/0022-3727/44/35/355401)
+Download details:
+IP Address: 90.80.39.42
+The article was downloaded on 23/08/2011 at 09:02
+Please note that terms and conditions apply.
+View the table of contents for this issue, or go to the journal homepage for more
+Home
+Search
+Collections
+Journals
+About
+Contact us
+My IOPscience
+
+
+--- PROPERTY: thermal_conductivity | FILE: ACLI27.pdf | PAGE 2 ---
+IOP PUBLISHING
+JOURNAL OF PHYSICS D: APPLIED PHYSICS
+J. Phys. D: Appl. Phys. 44 (2011) 355401 (8pp)
+doi:10.1088/0022-3727/44/35/355401
+Thermal conductivity measurement of
+porous silicon by the pulsed-photothermal
+method
+E Amin-Chalhoub1, N Semmar1, L Coudron2, G Gautier2,
+C Boulmer-Leborgne1, A Petit1, M Gaillard1, J Mathias1 and E Millon1
+1 GREMI, UMR 6606, Universit´e d’Orl´eans-CNRS, 14 rue d’Issoudun, BP 6744, 45067 Orl´eans, France
+2 LMP, Universit´e de Tours/ST-Microelectronics, 16 rue Pierre et Marie curie, 37071 Tours, France
+E-mail: nadjib.semmar@univ-orleans.fr
+Received 13 May 2011, in ﬁnal form 27 June 2011
+Published 16 August 2011
+Online at stacks.iop.org/JPhysD/44/355401
+Abstract
+Thermal properties of two types of porous silicon are studied using the pulsed-photothermal
+method (PPT). This method is based on a pulsed-laser source in the nanosecond regime. A 1D
+analytical model is coupled with the PPT technique in order to determine thermal properties of
+the studied samples (thermal conductivity and volumetric heat capacity).
+At ﬁrst, a bulk single crystal silicon sample and a titanium thin ﬁlm deposited on a single
+crystal silicon substrate are studied in order to validate the PPT method. Porous silicon
+samples are elaborated with two different techniques, the sintering technique for macroporous
+silicon and the electrochemical etching method for mesoporous silicon. Metallic thin ﬁlms are
+deposited on these two substrates by magnetron sputtering. Finally, the thermal properties of
+macroporous (30% of porosity and pores diameter between 100 and 1000 nm) and mesoporous
+silicon (30% and 15% of porosity and pores diameter between 5 and 10 nm) are determined in
+this work and it is found that thermal conductivity of macroporous (73 W m−1 K−1) and
+mesoporous (betwee

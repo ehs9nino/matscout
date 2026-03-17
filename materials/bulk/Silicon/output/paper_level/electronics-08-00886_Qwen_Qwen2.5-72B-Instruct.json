@@ -1,0 +1,218 @@
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "electronics-08-00886.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "static_permittivity",
+      "eps0": 11.755,
+      "eps0_temperature": 25,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    }
+  ]
+}

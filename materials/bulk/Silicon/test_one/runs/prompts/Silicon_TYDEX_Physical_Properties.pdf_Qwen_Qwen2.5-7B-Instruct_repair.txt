@@ -1,0 +1,502 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a repair agent for bulk-material property extraction.
+
+TASK:
+You are given:
+1. the target material name
+2. the original paper filename
+3. the schema
+4. the current extracted JSON
+5. the validator report
+6. the original paper text
+
+Your job is to FIX ONLY the missing properties and missing keys reported by the validator.
+
+RULES:
+1. Keep all already-correct extracted properties unchanged.
+2. Add ONLY the missing properties or missing keys from the validator report.
+3. Do NOT invent values.
+4. Do NOT use outside knowledge.
+5. Extract ONLY values explicitly supported by the paper text.
+6. Use exactly the schema field names.
+7. Every property must include:
+   "source": {
+     "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+     "doi": <paper doi or null>,
+     "year": <paper year or null>
+   }
+
+If a missing property still cannot be supported by the paper text, leave it absent.
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Silicon
+
+PAPER_FILENAME:
+Silicon_TYDEX_Physical_Properties.pdf.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-7B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+CURRENT_JSON:
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+    "extraction_model": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "density",
+      "density_value": 2.329,
+      "density_units": "g/cm3",
+      "density_type": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 1412,
+      "Tm_units": "°C",
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": 11.67,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 3.416,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+VALIDATOR_REPORT:
+{
+  "material_match": true,
+  "material_type_match": true,
+  "missing_properties": [
+    "band_gap_energy",
+    "youngs_modulus",
+    "hardness",
+    "thermal_conductivity",
+    "heat_capacity",
+    "linear_thermal_expansion"
+  ],
+  "extra_properties": [],
+  "missing_keys": {}
+}
+
+PAPER_TEXT:
+--- PAGE 1 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+          Silicon
+Usually silicon is considered as the material of choice for systems 
+operating in the Middle Infrared (MIR) region, from 3 to 5 µm. But in 
+fact the material may be used in much broader operating range - from 
+1.2  µm to 1000  µm or even higher.
+Three grades of silicon are produced to optimize transmission in the 
+operation wavelength region: Optical Czochralski Silicon (OCz-Si), Float 
+Zone Silicon (FZ-Si), and High Resistivity Float Zone Silicon (HRFZ-Si). 
+The choice of these grades depends on the wavelength range, element 
+thickness and specific application. We use crystals of appropriate 
+grade (i.e. production technology, conductivity type, and resistance) to 
+guarantee the best transmittance. Main principles of proper material 
+choice are described and demonstrated below. Also note that the 
+transmittance does not depend on the crystal orientation.
+In Fig.1 transmission spectra in NIR (Near Infrared) and MIR ranges 
+are shown. One can see that in 3 to 5 µm range practically there is 
+no difference in transmission of materials of all used grades and 
+resistances. Also, all grades have phonon absorption peaks stipulated 
+by lattice absorption in the 6.5 to 25 µm range. OCz-Si has additional 
+peaks at 5.8 µm, 9.1 µm, and 19.4 µm induced by Oxygen vibration 
+absorption. Due to much less Oxygen concentration (10E16 cm-3 vs. 
+about 10E18 cm-3 in OCz-Si) FZ-Si is free of Oxygen peaks and can be 
+used for more critical applications.
+Lattice absorption, as well as Oxygen absorption, depends on the 
+optical pass of radiation inside the element (roughly on element 
+thickness). It does not depend on resistance. Therefore, thickness is a 
+very critical parameter for silicon usage in the range of 6 - 25  µm. 
+In Fig. 2 the transmission spectra for several thickness values are 
+shown. One can see that in the 3-5 µm range, typically used in 
+pyrometry and thermography, (and even to 6.5 µm) the transmittance 
+dependence on thickness is not substantial. For longer wavelengths 
+absorption becomes significant and transmission is strongly affected 
+by thickness. For 5 mm thick OCz-Si sample average transmission over 
+the 8-10 mm band is less than 32% (for FZ-Si - about 38%) and only 
+18% over the 10-14 µm band (the same for both OCz-Si and FZ-Si).
+However silicon windows with thickness less or about 1 mm can also 
+be successfully used in the second «atmosphere window» 7-14 µm. In 
+this range average transmission of a OCz-Si window with thickness 0.5 
+mm exceeds 51%, and for FZ-Si it is a bit higher (about 51.9%) due to 
+absence of the Oxygen absorption line. 
+Transmission in Far Infrared spectral region is shown in Fig. 3. We 
+note here that starting at 21 µm there is no difference in transmission 
+between FZ-Si and OCz-Si with equal resistance and conductivity 
+type. For such applications (50 µm and more) Tydex offers HRFZ-Si 
+maintaining 50-54% transmission to 1000 µm (and for longer 
+wavelengths on custom request). Materials with the resistance to 30 
+kOhm x cm are available.
+Maximal dimensions for crystals used for the optics production are as 
+follows:
+•	 OCz-Si - 300 mm;
+•	 Fz-Si - 150 mm;
+•	 HRFZ-Si - 150 mm.
+Fig.1 Silicon transmission in the 1 - 25 µm spectral range. Arrows point to  the Oxygen 
+absorption peaks. Sample thickness is 5 mm
+Fig. 2 Transmission of OCz-Si and FZ-Si with respect to thickness
+Fig.3 Silicon transmission, 16-3000 µm. Samples thickness - 5 mm
+
+
+--- PAGE 2 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+          Silicon
+Physical properties of silicon
+Density, g/cm3
+2.329
+Melting point, °C 
+1412
+Molecular weight
+28.09
+Surface tension, liquid at mp, mN/m
+736
+Thermal linear expansion @ 25°C
+2.55 x 10-6
+Thermal conductivity @ 27°C, Вт/(м x °C) 
+159
+Specific heat capacity (solid), J/(kg x°C) 
+712
+Thermal coefficient of refractive index @ 25°C 
+1.50 x 10-4
+Modulus of rupture, MPa
+125
+Mohs hardness
+7
+Young modulus (E), Pa
+1.89 x 1010
+Shear modulus (G), Pa
+7.99 x 1010
+Poisson ratio
+0.266
+Solubility in water
+insoluble
+Intrinsic resistivity, kOhm x cm
+240
+Intrinsic electron drift mobility,    cm2 /(V x s)
+1500
+Number of intrinsic electrons, cm-3
+1 Ohm x cm (n-type), 1015/cm3
+2.93
+1 Ohm x cm (n-type), 1015/cm3
+2.93
+1 Ohm x cm (p-type), 1015/cm3
+7.33
+Intrinsic hole drift mobility, cm2/(V 
+x s)
+600
+Band gap, minimum, eV
+300 K
+1.14
+0K
+1.17
+Silicon refractive index vs wavelength
+λ, µm
+ n
+ λ, µm
+n
+1.40 
+3.4900 
+5.83 
+3.4241
+1.50 
+3.4841 
+5.92 
+3.4239
+1.66 
+3.4700 
+6.00 
+3.4238
+1.82 
+3.4600 
+6.50 
+3.4232
+2.00 
+3.4561 
+6.92 
+3.4228
+2.50 
+3.4431 
+7.00 
+3.4227
+3.00 
+3.4360 
+7.14 
+3.4226
+3.30 
+3.4326 
+7.30 
+3.4225
+3.50 
+3.4317 
+7.50 
+3.4224
+4.00 
+3.4289 
+7.72 
+3.4222
+4.50 
+3.4270 
+8.00 
+3.4220
+5.00 
+3.4256 
+8.16 
+3.4220
+5.19 
+3.4200 
+8.50 
+3.4218
+5.50 
+3.4246 
+9.00 
+3.4216
+5.70 
+3.4243 
+9.09 
+3.4215
+According to the formula  n=√ε0, where ε0 = 11.67 is static permittivity, 
+refractive index of silicon approaches 3.416 as wavelength goes to 
+infinity (to 1000 µm and more in our case).

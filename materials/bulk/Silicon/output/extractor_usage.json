@@ -1,0 +1,159 @@
+{
+  "0606168v1.pdf": {
+    "prompt_tokens": 15288,
+    "completion_tokens": 157,
+    "total_tokens": 15445,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "1808.01826v2.pdf": {
+    "prompt_tokens": 9048,
+    "completion_tokens": 1396,
+    "total_tokens": 10444,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "ACLI27.pdf": {
+    "prompt_tokens": 11270,
+    "completion_tokens": 1693,
+    "total_tokens": 12963,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "Dependence_of_static_dielectric_constant_of_silico.pdf": {
+    "prompt_tokens": 8662,
+    "completion_tokens": 153,
+    "total_tokens": 8815,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "J_Synchrotron_Radiation_Vol_21_pp_507.pdf": {
+    "prompt_tokens": 18125,
+    "completion_tokens": 1882,
+    "total_tokens": 20007,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "Silicon_TYDEX_Physical_Properties.pdf.pdf": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 751,
+    "total_tokens": 4078,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf": {
+    "prompt_tokens": 18017,
+    "completion_tokens": 203,
+    "total_tokens": 18220,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+  },
+  "ThermalexpansionofSi.pdf": {
+    "prompt_tokens": 10710,
+    "completion_tokens": 181,
+    "total_tokens": 10891,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "electronics-08-00886.pdf": {
+    "prompt_tokens": 12419,
+    "completion_tokens": 1492,
+    "total_tokens": 13911,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "jresv68An5p529_A1b.pdf": {
+    "prompt_tokens": 9727,
+    "completion_tokens": 165,
+    "total_tokens": 9892,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "jresv95n5p549_a1b.pdf": {
+    "prompt_tokens": 12542,
+    "completion_tokens": 174,
+    "total_tokens": 12716,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  }
+}

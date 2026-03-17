@@ -1,0 +1,247 @@
+{
+  "material": "Silicon",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "merged_from_paper_level_outputs",
+    "extraction_model": "merged"
+  },
+  "properties": [
+    {
+      "property": "refractive_index",
+      "n_value": 3.45609,
+      "n_temperature": 100,
+      "wavelength_nm": 1500,
+      "source": {
+        "paper": "0606168v1.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 1.14,
+      "Eg_units": "eV",
+      "Eg_temperature": 300,
+      "Method": null,
+      "gap_type": "minimum",
+      "source": {
+        "paper": "Silicon_TYDEX_Physical_Properties.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": 11.755,
+      "eps0_temperature": 25,
+      "source": {
+        "paper": "electronics-08-00886.pdf",
+        "doi": "10.3390/electronics8080886",
+        "year": 2019
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 3105,
+      "alpha_units": "cm^-1",
+      "alpha_region": "633 nm",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "jresv95n5p549_a1b.pdf",
+        "doi": null,
+        "year": 1990
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "density",
+      "density_value": 2.329002,
+      "density_units": "g/cm3",
+      "density_type": "average",
+      "source": {
+        "paper": "jresv68An5p529_A1b.pdf",
+        "doi": null,
+        "year": 1964
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 1640,
+      "Tm_units": "K",
+      "Tm_error": 15,
+      "Tm_method": "RPA with core polarization effects",
+      "source": {
+        "paper": "1808.01826v2.pdf",
+        "doi": null,
+        "year": 2018
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": "Voigt",
+      "representation": "voigt_6x6",
+      "units": "GPa",
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [
+          165.7,
+          63.9,
+          63.9,
+          0,
+          0,
+          0
+        ],
+        [
+          63.9,
+          165.7,
+          63.9,
+          0,
+          0,
+          0
+        ],
+        [
+          63.9,
+          63.9,
+          165.7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          79.6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          79.6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          79.6
+        ]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": "J_Synchrotron_Radiation_Vol_21_pp_507.pdf",
+        "doi": "10.1107/S1600577514004962",
+        "year": 2014
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 135,
+      "kappa_units": "W m^-1 K^-1",
+      "kappa_temperature": null,
+      "source": {
+        "paper": "ACLI27.pdf",
+        "doi": "10.1088/0022-3727/44/35/355401",
+        "year": 2011
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 4.796,
+      "Cp_units": "cal/g atom deg",
+      "Cp_temperature": 296.24,
+      "source": {
+        "paper": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra.pdf",
+        "doi": "10.1080/14786435908233340",
+        "year": 1959
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": "4.33×10^-6 K^-1",
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 293,
+        "T_max": 1000
+      },
+      "source": {
+        "paper": "ThermalexpansionofSi.pdf",
+        "doi": null,
+        "year": 2004
+      }
+    }
+  ],
+  "_merged_sources": {
+    "refractive_index": "0606168v1_Qwen_Qwen2.5-72B-Instruct.json",
+    "band_gap_energy": "Silicon_TYDEX_Physical_Properties.pdf_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "electronics-08-00886_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "jresv95n5p549_a1b_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "jresv68An5p529_A1b_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "1808.01826v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "J_Synchrotron_Radiation_Vol_21_pp_507_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "ACLI27_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "The heat capacity of pure silicon and germanium and properties of their vibrational frequency spectra_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "ThermalexpansionofSi_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}
