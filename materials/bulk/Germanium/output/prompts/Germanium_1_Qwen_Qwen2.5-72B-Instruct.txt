@@ -1,0 +1,501 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Germanium
+2. Extract information ONLY for Germanium
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "Germanium_1.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Germanium, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Germanium
+
+PAPER_FILENAME:
+Germanium_1.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: Germanium_1.pdf | PAGE 1 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+          Germanium
+Among other materials for IR applications Tydex uses Germanium 
+showing good transmission in 2-15 µm range. Due to high refractive 
+index Ge lenses became very useful components of IR imaging systems 
+operating in both “atmosphere windows”: 3-5 and 8-12 microns.
+Both monocrystalline and polycrystalline Ge may be used for 
+manufacturing of optical components. We produce Germanium lenses 
+and windows for infrared thermal imaging applications and pyrometry 
+(see our webpage Germanium windows and lenses for thermography). 
+Also such components for spectroscopy as ATR prisms, detector 
+windows, and IR Polarizers are available.
+Ge is also good electromagnetic interference (EMI) shielding 
+material. Its special grade called EMI for its ability to shield against 
+electromagnetic interference has become increasingly important for 
+modern military applications where other signals (within millimeter 
+and centimeter range) can be strong enough to make nearby IR 
+systems ineffective. Typical resistance for EMI grade Germanium is 
+about 4 Ohm x cm but it depends on required level of spurious signal 
+suppression. Using Ge window with such resistance these signals are 
+effectively shorted out and the IR system shows good performance.
+Below you can find list of main properties of Germanium as well as its 
+transmission and absorption spectra.
+Tab. 1. Physical properties of Germanium
+Atom number
+32
+Atom weight
+72.6
+Crystal structure
+diamond cubic
+Lattice constant at 25oC, A
+5.657
+Density (298 K), g/cm3
+5.323
+Atomic density, atoms/cm3
+4.42 × 1022
+Surface tension, liquid at melting point, mN/m
+650
+Modulus of rupture, MPa
+PSI
+72.4
+1.05×104
+Mohs hardness
+6
+Vickers hardness, 25 gm load, kg/mm2
+746 (52 Ohm x cm)
+Fracture toughness, MPa1/2
+1.004 (110 fracture plane)
+Thermal shock resistance, °C
+125
+Poisson’s ratio , 125-375 K
+0.278
+Elastic constants, 25°C, cm2/dyne
+S11 = 9.685 × 10-13
+S12 = -2.70 × 10-13
+S44 = 14.94 × 10-13
+Elastic coefficients, 25°C, dynes/cm2
+C11 = 13.16 × 1011
+C12 = 5.09 × 1011
+C44 = 6.69 × 1011
+Young’s modulii, 25°C, dynes/cm2
+Y100 = 10.33 × 1011
+Y110 = 13.80 × 1011
+Y111 = 15.55 × 1011
+Shear modulii, 25°C, dynes/cm2
+M100 = 6.69 × 1011
+M100 = 4.1 × 1011
+M111 = 4.9 × 1011
+Tab. 2. Thermal properties of Germanium
+Melting temperature, oC
+937
+Boiling temperature, oC
+2830
+Specific thermal capacity (0-100°C), kal/g x degreeoC
+0.074
+Latent heat of fusion:
+kal/mol
+8100
+J/g
+466.5
+Latent heat of vaporization, J/g
+4602
+Coefficient of linear thermal expansion (293 K), cm/degree
+6.1 × 10-6
+Heat capacity, 25°C, J/(kg x K)
+322
+Tab. 3. Electronic properties of Germanium
+Band gap, direct (300 K), eV
+0.67
+Intrinsic carriers concentration (300 K), cm-6
+p, n=5.5 × 1026
+Intrinsic drift mobility (300 K), cm2/vs:
+electrons
+3800
+holes
+1820
+Diffusion coefficient (300 K), cm2/sec:
+electrons
+101
+holes
+49
+Intrinsic resistivity (300 K), Ohm x cm
+52
+Number of intrinsic electrons, cm-3
+2.12 × 1013
+1 Ohm x cm (n-type) is equal to, 1015/cm-3
+1.1
+1 Ohm x cm (n-type) is equal to, 1015/cm-3
+2.3
+Tab. 4. Chemical properties of Germanium
+Solubility
+In water at 20°C, g/100cm3
+insoluble
+In acids
+soluble
+Thickness of Germanium window required to withstand pressure 
+differential at opposite sides may be calculated by the following 
+equation:
+Thk = √( 1.1 x P x r² x SF/MR),
+where:
+P = Pressure difference (PSI),
+r = Unsupported radius (mm),
+SF = Safety factor (4 to 6) (suggested range, may use other factors),
+MR = Modulus of rupture (PSI).
+For example window with diameter 100 mm and unsupported radius 
+45 mm used in environment with pressure differential of 1 atmosphere 
+should have thickness of ~4.0 mm (safety factor 5).
+Fig. 1. Linear thermal expansion coefficient and thermal conductivity of Germanium 
+vs temperature.
+
+
+--- FILE: Germanium_1.pdf | PAGE 2 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+Germanium exhibits low absorption of infrared radiation in 
+wavelength range of 2 to 12 µm. The band gap of 0.67 eV in 
+Germanium is responsible for the increase in absorption in the 
+short wavelength range. The lattice (phonon) absorption bands are 
+responsible for the long wavelength absorption.
+At high temperature optical grade germanium is subject to excessive 
+absorption due to increased number of thermally generated holes. As 
+it can be seen from spectra absorption growth becomes important at 
+temperatures over about 45°C.
+Free carrier (electron and hole) absorption and lattice (phonon) 
+absorption account for the IR absorption in the optical range. Holes 
+in Ge absorb more energy than electrons in this range. For nearly 
+electrically neutral Ge, number of holes times number of electrons is 
+constant. The number of holes present can be reduced by increasing 
+the number of electrons by the addition of group V atoms (donors) 
+to the Ge. This lowers resistivity. Excessive addition of donors leads to 
+excessive electron concentration and increased absorption.
+Tab. 5. Refractive index of Germanium.
+λ, µm
+n( λ )
+λ, µm
+n( λ )
+λ, µm
+n( λ )
+2.0
+4.1079
+9.5
+4.0056
+12.3
+4.0038
+2.5
+4.0653
+10.0
+4.0052
+12.7
+4.0036
+3.0
+4.0446
+10.6
+4.0048
+13.0
+4.0035
+4.0
+4.0255
+11.0
+4.0045
+13.3
+4.0034
+5.0
+4.0170
+11.3
+4.0043
+14.0
+4.0032
+6.0
+4.0122
+11.5
+4.0042
+14.1
+4.0031
+7.0
+4.0092
+11.7
+4.0041
+15.0
+4.0029
+8.0
+4.0074
+11.9
+4.0040
+15.6
+4.0027
+8.5
+4.0067
+12.0
+4.0039
+16.0
+4.0026
+9.0
+4.0061
+Usually material with the following properties is used for optical com-
+ponent manufacturing:
+Tab. 6.
+Orientation
+111
+Orientation deviation, arc.deg.
+<= 2
+Conductivity type
+n
+Specific resistance, Ohm x cm
+5 - 40
+Refractive index inhomogeneity, Δn
+<= 2 x 10-4
+Dislocations density, cm-2
+<= 1 x 104
+Transmission of 1 mm thick sample, %
+>= 46.8 at 10.6 µm
+> 46 from 2.5 to 11 µm
+Internal scattering coefficient at 2.5 µm, %
+<= 5
+Fig. 2. Typical optical grade Germanium transmission (sample thickness – 2 mm).
+Fig. 3. Typical Germanium coefficient of absorption.
+Fig. 5. Absorption vs resistivity of Germanium.
+          Germanium
+Fig. 4 Absorption vs temperature at 10.6 micron.
+
+
+--- FILE: Germanium_1.pdf | PAGE 3 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+Different shapes of optical components are available – spherical, 
+elliptical, rectangular, plano-plano, plano-convex/concave, meniscus, 
+wedges, rods. Overall dimensions available – from 2 mm to 250 mm for 
+monocrystal and to 300 mm for polycrystal.
+Please pay attention that this article is only for your information. We 
+do not supply Germanium in blanks or as raw material. Our standard 
+products are finished (polished, coated) parts.
+          Germanium

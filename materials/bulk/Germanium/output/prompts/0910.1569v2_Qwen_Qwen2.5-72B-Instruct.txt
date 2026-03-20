@@ -1,0 +1,585 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Germanium
+2. Extract information ONLY for Germanium
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "0910.1569v2.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Germanium, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Germanium
+
+PAPER_FILENAME:
+0910.1569v2.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: 0910.1569v2.pdf | PAGE 1 ---
+THERMAL EXPANSION OF GERMANIUM ISOTOPES AT LOW TEMPERATURE 
+ R. COLELLA (A)
+ B. REINHART (B)
+ E. ALP (C)
+ E. E. HALLER (D)
+A.) Department of Physics, Purdue University, West Lafayette IN  47907-2036 
+B.)  Purdue Technology Center, Nesch LLC, 9800 Connecticut Drive, Crown Point IN 46307 
+C.) Advanced Photon Source, Argonne National Laboratory, Argonne IL 60439 
+D.) University of California, Berkeley, Lawrence Berkeley Laboratory, Berkeley, CA 94720  
+PACS number: 31.30.Gs 
+ABSTRACT 
+The focus of this paper is the vanishing of the thermal expansionα in certain diamond –like 
+semiconductors.  In silicon α becomes zero at T = 122. K.  In germanium the situation is less clear.  
+Previous investigations show that in natural germanium a zero in α is reported at 15.5 K and that a 
+second zero for T > 30 K is not observed.  This paper reports on data taken on four monoisotopic Ge 
+crystals.  All plots of lattice parameter vs temperature shows a minimum between 40 and 50 K.  The 
+minimum is very deep for 70Ge, which also shows anomalous behaviour for the thermal 
+expansion .
+α The data are discussed with ab initio theoretical results obtained by Debernardi and 
+Cardona.  Some data do not support the Virtual Crystal Approximation. 
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 2 ---
+ 
+ 
+2
+ 
+The starting point of this Brief Report is the realization that the thermal expansion of Silicon 
+changes sign at T = 122 K: it is positive for temperatures ABOVE 122 K and negative for 
+temperatures below.  The thermal expansion 
+(T)
+α
+is defined as Δ a /a and depends in 
+a complicated way on the lattice dynamics of the crystal. The thermal expansion is related to an 
+average Grüneisen parameter G which is positive, in general, and generates a positive thermal 
+expansion coefficient (1). The zero in α at 122 K is due to a NEGATIVE Grüneisen parameter of the 
+TA phonons at the edge of the zone.  The negative G at the zone edge (TA) can be explained by  
+making use of "ab initio" calculations developed by Debernardi and Cardona (2).  A good explanation 
+can be found in a theoretical treatment (3) due to Xu, Wang, Chan and Ho. The existence of a zero in 
+α  (T) is an anomaly due to a combination of several factors and to peculiarities of the diamond 
+crystal structure. Curiously enough, the Grüneisen parameter is always positive in diamond, and there 
+is no zero in α  (T).   
+What about germanium, which has the same crystal structure as diamond and silicon?  The 
+temperature dependence of the lattice constants for five isotopes of germanium (70Ge, 72Ge, 73Ge, 
+74Ge, 76Ge and natural Ge) were calculated from ab initio electronic theory within the quasi harmonic 
+approximation.4  Agreement with experiment is good except for 73Ge.  The theory developed by 
+Debernardi and Cardona using perturbation theory in a density-functional framework (2)            
+predicts that  α  (T) for silicon and germanium has TWO ZEROS, both at low temperature. Looking at 
+a  table of measured values of α  vs. T  in Ref. 5, Table 2, we see that α  for Ge has a well defined 
+zero at T = 15.5 K.  The second zero should be found at higher temperature. The data for the second 
+zero in Ref. 5 are sparse and are taken from the literature.  In other words, the high temperature zero is 
+not directly available from the data of Ref. 5.  Nonetheless the authors of Ref. 5 (Smith and White) 
+present a plot in Fig. 5 which shows the calculated variation of the average Grüneisen parameter G of 
+Ge vs. T (it is called γ  in Ref. 5; it is proportional to α ).  It shows that G is positive at high 
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 3 ---
+ 
+ 
+3
+ 
+temperature; as the temperature decreases it becomes zero at about 40 K, it is then negative, it 
+becomes zero again at T = 15.5 K, and then it is positive again up to T = 0 K.  The temperature 
+interval 15.5 - 40 K is a region in which the thermal expansion is negative.  However, the experimental 
+data, namely, the plots of lattice parameter vs. temperature, which are used to derive the temperature 
+dependence ofα and the average  Grüneisen parameter G, are not given, and it is not clear that a zero 
+in α  has actually been observed at T > 30 K.   The calculations (ab initio, Ref. 2) and the data show 
+the double zero discussed for Ge, even though the results are for GaAs.  However, GaAs and Ge are 
+almost the same, in this regard. 
+The experiments on Ge described in Ref. 5 have been done using a "natural" Ge sample, whose 
+atomic mass is 72.64 atomic mass units (amu). It would be of interest to determine the temperature 
+dependence of α  (T) vs. T for different isotopes, and see how they contribute to the "average"α  
+values used to calculate the plot of γ  vs. T in Fig. 5 of Ref. 5. 
+For all these reasons we felt that the behavior of Germanium at temperatures below 40 K was not 
+well characterized and that the plots of lattice parameter vs. T should be done with very high 
+accuracy, using monoisotopic crystals.  Four isotopically enriched bulk Ge crystals have been used in 
+this study, with the following degrees of enrichment: 85.1 % for 76Ge, 96.8 % for 74Ge, 96.0 % for 
+73Ge, 96.3 % for 70Ge. These are the same crystals used in our previous experiment described in     
+Ref. 6. One of the advantages of using bulk crystals is that they have very low dislocation densities, 
+and therefore they are extremely perfect and yield very sharp x-ray rocking curves, a primary 
+requirement for high resolution.   More details on sample preparation are given in Refs. 6 and 7. The 
+experimental technique (backscattering) used to measure lattice parameters with high accuracy (say: a 
+few parts per million for Δ a /a) is described in detail in Ref. 6 and will not be repeated here.  Figures 
+1 through 4 are the experimental plots of lattice parameter vs. T for 4 different isotopes.  Note that one 
+increment in lattice parameter on the vertical scale corresponds to 
+-5
+2 x 10 Å and that the temperature 
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 4 ---
+ 
+ 
+4
+ 
+increment on the horizontal scale corresponds to 1 K.  The good quality of the data suggest an overall 
+accuracy of about 2 ppm (parts per million), except for Fig. 4, reporting data for 76Ge.  In all these 
+plots the smoothed profiles (black continuous line) are splines, obtained by means of polynomial 
+expressions. The fact that the smoothed profiles are so close to the experimental points gives some 
+confidence in the accuracy with which the lattice parameters and the thermal expansion coefficient α  
+(see Fig.7) are obtained from these measurements. 
+Fig. 6 has been plotted using a vertical increment of which
+-4
+2 x 10  Å which is ten times larger than 
+the value used in Figs. 1 to 5.  The important features present in all previous plots are no longer 
+visible. So, an accuracy of 
+-5
+2 x 10 Å, which is a respectable value for routine work, would not reveal 
+any special feature in the plots of Δ a/a.  Notice that the plots of Fig. 6 tell you very clearly that at 0 K 
+the lattice parameters of the various isotopes are different by sizeable amounts, but they do not tell 
+you anything about the temperature dependence of the various isotopic species between, say, 0 K  and 
+100 K.   
+It is new and valuable information, not available anywhere before this work.  All plots show a 
+minimum between 40 and 50 K, which means that all isotopes exhibit a zero value in the thermal 
+expansion coefficient. The minimum is barely visible for 73Ge and NatGe, but it is prominent in the 
+plot of 70Ge (see Fig. 1). There is no question that the isotope effect on lattice constants is much 
+stronger for 70Ge than for the other isotopes and for NatGe  (M = 72.6) An important anomaly 
+immediately strikes us: while the general rule is that isotopes with heavier nuclei have smaller lattice 
+constants, because phonon frequencies are inversely proportional to the 
+square roots of the nuclear masses, an important exception is immediately visible: the lattice constant 
+of 73Ge at 0 K is LARGER than that of  NatGe  (M = 72.64). This result casts some doubts on the 
+validity of the so called: "Virtual Crystal Approximation", which consists in treating a crystal, which 
+in general is a mixture of different isotopes, as a monoisotopic substance with  a nuclear mass equal to 
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 5 ---
+ 
+ 
+5
+ 
+the "average" value. In the case of Germanium this value would be: 72.64 amu.  If we consider the 
+thermal expansion coefficient α , again we see that 70Ge shows a much larger effect (namely: a 
+deeper minimum) than all other isotopes, including  NatGe  (see Fig. 7).  Note that in the plot of Fig. 7 
+an ordinate equal to zero corresponds to a minimum in the plots of lattice parameters vs. T.  
+Considering the intersection of a horizontal straight line (parallel to the T axis) with ordinate = 0, it is 
+clear that these intersections correspond to different temperatures. In other words, the minima in the 
+plots of 70Ge, 73Ge, 74Ge, 76Ge, and NatGe  are observed at DIFFERENT TEMPERATURES, with the 
+largest deviation occurring for 70Ge.   
+In conclusion, all Ge isotopes investigated in this work present a zero in their respective thermal 
+expansion data as a function of temperature.  Anomalous behavior is observed for 73Ge (a breaking 
+down of the Virtual Crystal Approximation? See Ref. 8) and for 70Ge, for its large value of thermal 
+expansion at low T.   
+FIGURE CAPTIONS 
+Fig. 1: Lattice parameter of  70Ge vs. temperature 
+Fig. 2: Lattice parameter of  73Ge vs. temperature 
+Fig. 3: Lattice parameter of  74Ge vs. temperature 
+Fig. 4: Lattice parameter of  76Ge vs. temperature 
+Fig. 5: Lattice parameter of natural germanium vs. temperature (M = 72.64 amu) 
+Fig. 6 The same as for Figs. 1, 2, 3, 4, and 5, except that the scale of the ordinates is                   
+10-4Å/division, instead of 2 x 10-5Å/division. 
+ 
+ 
+ 
+ 
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 6 ---
+ 
+ 
+6
+ 
+Let us define a quantity we can call “SENSITIVITY” (S) which is the ratio of an increment in the 
+axis of the ordinates, typically in hundredths or thousandths of an Å, divided by a corresponding 
+increment obtainable from the plot, typically in mm.  S turns out to be equal to 10-6 for plot n. 5, and 
+to 5.88 x 10-6 for plot n. 6.  This means that S is 5.88 times greater for plot n. 6 than for plot n. 5.  In 
+other words, a given fluctuation in the counting rate Δu will produce an excursion in the axis of the 
+ordinates which is 5.88 times smaller in plot n. 6 when compared with plot n. 5.  This difference is 
+just the result of using different scales in the axes of the ordinates. 
+Fig. 7: Thermal expansion coefficient vs temperature.  Calculated from plots of lattice parameter 
+vs. temperature, after smoothing. 
+REFERENCES 
+1. M. Cardona, Personal Communication. 
+2. A. Debernardi and M. Cardona, Phys. Rev. B 54, 11305 (1996) 
+3. C.H. Xu, C.Z. Wang, C.T. Chan, and K.M. Ho, Phys. Rev. B 43, 5024 (1991).  
+4. Y. Ma and J.S. Tse, Solid State Commun., 143, 161 (2007). 
+5. T.F. Smith and G.K. White, J. Phys. C: Solid State Phys., 8 2031 (1975).  
+6. M.Y. Hu, H. Sinn, A. Alatas, W. Sturhahn, E.E. Alp, H.-C. Wille, Yu.V. Shvyd’ko, J.P. Sutter, 
+J. Bandaru, E.E. Haller, V.I. Ozhogin, S. Rodriguez, R. Colella, E. Kartheuser, and M.A. 
+Villeret, Phys. Rev. B 67, 113306 (2003).  
+7. K. Itoh, W.L. Hansen, E.E. Haller, J.W. Farmer, V.I. Ozhogin, A. Rudnev, and A. Tikhomirov, 
+J. Mater. Res. 8, 1341 (1993). 
+8. F. Widulle, J. Serrano, and M. Cardona, Phys. Rev. B 65, 075206 (2002). 
+ 
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 7 ---
+ 
+ 
+7
+ 
+Acknowledgments 
+The authors are deeply indebted to Professor Manuel Cardona for his help and explanations, in 
+dealing with the data reported in this work.   
+Thanks are also due to Professor Sergio Rodriguez who suggested this research topic to R.C. and 
+played an instrumental role in procuring the monoisotopic crystalline samples. 
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 8 ---
+0
+20
+40
+60
+80
+100
+Temperature (K)
+5.65246
+5.65248
+5.6525
+5.65252
+5.65254
+5.65256
+Lattice Parameter (Angstroms)
+Ge
+70 Lattice vs Temperature
+(Spline ﬁt and data)
+FIG 1
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 9 ---
+0
+20
+40
+60
+80
+100
+Temperature (K)
+5.65234
+5.65236
+5.65238
+5.6524
+5.65242
+5.65244
+Lattice Parameter (Angstroms)
+Ge
+73 Lattice vs Temperature
+(Spline ﬁt and data)
+FIG 2
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 10 ---
+0
+20
+40
+60
+80
+100
+Temperature (K)
+5.65226
+5.65228
+5.6523
+5.65232
+5.65234
+Lattice Parameter (Angstroms)
+Ge
+74 Lattice vs Temperature
+(Spline ﬁt and data)
+FIG 3
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 11 ---
+0
+20
+40
+60
+80
+100
+Temperature (K)
+5.65223
+5.65225
+5.65227
+5.65229
+5.65231
+5.65233
+Lattice Parameter (Angstroms)
+Ge
+76 Lattice vs Temperature
+(Spline ﬁt and data)
+FIG 4
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 12 ---
+0
+20
+40
+60
+80
+100
+Temperature (K)
+5.65232
+5.65234
+5.65236
+5.65238
+5.6524
+5.65242
+Lattice Parameter (Angstroms)
+Ge
+Nat Lattice vs Temperature
+(Spline ﬁt and data)
+FIG 5
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 13 ---
+0
+20
+40
+60
+80
+100
+Temperature (K)
+5.652
+5.6521
+5.6522
+5.6523
+5.6524
+5.6525
+5.6526
+Lattice Parameter (Angstroms)
+Ge Isotope Lattice Parameter vs Temperature
+Ge 70
+Ge 73
+Ge Nat
+Ge 74
+Ge 76
+Ge 70 data
+Ge 73 data
+Ge Nat data
+Ge 74 data
+Ge 76 data
+FIG 6
+
+
+--- FILE: 0910.1569v2.pdf | PAGE 14 ---
+3
+13
+23
+33
+43
+53
+63
+Temperature (K)
+−4e−07
+−2e−07
+0
+2e−07
+4e−07
+Thermal Expansion Coeﬃcient / T(K)
+Ge Isotope Thermal Expansion Coeﬃcient
+Ge 70 tec
+Ge 73 tec
+Ge Nat tec
+Ge 74 tec
+Ge 76 tec
+FIG 7

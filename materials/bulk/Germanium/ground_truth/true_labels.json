@@ -1,0 +1,227 @@
+{
+  "material": "Germanium",
+  "material_type": "bulk",
+  "properties": [
+
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 0.7437,
+      "Eg_units": "eV",
+      "Eg_temperature": 0,
+      "Method": "Experiment",
+      "gap_type": "indirect",
+      "source": {
+        "journal": "American Journal of Physics",
+        "year": 1986,
+        "doi": null,
+        "title": "Undergraduate experiment: Determination of the band gap in germanium and silicon",
+        "url": "UndergraduateBandgapexptkirkupplacido1986.pdf"
+      }
+    },
+
+
+    {
+      "property": "static_permittivity",
+      "eps0": 16.2,
+      "source": {
+        "journal": "Journal of Physics: Condensed Matter",
+        "year": 2017,
+        "doi": null,
+        "title": "Casimir free energy of dielectric films: Classical limit, low-temperature behavior and control",
+        "url": "Casimir_free_energy_of_dielectric_films_Classical_.pdf"
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "journal": null,
+        "quartile": null,
+        "year": null,
+        "doi": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.0357,
+      "n_temperature": 295,
+      "wavelength_um": 3.39,
+      "source": {
+        "journal": "SPIE Proceedings",
+        "year": 2016,
+        "title": "Refractive index measurements of Ge",
+        "url": "Burnett-SPIE-2016.pdf"
+      }
+    },
+
+    
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 0.1796,
+      "alpha_units": "cm^-1",
+      "alpha_region": "LWIR (10 µm)",
+      "alpha_temperature": 300,
+      "source": {
+        "journal": "Applied Optics",
+        "quartile": "Q1",
+        "year": 2020,
+        "doi": "10.1364/AO.390374",
+        "title": "Long-wave infrared absorption measurement of undoped germanium using photothermal common-path interferometry",
+        "url": "LongwaveinfraredGermanium.pdf"
+      }
+    },
+
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": 3.85e-5,
+      "sigma_dc_units": "S/cm",
+      "sigma_dc_temperature": 77,
+      "sigma_dc_type": "p-type single-crystal HPGe",
+      "source": {
+        "journal": "Applied Physics A",
+        "quartile": "Q2",
+        "year": 2018,
+        "doi": "10.1007/s00339-018-1803-2",
+        "title": "Electrical conductivity of high-purity germanium crystals at low temperature",
+        "url": "Electrical_conductivity_of_high-purity_germanium_c.pdf"
+      }
+    },
+
+   
+
+    {
+      "property": "density",
+      "density_value": 5.30,
+      "density_units": "g/cm3",
+      "density_type": "single-crystal germanium",
+      "source": {
+        "journal": "Physical Review B / related literature cited in study",
+        "quartile": "Q1",
+        "year": 2021,
+        "author": "M. V. Kondrin et al.",
+        "doi": null,
+        "title": "Intrinsic planar defects in germanium and their contribution to the excess specific heat at high temperatures",
+        "url": "ge-12.pdf"
+      }
+    },
+
+
+    {
+      "property": "melting_temperature",
+      "Tm": 1211.4,
+      "Tm_units": "K",
+      "Tm_error": null,
+      "Tm_method": "experimental",
+      "source": {
+        "journal": "Materials Science Forum",
+        "quartile": "Q3",
+        "year": 2005,
+        "author": "C. C. Yang and Q. Jiang",
+        "doi": null,
+        "title": "Effect of pressure on melting temperature of silicon and germanium",
+        "url": "msf2005475-4791893.pdf"
+      }
+    },
+
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "journal": null,
+        "quartile": null,
+        "year": null,
+        "doi": null,
+        "note": null
+      }
+    },
+
+    
+
+    {
+      "property": "elastic_tensor",
+      "tensor_type": "stiffness",
+      "representation": "voigt_6x6",
+      "units": "GPa",
+
+      "C_voigt": [
+        [165.7, 63.9, 63.9, 0, 0, 0],
+        [63.9, 165.7, 63.9, 0, 0, 0],
+        [63.9, 63.9, 165.7, 0, 0, 0],
+        [0, 0, 0, 79.6, 0, 0],
+        [0, 0, 0, 0, 79.6, 0],
+        [0, 0, 0, 0, 0, 79.6]
+      ],
+
+      "temperature": 300,
+
+      "source": {
+        "journal": "Journal of Synchrotron Radiation",
+        "year": 2014,
+        "doi": null
+      }
+    },
+
+   {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "journal": null,
+        "quartile": null,
+        "year": null,
+        "doi": null
+      }
+    },
+
+
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 70,
+      "kappa_units": "W m^-1 K^-1",
+      "kappa_temperature": 300,
+      "source": {
+        "journal": "SPIE Proceedings",
+        "quartile": null,
+        "year": 1998,
+        "author": "A.K. Freund et al.",
+        "doi": null
+      }
+    },
+
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "journal": null,
+        "quartile": null,
+        "year": null,
+        "doi": null
+      }
+    },
+
+   {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 0,
+        "T_max": 100
+      },
+      "source": {
+        "journal": "Physical Review B / related low-temperature study",
+        "year": 2010,
+        "doi": null,
+        "title": "Thermal expansion of germanium isotopes at low temperature"
+      }
+    }
+
+  ]
+}

@@ -1,0 +1,1042 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Germanium
+2. Extract information ONLY for Germanium
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "ge-12.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Germanium, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Germanium
+
+PAPER_FILENAME:
+ge-12.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: ge-12.pdf | PAGE 1 ---
+Intrinsic planar defects in germanium and their contribution to the excess speciﬁc
+heat at high temperatures.
+M. V. Kondrin,1, ∗Y.B. Lebed,2 and V.V. Brazhkin1
+1Institute for High Pressure Physics RAS, 108840 Troitsk, Moscow, Russia
+2Institute for Nuclear Research RAS, Moscow, Russia
+Excessively high speciﬁc heat is usually observed in solids at comparatively high temperatures.
+It was believed to be associated with anharmonic eﬀects. Using the simple case of elemental germa-
+nium with archetypical diamond structure, we demonstrate that anharmonicity eﬀect can not fully
+describe excess speciﬁc heat in germanium. Instead we propose two type of extended planar defects
+with the record low formation energy (∆E = 1900−1950 K), which can account for the discrepancy
+between theoretical and observed speciﬁc heat. These planar defects can be considered as ﬁnite dis-
+tortion of crystal lattice produced by shear phonon modes accompanied by speciﬁc reconstruction of
+interatomic bonds on certain atomic planes. By comparison of experimental and theoretical speciﬁc
+heat, it was found that germanium sample is subdivided into domains with intrinsic planar defects
+aligned along a single crystallographic direction.
+INTRODUCTION
+High temperature speciﬁc heat in solids was found to
+deviate from ’3R’ constant, prescribed by phonon the-
+ory of solids and the Dulong-Petit law. Despite the long
+debates dated back to the classical works of Born and
+Shr¨odinger [1, 2], the origin of this deviation is not clear.
+Common consent seems to be that anharmonicity eﬀects
+in phonon vibration are culpable of this, but their ef-
+fect is usually small and can’t fully explain deviation of
+high temperature speciﬁc heat, which can reach R value.
+Other candidates include the contribution of point de-
+fects and electron excitations [3, 4]. However, cumula-
+tive eﬀect of all these inputs in metals amounts to sev-
+eral percents [3, 4] at best, and is supposed to be even
+lower in semiconductors. Indeed, the electronic speciﬁc
+heat in metals by order of magnitude is equal to T/TF
+(TF – the Fermi temperature), which can be simply de-
+rived by considering electrons in metal as free Fermi gas.
+Although in metals this corrections is small (see calcula-
+tions of Grabowski et al. [3] in aluminium) but in semi-
+conductors it is even smaller because in the calculation
+of energy of electron gas at ﬁnite temperatures one has
+to exclude from consideration the region near the Fermi
+temperature equal to the value of band gap. This leads to
+exponential corrections with exponent equal to Eg/kBT.
+So, electronic contribution can be safely disregarded in
+case of semiconductors like germanium.
+Contribution from defects is the most perspective can-
+didate to describe the excess of high temperature speciﬁc
+heat, but there are no point defects in solids with for-
+mation energy comparable to the melting temperature.
+Since, in general, the concentration of defects is approx-
+imately described by activation law with formation en-
+ergy as the activation energy, the concentration of defects
+and their contribution to the speciﬁc heat was considered
+negligible (no more than few percents).
+To investigate this issues, the solids with diamond
+structure would be the most useful, due to its simplicity
+and archetypical character. Recently [5], we have pro-
+posed extended planar defects in diamond with formation
+energy per defect atom close to the melting temperature
+of diamond at elevated pressures (see Fig. 1 a).
+This
+defect structure is related to M-carbon [6, 7] and was
+demonstrated, by computer simulation of amorphous car-
+bon and its subsequent deconvolution into “basic” crystal
+structures, to have the lowest energy, except for pristine
+diamond and lonsdaleite [8]. The structure of this defect
+can be regarded as “crumpled” monoatomic carbon layer,
+aligned along (111) direction (so it was named (111) de-
+fect structure), squeezed between two slabs of pristine
+diamond. Due to low formation energy, this type of de-
+fects can be a suitable candidate for getting excess spe-
+ciﬁc heat.
+Another planar defect with slightly higher
+formation energy, aligned along (100) directions was also
+discussed (named correspondingly (100) structure [5], see
+Fig. 1 b). This type of defect is related to S-carbon [9],
+and as intrinsic defect in diamond, it was considered be-
+fore [10]. These planar defects resemble the slip systems
+in plastic ﬂow during deformation of crystals with dia-
+mond structure [11–13]. We should stress the diﬀerence
+between the defects proposed and the so-called rod-like
+defects observed in silicon and germanium [14, 15] which
+are sometimes found oriented along (111) plane. The dif-
+ference is mainly concerned by relative placement of pris-
+tine crystal layers and the composition of interface layer
+between them. While the defects proposed by us consist
+of pristine crystal layers shifted relative to each other,
+and their interface layer has the same planar density of
+atoms as the bulk crystal, the crystals separated by rod-
+like defects are not shifted and the density of interface
+layer (which is simply the plane of interstitial atoms) is
+almost twice less. Moreover, since the planar density of
+(100) and (111) interface layers is the same as that of
+surrounding pristine germanium layers, these interfaces
+do not require diﬀusional process for their formation, so
+they can be created by the “switch” (reconstruction) of
+
+
+--- FILE: ge-12.pdf | PAGE 2 ---
+2
+covalent bonds.
+Due to high melting temperature of diamond (above
+5000 K at 15 GPa), it is not suitable for the study of
+thermodynamic properties. However, it has a counter-
+part with diamond structure and quite low melting tem-
+perature (1210 K), namely germanium, whose thermo-
+dynamic properties were intensively studied in the num-
+ber of works more than 50 years ago [16–19].
+Indeed,
+the excess speciﬁc heat (above “3R” law) was observed
+in all of them. This discrepancy was routinely ascribed
+to anharmonicity eﬀects. However, as it will be demon-
+strated later, anharmonicity does not fully account for
+the excess speciﬁc heat. We will argue, that it is better
+explained by accumulation of planar defects in solid ger-
+manium. Interesting to note that the excess speciﬁc heat
+beyond quasiharmonic approximation can be described
+by anharmonicity (as was proposed in classical work of
+Born and Brody [1]) or certain types of defects (vacan-
+cies, dislocations etc.)
+or both [15, 20].
+Still, for the
+defects to make a signiﬁcant contribution to speciﬁc heat
+they should have small enough formation energy to be
+able to form in signiﬁcant quantities before the crystal
+starts to melt.
+In our paper we argue that the men-
+tioned earlier two type of planar defects in germanium
+satisfy these conditions.
+Moreover, further we demon-
+strate that these planar defects can be considered as by-
+product of certain strongly anharmonic vibrations. So,
+both approaches (anharmonic and defect ones) may be
+considered as the same. Consequently, this analogy en-
+ables us to solve extremely diﬃcult problem (in involves
+the double sum of energy and momentum [20]) of calcu-
+lation of speciﬁc heat in the strongly anharmonic case.
+METHODS
+To calculate the formation energy of defect germanium
+structure and phonon modes in pure germanium we used
+QuantumESPRESSO software package[21].
+For the density functional calculation of formation en-
+ergy, we employed the Perdew-Burke-Ernzerhof exchange
+correlation method with norm-conserving pseudopoten-
+tials with energy cutoﬀ70 Ry. The planar defects were
+simulated in approximately 48-atom supercell. For inte-
+gration over Brillouin zone, unshifted 4×8×1 Monkhorst-
+Pack grid was used (with the number of nodes being
+roughly inversely proportional to the length in a cor-
+responding direction).
+Crystal lattices and atom po-
+sitions at ﬁxed external pressure were fully optimized,
+until residual force on every atom did not exceed 0.001
+Ry/bohr and additional stress – 0.5 kbar. The estimated
+convergence error does not exceed 2 meV/atom. The for-
+mation energy of the defect was calculated by the energy
+diﬀerence between defected structure (E) and defect-free
+germanium lattice (Ehost) of similar dimensions:
+∆E = E −Ehostn/nhost
+(1)
+where n and nhost are the number of atoms in defected
+and pristine germanium.
+It should be noted, that for
+planar defects, not the formation energy deﬁned this way,
+but rather its normalized value (by the layer interface
+area or the number of atoms, comprising the defect layer)
+has physical meaning. We will call it a speciﬁc formation
+energy.
+For calculation of phonon modes we adopted local
+density approximation (which corresponds better to the
+experimental values than generalized gradient approxi-
+mations).
+We used 2-atom primitive cell and applied
+norm-conserving potentials with the same cutoﬀenergy
+as above and 8 × 8 × 8 k-vectors sampling.
+Phonon
+modes were calculated using linear response method in
+the framework of perturbed DFT as implemented in
+QuantumESPRESSO. The frequency of phonon modes
+was estimated at 4×4×4 grid of momentum vectors. The
+phonon density of states estimated using this grid is
+shown in Fig. 2. We used two volumes for calculation of
+phonon modes – the ﬁrst one is fully equilibrated (until
+additional stress did not exceed 0.5 kbar) with calculated
+lattice parameter a = 5.6158 ˚A (it can compared with ex-
+perimental one 5.658 ˚A ) and the one slightly expanded
+by 2.8% (a = 5.7742 ˚A).
+PHENOMENOLOGICAL ANHARMONICITY
+Two examples of speciﬁc heat measurements are shown
+in Fig. 3 with symbols. In both data sets the transition
+from phonon-controlled Debye-like low temperature re-
+gion (the Debye temperature of germanium is 374 K)
+to the high-temperature regime is clearly visible. High
+temperature regime is characterized by rapid increase of
+speciﬁc heat up to the values of nearly 4R near the melt-
+ing point of germanium. To account for this increase, the
+two models can be assumed. Firstly, we consider anhar-
+monic model according to the discussion, outlined in the
+work of Nelin and Nilsson [23]. There full anharmonic
+contribution to the speciﬁc heat was modeled, using ex-
+perimental shift of phonon frequencies with temperature
+∂ν/∂T and experimental phonon density of states g(ν)
+[22]. Assuming that the temperature has uniform eﬀect
+on the phonon modes, the phonon distribution is scaled
+by the F(T) function:
+ν(T) = ν(0)F(T); F(T) =
+
+1 + ⟨∂ν/∂T⟩
+eνg/T −1
+
+(2)
+Average value of ⟨∂ν/∂T⟩was found experimentally
+by neutron diﬀraction measurements and is equal to
+−1.38510−2. νg is the geometric mean frequency asso-
+ciated with entropy which is equal to 245K (less than
+
+
+--- FILE: ge-12.pdf | PAGE 3 ---
+3
+FIG. 1. Germanium (111) (panel a) and (100) (panel b) defect layer structures. Atoms of pristine germanium slabs are shown
+by solid green, and defect layer atoms - by translucent grey.
+a)
+b)
+the Debye temperature of germanium)[23]. To relate the
+high temperature speciﬁc heat cP of germanium to the
+experimental phonon distribution function measured at
+80 K one should use the following interpolation function:
+cP /kB = 3
+∞
+Z
+0
+y2g(ν)dν
+sinh2(y)
+
+1 −F ′(T)T
+F(T)
+
+(3)
+where y =
+hνF (T )
+2kBT F (80), kB is the Boltzman constant and
+we adopt an assumption that
+∞
+R
+0
+g(ν)dν = 1. The har-
+monic speciﬁc heat at constant volume cV is obtained
+from this equation under condition that F ′(T) = 0 and
+F(T) = F(80) = const. Thus deﬁned speciﬁc heat of
+germanium is depicted in Fig. 3 as a dashed curve. It
+is clear that although this model closely represents the
+speciﬁc heat of germanium at low temperatures (below
+ΘD), it fails to describe the speciﬁc heat at the temper-
+atures near its melting point, where deviation between
+experiment and anharmonic model reaches almost 0.5R.
+QUASIHARMONIC APPROXIMATION
+It should be noted, that experimental speciﬁc heat cal-
+culated above is signiﬁcantly larger than the one obtained
+from quasiharmonic approximations (including only con-
+tribution from harmonic oscillations in temperature de-
+pendent volume), so it should contain explicit anhar-
+monicity. To calculate cP in quasiharmonic approxima-
+tion we can use the general formula [25]:
+cP −cV = α2
+V BV T
+(4)
+where αV = 1
+V
+  ∂V
+∂T
+
+P is the volume thermal expansion
+coeﬃcient, B = −V dP
+dV –bulk modulus and V – speciﬁc
+volume. In quasiharmonic approximation αV can be cal-
+culated using the equation[25, 26]:
+αV = γcV
+BV
+(5)
+where γ = −V
+Θ
+dΘ
+dV
+(Θ is characteristic temperature
+related to phonon spectrum like the Debye tempera-
+ture ΘD) is the Gr¨uneisen parameter.
+All parameters
+B, V and γ can be evaluated using zero temperature
+DFT calculations. For calculation of the Gr¨uneisen pa-
+rameter we need quasiharmonic approximation which re-
+late the average Gr¨uneisen parameter to the variation of
+phonon modes in response to the variation of volume:
+γ = −V
+ν
+∂ν
+∂V . In general case when γ is frequency depen-
+dent, the Gr¨uneisen parameter gets weak temperature
+dependence (the general formula can be look up in Ref.
+[26]) but in germanium with good precision it can be re-
+garded as constant. Note that in this case the thermal
+expansion coeﬃcient αV is proportional to cV , so it is
+∝T 3 at low temperatures and is constant at high tem-
+peratures. This is exactly the conclusion derived from
+general considerations in Ref. [25].
+The constant Gr¨uneisen parameter can be roughly esti-
+mated from the shift of van-Hove singularities distinctly
+visible in Fig. 2. For the volume change used (8.3 %),
+
+
+--- FILE: ge-12.pdf | PAGE 4 ---
+4
+FIG. 2. Phonon density of states in germanium. Solid and
+dashed curves are theoretical results calculated in local den-
+sity approximation in equilibrium and slightly expanded crys-
+tal lattice volume (by 8.3 %) respectively.
+Symbols corre-
+spond to experimental results of Nelin and Nilsson [22].
+0
+50
+100
+150
+200
+250
+300
+Frequency , cm−1
+Phonon DOS
+the frequency shift is approximately 10 % for high fre-
+quency optical modes and slightly smaller for low fre-
+quency acoustical modes.
+Using the highest value the
+Gr¨uneisen parameter for germanium can be estimated as
+γ = 1.3. This is compatible with the experimental esti-
+mate of Gr¨uneisen parameter from the pressure shift of
+the germanium Raman mode (γ = 1.15) [27].
+Using Eqs. (5,4) and experimental values of speciﬁc
+volume V = 13.7 cm3/mole and B ≈75 GPa the thermal
+expansion coeﬃcient near the melting temperature can
+be evaluated as αV = 3.1 10−5 K−1. The general tem-
+perature dependence of αV is shown in Fig. 4 in compar-
+ison to the experimental data [28]. So, in quasiharmonic
+approximation, the diﬀerence cP −cV does not exceed
+5% of cV at the melting temperature with full agreement
+with the conclusion of Ref. [25] that cP −cV ≪cV .
+We
+acknowledge
+that
+our
+approach
+(using
+only
+Gr¨uneisen parameter of the most prominent van-Hove
+singularities) suﬀers from some oversimpliﬁcation and
+can be regarded at best as the order-of-magnitude one.
+However, more accurate treatment made earlier by Ma
+and Tse [29] produces much better correspondence be-
+tween experimental and calculated low-temperature ther-
+mal expansion of germanium up to room temperature.
+This means that according to Eq. (4) this would result
+in even lower diﬀerence cP −cV < 2 % of cV that is al-
+most order of magnitude lower than the experimentally
+FIG. 3.
+Speciﬁc heat of germanium according to various
+approaches.
+■and ◦– experimental data of Leadbetter
+and Settatree [17] and Sommelet et al.
+[16] respectively.
+Thick dashed line is semiempirical approximation according
+to Eq. (3), dotted black line – the result of calculation us-
+ing the Morse interatomic potential [24] and dash-dotted line
+is theoretical ﬁtting curve including contribution from planar
+defects (Eq. 9).
+400
+600
+800
+1000
+1200
+Temperature (K)
+24
+25
+26
+27
+28
+cp (J K mole)
+FIG. 4. Temperature dependence of volume expansion coeﬃ-
+cient in germanium (solid curve) calculated in quasi-harmonic
+approximation. ■is the experimental result at room temper-
+ature of Straumanis and Aka [28]
+100
+200
+300
+400
+500
+600
+Temperature (K)
+0
+0.5
+1
+1.5
+2
+2.5
+3
+αV (10−5 K−1)
+
+
+--- FILE: ge-12.pdf | PAGE 5 ---
+5
+observed one.
+In this context it is interesting to discuss the Debye-
+Mayer-Kelly hybrid model recently proposed to describe
+the speciﬁc heat of semiconductors with diamond and
+zinc-blend structures [30]. Although the authors seems to
+have an intention of only describe the cpeciﬁc heat in the
+wide range of temperature, but we argue that the form
+of their function in case of germanium is not compatible
+with the whole set of experimental data (which beside
+speciﬁc heat includes thermal expansion coeﬃcient and
+bulk modulus). The authors of Ref. [30] suppose that cV
+is still described by Debye formula (although with three
+Debye temperatures) for which the Dulong-Petit law is
+observed in high temperature limit. They believe that
+the diﬀerence between cP and cV data can be described
+by proper scaling of cV with some polynomial function.
+However, this is ”quasiharmonic” approach and careful
+consideration of thermal expansion and elastic proper-
+ties of germanium can not lead to diﬀerence larger than
+2 % (as it was demonstrated above). So, much larger
+diﬀerence cP −cV produced in the work of Vassiliev and
+Tadrik [30] is a result of formal ﬁtting of experimental
+data and altogether unphysical. Consequently, for proper
+description of experimental data of germanimum the cer-
+tain high-temperature input to cV is needed, which can
+be produced by explicit anharmonicity or certain type of
+defects.
+PLANAR DEFECTS AND EXPLICIT
+ANHARMONICITY
+Evaluation of explicit anharmonicity is a more com-
+plex task. Interesting to note that for group-IV semicon-
+ductors this input was previously calculated using the
+spherical interatomic Morse potential [24]. Despite the
+crudeness of the model (which was acknowledged by the
+authors themselves) it produces the result remarkably
+close to the high-temperature speciﬁc heat of germanium
+(see Fig. 3). Still, we argue that this is the property of
+the selected Morse potential but not the material itself.
+The experimental upper limit on explicit anharmonic-
+ity is set by data of Nelin and Nilssen [22, 23] which is
+located slightly lower than the values of Trivedi et al.
+[24]. It should be noted that the dependence of input of
+heat capacity on the form of interatomic potential can be
+corroborated by the change of interatomic potential. In
+some extent this was done before. In Ref. [31] on fcc crys-
+tals bound by the Lennard-Jones potential it was found
+that the high-temperature contribution to cP is negative.
+Also ab-initio calculations of explicit anharmonicity in
+pure aluminum [3] reveal that this amounts at best to
+4 percents and the input to cP is negative. We would
+expect even lower contribution of explicit anharmonicity
+in case of covalently bonded materials.
+Therefore, we need another model, providing higher
+input to speciﬁc heat. We believe, that this input can
+be obtained from planar defects in germanium, which
+could be calculated from the ﬁrst principles. Speciﬁc for-
+mation energy per interface layer atom (translucent grey
+in Fig. 1) is the lowest for (111) structure and reaches
+∆E/kB = 1900 K (0.366 J/m2 for single interface layer).
+For (100) structure, the formation energy is marginally
+higher and reaches ∆E/kB = 1950 K per atom (0.329
+J/m2 for single interface layer). So, this defect should
+also contribute to thermodynamic properties of germa-
+nium at high temperatures. For comparison, formation
+energy of the vacancy in germanium is higher by an order
+of magnitude and equals to ∆E = 2.3 −2.4 eV (almost
+25000 K) [32, 33]. As it was mentioned earlier, for both
+type of planar defects the slabs of pristine diamond on
+either side of the interface layer are shifted relative to
+each other, compared to their position in defect-free lat-
+tice. So, this imposes a requirement, that in real crystal
+each type of defect layers should occur in pairs. Later,
+we would refer to the slab of the crystal lattice bordered
+by two interface layers and shifted in comparison to sur-
+rounding crystal lattice as planar defect.
+To calculate concentration and consequently, the spe-
+ciﬁc heat induced by planar defects, we need to make
+certain simpliﬁcations. Here we elaborate the derivation
+of equations which were earlier obtained by us in rather
+informal way [5]. The derivation heavily depends on the
+fact, that planar concentration of atoms in the planar
+defect and pristine host matrix should be the same. For
+both types of defects depicted in Fig. 1, this condition is
+fulﬁlled. Subsequently, we can choose a “representative”
+atom in any of the atomic layers, and write down the
+following combinatorial equation relating free energy F
+to the number of crystal layers (N) and number of defect
+layer pairs (k):
+F(T) = F0(T) + 2∆Ek + kBT ln
+ N/2!
+k!N/2!
+
+(6)
+Here ∆E is formation energy per atom of the defect
+layer (which was calculated before and we use N/2 in
+the formula having in mind that defects appears in pairs
+with the ﬁxed length between layers which is however not
+deﬁned in the present theory. In the sense of thermody-
+namic probability, the entire atom plane can be reduced
+to the single atom because we are dealing with crystal,
+so its atoms are “tied” to their respective positions (the
+atoms oscillate, but do not jump). Therefore, the equi-
+librium position of atoms corresponds to the single ther-
+modynamically equivalent conﬁguration which can be de-
+scribed by position of the single atom. Using the Stirling
+approximation this equation can be rewritten using the
+concentration of defect layers x = 2k/N:
+F(T, x) = F0(T)+2∆Ex+kBT(x ln(x)+(1−x) ln(1−x))
+(7)
+
+
+--- FILE: ge-12.pdf | PAGE 6 ---
+6
+Here we consider the defects, oriented along only one
+crystallographic direction, so the concentration x is re-
+lated to this type of defect. Minimization of free energy
+with respect to the defect concentration allows one to
+estimate the equilibrium concentration of defects x and,
+correspondingly, their additional speciﬁc heat:
+x =
+
+exp
+2∆E
+kBT
+
++ 1
+−1
+(8)
+∆cP = 2E dx
+dT =
+∆E2
+kBT 2 cosh2 
+∆E
+kBT
+
+(9)
+To extend this equation to the case of arbitrary ori-
+ented defect, we need to introduce conﬁgurational mul-
+tiplier. In case of (111) structure it is equal to 4, and in
+case of (100) structure - to 3. It is simply the number of
+distinct defect planes, that each representative atom can
+take part of. In other words, it can be regarded as ad-
+ditional conﬁguration entropy term (−TkB ln(i), where
+i = 4, 3) which should be added to the formation energy
+in Eqs. (7,8).
+However, during ﬁtting of experimental data on spe-
+ciﬁc heat by Leadbetter and Settatree [17], we consider
+this conﬁgurational multiplier as a free parameter. The
+ﬁtting curve consists of two inputs: from the Debye law
+and planar defects’ contribution (Eq. 9). Two types of
+defects ((111) and (100)) were treated separately, thus
+only one type of defect was considered during the ﬁtting.
+The formation energy of defect ∆E and the Debye tem-
+perature ΘD were kept ﬁxed to their theoretical values.
+Resulting ﬁt is shown in Fig. 3 with dash-dotted curve.
+The deviation of the theoretical curve in Fig. 3 from ex-
+perimental values of Leadbetter and Settatree [17] in gen-
+eral doesn’t exceed the deviation between experimental
+data of Leadbetter and Settatree [17] on the one hand,
+and Sommelet et al.
+[16] on the other.
+The only re-
+markable outlier is the region near the melting point at
+temperatures T > 1100 K. We believe, that in this tem-
+perature region separate consideration of the two types of
+planar defects is not possible, and they should be treated
+simultaneously. This treatment (not covered in present
+study) would increase conﬁgurational entropy and there-
+fore is likely to increase the value of the speciﬁc heat.
+For the two types of defects, contribution from the De-
+bye term and defect’s term were found to be very close
+to one. This means, that at low temperatures the spe-
+ciﬁc heat rise is governed by phonon contribution and
+at higher temperatures it is switched to defect-controlled
+regime. In the latter case, conﬁgurational multiplier is
+lower, than prescribed for the either (100) or (111) de-
+fects. We believe, that it is connected to possible sep-
+aration of the sample into domains, with planar defects
+aligned along a single crystallographic direction.
+This
+also implies, that extended defects in three-dimensional
+case (like in germanium) behave qualitatively diﬀerent
+from two-dimensional materials (like graphite), where ob-
+served high temperature contribution to the speciﬁc heat
+was [34, 35] much greater. This indicates, that orienta-
+tion of extended defects in graphite is purely random and
+conﬁgurational multiplier reaches its maximum theoreti-
+cal value (i.e. 3) [36].
+In the ﬁtting procedure, we intentionally use the cV
+value instead of the cP one produced by Eq. 3. In the
+latter case, empirically found values of ⟨∂ν/∂T⟩might
+be due to the increase of number of planar defects in the
+sample. This contribution is hard to calculate by DFT
+methods. So, anharmonic contribution to Eq. 3 can be
+counted twice in defect’s term as well. This point needs
+further clariﬁcation.
+Let us consider deconvolution of anharmonic potential
+into power terms for single phonon mode (we do not con-
+sider anharmonic coupling between modes):
+V (x) = ax2 −bx3 + cx4 + . . .
+(10)
+If we retain only three lowest power terms, this po-
+tential for strong anharmonic contribution
+q
+32
+9 ca < b <
+2√ca has the shape depicted in Fig. 5. The larger the cu-
+bic term (coeﬃcient b) the lower is the second metastable
+minimum. So, instead of considering the single harmonic
+potential with strong anharmonicity in this case it would
+be more convenient to consider two almost harmonic po-
+tentials with weaker anharmonicity corresponding to two
+local minima as depicted in Fig. 5.
+In other words,
+metastable minimum in this model corresponds to cer-
+tain phonon mode with ﬁnite amplitude leading to sig-
+niﬁcant distortion of crystal lattice (e.g. shear displace-
+ment of two slabs of crystal lattice relative to each other).
+Strong anharmonicity in its turn is caused by reconstruc-
+tion of covalent bonds on the interface monoatomic layer
+between these two slabs. Obviously, this is just a diﬀer-
+ent way to describe planar defects, considered in this pa-
+per. In this model, rather than calculating speciﬁc heat
+by perturbative methods, as was proposed by Born and
+Brody [1] (which might turn out to be inapplicable due
+to strong anharmonicity), it would be more convenient
+to calculate the speciﬁc heat of two nearly harmonic po-
+tentials (see Fig. 5). So, this leads to rather paradoxical
+conclusion, that strong anharmonicity leading to stronger
+deviation of speciﬁc heat at high temperature from the
+Dulong-Petit law is better described in harmonic approx-
+imation with introduction of some type of defects. More-
+over, in this model the speciﬁc heat at high temperature
+is inﬂuenced only by the energy of the second metastable
+minimum, which can be calculated as speciﬁc formation
+energy of corresponding distorted crystal structure (i.e.
+planar defect).
+The more hard question is the activation energy of for-
+mation of these defects and, consequently, the time it
+takes for their formation. Following the lines proposed
+
+
+--- FILE: ge-12.pdf | PAGE 7 ---
+7
+FIG. 5. The anharmonic potential of Eq. (10) with three low-
+est power terms retained (solid curve) and its deconvolution
+into two nearly harmonic potentials (dashed curves).
+Energy
+Displacement
+in Ref. [37, 38] and taking activation barrier to be or-
+der of magnitude higher than the formation energy of
+the defect we can provide simple estimate that the for-
+mation of these defects requires 107 phonon collisions at
+melting temperature. Supposing that the phonon colli-
+sion occurs once in pico- or nanosecond it would result in
+the formation time equal to 10−5 −10−2 s. This might
+explain the diﬀerence observed in melting of graphite at
+fast (microseconds) and slow (milliseconds) experiments
+reported earlier [36].
+CONCLUSIONS AND FINAL REMARKS
+As the last remark, we would like to discuss another
+possible origin of diﬀerence between experimental high
+temperature speciﬁc heat of graphite and germanium.
+They were measured in drastically diﬀerent conditions.
+Experiments with germanium were performed in more or
+less continuous regime by either drop calorimeter method
+[16, 17], or by AC heating [18, 19]. In both cases the
+speciﬁc heat is measured as the diﬀerence of the heat
+content between two temperatures. In this regime one
+should take into account possible quenching eﬀects and
+structural diﬀerence of the sample (due to the defects)
+between the initial and ﬁnal states. In one study, [19]
+the dependence of the resulting speciﬁc heat on the AC
+frequency was mentioned, which would also corroborate
+the inﬂuence of quenching eﬀects on the measurement
+results.
+On the other hand, experiments on graphite
+[34, 35] are performed in one-shot regime by the pulse
+heating method. In this type of experiments only inserted
+heat is taken into account and the quenching eﬀect is not
+possible. Another cause would be the diﬀerence in timing
+of experiments (milliseconds in the case of pulse heating
+) and associated kinetic issues. It would be an interesting
+task to compare the speciﬁc heat on germanium obtained
+by the two types of experiments. If quenching of planar
+defects to room temperature is possible, it could be used
+to tune the band gap of germanium, which would give
+rise to interesting applications in electronics.
+To conclude, we demonstrate that anharmonicity ef-
+fects alone can not fully explain the excess speciﬁc heat
+observed in germanium at high temperatures. We pro-
+pose the two types of extended defects in germanium
+with record low formation energy ∆E = 1900 −1950 K
+per defect atom, which we consider responsible for the ex-
+cess speciﬁc heat observed at high temperatures. These
+planar defects can be considered as ﬁnite distortion of
+crystal lattice produced by shear phonon modes, accom-
+panied by speciﬁc reconstruction of interatomic bonds on
+certain atomic planes. Comparison of experimental data
+and theoretical model suggests that the sample at high
+temperatures separates into subdomains, with planar de-
+fects aligned along only one crystallographic direction.
+This explains comparatively low excess speciﬁc heat of
+germanium observed in experiment.
+Acknowledgments
+This work is supported by the Russian Science Foun-
+dation (grant No. 19-12-00111).
+∗mkondrin@hppi.troitsk.ru
+[1] M. Born and E. Brody, Zeitschrift f¨ur Physik 6, 132
+(1921).
+[2] E. Shr¨odinger, Zeitschrift f¨ur Physik 11, 170 (1922).
+[3] B. Grabowski, L. Ismer, T. Hickel, and J. Neugebauer,
+Phys. Rev. B 79, 134106 (2009).
+[4] S. Bigdeli, L.-F. Zhu, A. Glensk, B. Grabowski, B. Lin-
+dahl, T. Hickel, and M. Selleby, Calphad 65, 79 (2019).
+[5] M. Kondrin, Y. Lebed, and V. Brazhkin, Diamond and
+Related Materials 110, 108114 (2020).
+[6] A. R. Oganov and C. W. Glass, The Journal of Chemical
+Physics 124, 244704 (2006).
+[7] Q. Li, Y. Ma, A. R. Oganov, H. Wang, H. Wang, Y. Xu,
+T. Cui, H.-K. Mao, and G. Zou, Phys. Rev. Lett. 102,
+175506 (2009).
+[8] V. L. Deringer, G. Cs´anyi,
+and D. M. Proserpio,
+ChemPhysChem 18, 873 (2017).
+[9] C. He, L. Sun, C. Zhang, X. Peng, K. Zhang,
+and
+J. Zhong, Solid State Communications 152, 1560 (2012).
+[10] J. P. Goss, P. R. Briddon, R. Jones, and M. I. Heggie,
+Phys. Rev. B 73, 115204 (2006).
+[11] R. G. Treuting, The Journal of The Minerals, Metals &
+Materials Society 7, 1027 (1955).
+[12] C. J. Gallagher, Phys. Rev. 88, 721 (1952).
+
+
+--- FILE: ge-12.pdf | PAGE 8 ---
+8
+[13] F. Seitz, Phys. Rev. 88, 722 (1952).
+[14] J. P. Goss, P. R. Briddon, T. A. G. Eberlein, R. Jones,
+N. Pinho, A. T. Blumenau,
+and S. ¨Oberg, Applied
+Physics Letters 85, 4633 (2004).
+[15] C. Claeys and E. Simoen, Extended Defects in Germa-
+nium (Springer, Berlin, Heidelberg, 2009).
+[16] P. Sommelet and R. L. Orr, Journal of Chemical & En-
+gineering Data 11, 64 (1966).
+[17] A. J. Leadbetter and G. R. Settatree, Journal of Physics
+C: Solid State Physics 2, 1105 (1969).
+[18] D. Gerlich, B. Abeles, and R. E. Miller, Journal of Ap-
+plied Physics 36, 76 (1965).
+[19] R. C. Smith, Journal of Applied Physics 37, 4860 (1966).
+[20] R. A. Cowley, Reports on Progress in Physics 31, 123
+(1968).
+[21] P. Giannozzi, O. Andreussi, T. Brumme, O. Bunau,
+M. B. Nardelli, M. Calandra, R. Car, C. Cavazzoni,
+D. Ceresoli, M. Cococcioni, N. Colonna, I. Carnimeo,
+A. D. Corso, S. de Gironcoli, P. Delugas, R. A. DiStasio,
+A. Ferretti, A. Floris, G. Fratesi, G. Fugallo, R. Gebauer,
+U. Gerstmann, F. Giustino, T. Gorni, J. Jia, M. Kawa-
+mura, H.-Y. Ko, A. Kokalj, E. K¨u¸c¨ukbenli, M. Lazzeri,
+M. Marsili, N. Marzari, F. Mauri, N. L. Nguyen, H.-
+V. Nguyen, A. O. de-la Roza, L. Paulatto, S. Ponc´e,
+D. Rocca, R. Sabatini, B. Santra, M. Schlipf, A. P. Seitso-
+nen, A. Smogunov, I. Timrov, T. Thonhauser, P. Umari,
+N. Vast, X. Wu, and S. Baroni, Journal of Physics: Con-
+densed Matter 29, 465901 (2017).
+[22] G. Nelin and G. Nilsson, Phys. Rev. B 5, 3151 (1972).
+[23] G. Nelin and G. Nilsson, Phys. Rev. B 10, 612 (1974).
+[24] P. C. Trivedi, H. O. Sharma, and L. S. Kothari, Journal
+of Physics C: Solid State Physics 10, 3487 (1977).
+[25] L. Landau, L. Pitaevskii,
+and E. Lifshitz, Statistical
+Physics, Course of theoretical physics (Pergamon Press,
+Oxford, 1980).
+[26] “Wikipedia:Gr¨uneisen parameter,” .
+[27] D. Olego and M. Cardona, Phys. Rev. B 25, 1151 (1982).
+[28] M. E. Straumanis and E. Z. Aka, Journal of Applied
+Physics 23, 330 (1952).
+[29] Y. Ma and J. S. Tse, Solid State Communications 143,
+161 (2007).
+[30] V. P. Vassiliev and A. F. Taldrik, Journal of Alloys and
+Compounds 872, 159682 (2021).
+[31] D. C. Wallace, Phys. Rev. 139, A877 (1965).
+[32] H. Pinto, J. Coutinho, V. Torres, S. ¨Oberg, and P. Brid-
+don, Materials Science in Semiconductor Processing 9,
+498
+(2006), proceedings of Symposium T E-MRS 2006
+Spring Meeting on Germanium based semiconductors
+from materials to devices.
+[33] P. ´Spiewak, J. Vanhellemont, K. Sueoka, K. J. Kurzyd-
+lowski,
+and I. Romandic, Journal of Applied Physics
+103, 086103 (2008).
+[34] A. Savvatimskiy, S. Onufriev, and A. Kondratyev, Car-
+bon 98, 534 (2016).
+[35] A. I. Savvatimskii and S. V. Onufriev, Phys. Usp. 63,
+1015 (2020).
+[36] M. V. Kondrin, Y. B. Lebed, and V. V. Brazhkin, Phys.
+Rev. Lett. 126, 165501 (2021).
+[37] V. V. Brazhkin, Doklady Physics 65, 379 (2020).
+[38] V.
+Brazhkin,
+Physics-Uspekhi
+64
+(2021),
+10.3367/UFNe.2021.03.038956.

@@ -1,0 +1,599 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Germanium
+2. Extract information ONLY for Germanium
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "LongwaveinfraredGermanium.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Germanium, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Germanium
+
+PAPER_FILENAME:
+LongwaveinfraredGermanium.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: LongwaveinfraredGermanium.pdf | PAGE 1 ---
+3494
+Vol. 59, No. 11 / 10 April 2020 / Applied Optics
+Research Article
+Long-wave infrared absorption measurement of
+undoped germanium using photothermal
+common-path interferometry
+Yu-Jen Lee, Avijit Das,
+Merlin L. Mah, AND Joseph J. Talghader*
+Department of Electrical and Computer Engineering, University of Minnesota, Minneapolis, Minnesota 55455, USA
+*Corresponding author: joey@umn.edu
+Received 11 February 2020; revised 11 March 2020; accepted 16 March 2020; posted 17 March 2020 (Doc. ID 390374);
+published 9 April 2020
+Germanium is one of the most commonly used materials in the longwave infrared (λ ∼8−12 µm), but ironically,
+its absorption coefﬁcient is poorly known in this range. An infrared photothermal common-path interferometry
+system with a tunable quantum cascade pump laser is used to measure the absorption coefﬁcient of >99.999%
+pure undoped germanium as a function of wavelengths between 9 and 11 µm, varying between about 0.15 and
+0.45 cm−1 overthisrange.
+© 2020 Optical Society of America
+https://doi.org/10.1364/AO.390374
+1. INTRODUCTION
+It may be surprising that the absorption levels of many mate-
+rials that are transparent in the longwave infrared (LWIR,
+λ ∼8−12 µm) are well known outside of the LWIR but only
+poorly known within it [1–4]. This can be attributed to the low
+energy (or power) source of the common absorption measure-
+ment techniques, e.g., Fourier-transform infrared spectroscopy
+(FTIR), which is not suitbale to measure such low absorption
+level of these transparent materials in the LWIR. This becomes
+less surprising when one realizes that most applications of LWIR
+optics only require short single-pass propagation through an
+optical element. In these cases, surface reﬂections can be a
+far greater source of loss than the intrinsic absorption of the
+nominally transparentmaterial.
+However, recent research on microresonators, originally
+demonstrated in the visible and near-IR, has been moving
+to ever-longer wavelengths. Especially the design of optical
+devices with very high quality factor (Q) requires extremely
+low absorption materials [5,6]. The ﬁnesse F of an optical cav-
+ity can be approximated to F = π√1−A
+A
+, where A is total the
+absorption [7]. A cavity with a Q on the order of 105 at a wave-
+length of 10 µm would require an absorption coefﬁcient below
+0.01 cm−1.
+Germanium is one of these common LWIR-transparent
+materials [8–10]. It has a broad transparency window from its
+bandgapwavelength(∼1.9 µm)toabout15µm[11].However,
+quantitative measurements of the absorption levels in this range
+are scant between 3–11 µm in the literature, often consisting
+of measurements at a single laser wavelength, for example,
+λ = 10.6 µm via a powerful CO2 laser. This is probably due
+to the relatively poor technology base in the LWIR for sources,
+detectors, and optical equipment, combined with the low
+values of absorption for germanium. The complex index of
+refraction for germanium is well known in other wavelength
+ranges, e.g., visible and near-IR, where the absorption is high,
+andmeasurementequipmentisrelativelyinexpensive.
+One of the best techniques for measuring loss in highly trans-
+parent optics is photothermal common-path interferometry
+(PCI) [12] as shown in Fig. 1. In this method, a pump beam is
+focused onto a spot on the transparent optic to be tested while
+simultaneously a lower power probe beam is focused over the
+same area with a larger spot. In the central region of the overlap-
+ping beams, the pump heats the optic slightly, raising the level
+of the surface and changing the local index of refraction. This
+creates a phase shift between the probe beam center and edge,
+which can be detected as an intensity change when the probe
+beam is focused onto a detector. A pump beam chopper and
+lock-in ampliﬁer are typically used to create a periodic heating
+signal to boost signal-to-noise ratio (SNR). This technique is
+commonly used in the near-IR, especially with 1064 nm [13] or
+1071 nm [14] pump laser sources. One drawback of the tech-
+nique is that the reported absorption value is highly dependent
+on the local heat transfer of the sample to be tested. Thus, each
+new sample type, for example, a fused silica substrate versus
+sapphire, requires a recalibration factor that is best obtained
+usingaknownabsorptiondatapointforthatmaterial.
+In this paper, we used a PCI system that is modiﬁed by incor-
+porating a LWIR quantum cascade laser (QCL) and germanium
+focusing optics to measure the intrinsic absorption of an
+undoped germanium sample in the 9–11 µm wavelength range,
+1559-128X/20/113494-04 Journal © 2020 Optical Society of America
+
+
+--- FILE: LongwaveinfraredGermanium.pdf | PAGE 2 ---
+Research Article
+Vol. 59, No. 11 / 10 April 2020 / Applied Optics
+3495
+Fig. 1.
+Schematic of a typical PCI system used to measure low
+absorption optics. A pump laser is focused onto the optical surface to
+be measured. This heats the surface, causing both local expansion and
+a change in refractive index. A probe beam of a different wavelength
+and a larger spot size than the pump beam simultaneously reﬂects off
+of the heated area and its surrounding regions. The central region of
+the pump experiences a phase shift relative to the annular regions.
+The probe beam reﬂection is focused onto a detector, and the change
+in intensity due to the phase shift gives a quantitative estimate of the
+absorption of the optic.
+which is the critical central region of the LWIR and of which the
+vast majority was previously unmeasured. The absorption level
+was calibrated versus a known absorption value for germanium
+at 10 µm [1] and was successfully compared to modeled data
+from prior art [15] in the10–11 µmrange.
+2. EXPERIMENTAL SETUP
+Figure 2 shows our experimental setup based on a PCI system
+from Stanford Photo-Thermal Solutions. The LWIR pump
+laser was a quantum cascade laser (purchased from MIRcat,
+Daylight Solutions) tunable over the λ ∼9−11 µm range.
+A thermopile (S310C, Thorlabs) was used to measure the
+beam power. The pump laser beam went through a chop-
+per (MC2000, Thorlabs) whose frequency data (393 Hz)
+was sent to a lock-in ampliﬁer (SR830, Stanford Research
+Systems). The chopper and lock-in ampliﬁer greatly reduce
+background noise, removing stray signals not at the frequency
+of the chopper. The pump laser was focused onto a high-purity
+uncoated germanium sample window (thickness of 5 mm
+and purity > 99.999%, Thorlabs) mounted on a three-axis
+motorized stage by using a plano-convex lens ( f = 75 mm,
+Thorlabs) mounted on an XY translation mount (6 mm travel
+range, Thorlabs). The plano-convex lens produced a pump
+beam spot of ∼300−350 µm on the germanium sample sur-
+face, which varied with different wavelengths. Simultaneously,
+a 10 mW He–Ne probe laser (JDSU 1135/P, λ ∼632.8 nm)
+was reﬂected from a prism mirror and also focused onto the
+germanium sample window with a beam spot much larger
+(in millimeter scale) than the pump beam spot. The reﬂected
+He–Ne beam contained the PCI data signal and was collected
+by a silicon photodetector (DET10A, Thorlabs). Since the
+germanium window was not transparent to visible light, this
+measurement was performed with the PCI instrument in the
+reﬂection mode, requiring any z-axis motion (the direction
+moving towards or away from the pump laser focusing lens) to
+haveanaccompanyingrealignmentofthesiliconphotodetector.
+Fig. 2.
+Infrared PCI measurement setup. A tunable quantum cascade laser (pump) passes through a chopper and is focused onto an undoped ger-
+manium sample. Simultaneously, a He–Ne laser (probe) of larger spot size than the pump is focused onto the germanium. A silicon photodetector col-
+lects the reﬂected probe signal, which contains the absorption data.
+
+
+--- FILE: LongwaveinfraredGermanium.pdf | PAGE 3 ---
+3496
+Vol. 59, No. 11 / 10 April 2020 / Applied Optics
+Research Article
+3. RESULTS AND DISCUSSION
+In general, the absorption measurement of the PCI system can
+beexpressed as [14,16]
+A = K
+Cρ
+kc
+  ∂n
+∂T
+ w02
+WP
+,
+(1)
+where A is the absorption of the germanium sample, C is the
+speciﬁc heat, and ρ is the density of the germanium; ∂n/∂T is
+the local refractive index change with temperature due to pump
+heating, w0 is the pump beam size on the sample surface, and
+Wp is the power of the chopped pump beam. The coefﬁcient
+K contains dependence on the geometric parameters of the
+optical scheme and the sample used in the PCI system [14].
+The absorption coefﬁcient α can be calculated from the PCI
+measurement using α = A/L, where L is the thickness of the
+germanium sample window[17].
+In Eq. (1), kc presents the substrate (heat transfer) correction
+factor of germanium, which we obtained through calibration
+before the LWIR scan. The calibration details of our infrared
+PCI measurement are similar to that described in Leidinger
+et al. [18]. In short, a known attenuation data point was noted:
+k = 1.43 × 10−5 at λ = 10 µm [1]. The relationship between
+absorption coefﬁcient α andattenuationcoefﬁcient k isgivenby
+α = 4πk
+λ ,
+(2)
+resulting in an absorption coefﬁcient for germanium at 10 µm
+of 0.1796 cm−1. We calculated the reference absorption Aref
+from this known α value and by trial and error in the PCI sys-
+tem, and we found out the correct value of kc that provided
+the same absorption Aref for the germanium sample at a pump
+beamwavelengthof10µm.Pleasenotethatthecommonlyused
+PCI system works with a pump laser having a single wavelength
+(e.g., 1064 or 1071 nm) [13,14,19], and therefore calibration
+with multiple pump wavelengthsisnotrequired.
+After the sample and the PCI laser sources were aligned
+and calibrated, the sample surface was scanned between 9
+and 11 µm at a step interval of 0.1 µm. The surface scans (40
+measurements with a linear scan distance of 4 mm) at 9 and
+10 µm are shown in Fig. 3. Each red and black dot represents
+an individual absorption measurement at 9 µm and 10 µm,
+respectively. Slight aberration in the absorption measurements
+for each wavelength can be attributed to the effects of localized
+defects, surface roughness, etc. However, in order to reduce
+these unwanted effects, the surface scan data points were aver-
+aged to obtain an overall absorption coefﬁcient value at each
+measured wavelength. Figure 4 shows the absorption coefﬁcient
+ofgermaniumversuswavelength,witheachreddotrepresenting
+the average value of the surface scanned measurements at the
+corresponding wavelength. In addition, standard deviation of
+the surface scanned data points at each wavelength is presented
+in terms of error bars. The black dashed line is a piecewise linear
+curve connecting the absorption measurements to assist the
+eye. The blue solid line from 10 to 11 µm represents the calcu-
+lated absorption coefﬁcients of germanium obtained from the
+Infrared Multilayer Laboratory at the University of Reading
+[15]. Our experimental measurements match very closely with
+Fig. 3.
+Two linear surface scans of undoped germanium using PCI.
+Each red dot represents a measurement at 9 µm and each black dot
+represents one at 10 µm. Forty different measurements along the linear
+scan distance of 4 mm were taken for each wavelength to reduce the
+effects of localized defects, surface rougness, etc. The data from each
+linear scan are averaged to give a wavelength data point in Fig. 4.
+this prior theoretical analysis. This low absorption measure-
+ment of germanium can be applied to anything that requires
+high transparency of materials. For example, optical cavities
+require light having multiple-pass transportation [20]. In addi-
+tion, it can be used for high-power applications since common
+transparent optics might be damaged when using high-power
+sources[18].
+The minimum power level in this measurement was slightly
+greaterthan20mWat11µm.Sinceα ∝
+1
+Wp asfoundinEq.(1),
+we can estimate the absorption detection limit of our system
+as approximately 5 × 10−4 cm−1. This estimation process of
+Fig. 4.
+Absorption coefﬁcient of germanium as a function of wave-
+length between 9 and 11 µm. Each red dot is an average measurement
+of a linear scan of 40 data points (shown in Fig. 3) for each wavelength.
+The error bar at each measured wavelength presents the standard
+deviation of the surface scan values. The black dashed line is merely a
+reference for the eye. The data at 10 µm was calibrated using a known
+absorption. The blue solid line between 10 and 11 µm is a theoretical
+calculation from Ref. [15].
+
+
+--- FILE: LongwaveinfraredGermanium.pdf | PAGE 4 ---
+Research Article
+Vol. 59, No. 11 / 10 April 2020 / Applied Optics
+3497
+the detection limit was previously reported in [18]. Clearly, the
+detection limit is theoretically a few orders of magnitude smaller
+than the value that hasbeenmeasuredinFig.4.
+In Fig. 4, we observe a comparatively greater increase in the
+absorption coefﬁcient of germanium after 10 µm. This can be
+attributed to the presence of multiphonon absorption bands
+in germanium, especially on and after 12 µm wavelength [21].
+Before 10 µm, the absorption is primarily dominated by the free
+carriers [22], resulting in a comparatively smaller increase in the
+absorption coefﬁcient.
+4. CONCLUSION
+In conclusion, we used PCI to measure absorption in the LWIR
+andobtainedsemicontinuousdatafortheabsorptioncoefﬁcient
+of germanium between 9 and 11 µm. The data match closely
+with prior theoretical predictions calculated between 10 and
+11 µm [15]. Our approach can be easily extended to other low-
+loss materials in the LWIR and probe not only absorption but
+surface contaminationanddefects.
+Funding. Army Research Ofﬁce (W911-NF-15-1-0243,
+W911-NF-18-1-0272); Ofﬁce of Naval Research (N00014-
+17-1-2438).
+Disclosures. Theauthorsdeclarenoconﬂictsofinterest.
+REFERENCES
+1. E. D. Palik, Handbook of Optical Constants of Solids (Academic,
+1997).
+2. C. A. Klein, B. diBenedetto, and J. Pappis, “ZnS, ZnSe, and
+ZnS/ZnSe windows: their impact on FLIR system performance,”
+Opt. Eng. 25, 254519 (1986).
+3. R. P. Mildren, Optical Engineering of Diamond (Wiley, 2013).
+4. K. Iakoubovskii and A. Stesmans, “Chemical vapour deposition dia-
+mond studied by optical and electron spin resonance techniques,”
+J. Phys. Condens. Matter. 14, R467–R499 (2002).
+5. Y.-J. Lee, A. Das, and J. J. Talghader, “High-Q diamond microres-
+onators in the long-wave Infrared,” Opt. Express 28, 5448–5458
+(2020).
+6. D. K. Armani, T. J. Kippenberg, S. M. Spillane, and K. J. Vahala,
+“Ultra-high-Q toroid microcavity on a chip,” Nature 421, 925–928
+(2003).
+7. Y.-J. Lee and J. J. Talghader, “Observational limitations of Bose-
+Einstein photon statistics and radiation noise in thermal emission,”
+Phys. Rev. A 97, 013844, 2018.
+8. F. T. Armand Pilon, A. Lyasota, Y.-M. Niquet, V. Reboud, V. Calvo, N.
+Pauc, J. Widiez, C. Bonzon, J. M. Hartmann, A. Chelnokov, J. Faist,
+and H. Sigg, “Lasing in strained germanium microbridges,” Nat.
+Commun. 10, 2724 (2019).
+9. S. Wu, C. Han, J. Iocozzia, M. Lu, R. Ge, R. Xu, and Z. Lin,
+“Germanium-based
+nanomaterials
+for
+rechargeable
+batteries,”
+Angew. Chem. Int. Ed. 55, 7898–7922 (2016).
+10. M. Fortin-Deschênes, O. Waller, T. O. Mente¸s, A. Locatelli, S.
+Mukherjee, F. Genuzio, P. L. Levesque, A. Hébert, R. Martel, and
+O. Moutanabbir, “Synthesis of antimonene on germanium,” Nano
+Lett. 17, 4970–4975 (2017).
+11. U. Younis, S. K. Vanga, A. E.-J. Lim, P. G.-Q. Lo, A. A. Bettiol, and
+K.-W.
+Ang,
+“Germanium-on-SOI
+waveguides
+for
+mid-infrared
+wavelengths,” Opt. Express 24, 11987–11993 (2016).
+12. A. Alexandrovski, M. M. Fejer, A. Markosian, and R. Route,
+“Photothermal
+common-path
+interferometry
+(PCI):
+new
+developments,” Proc. SPIE 7193, 71930D (2009).
+13. Y. Furukawa, K. Kitamura, A. Alexandrovski, R. K. Route, M. M. Fejer,
+and G. Foulon, “Green-induced infrared absorption in MgO doped
+LiNbO3,” Appl. Phys. Lett. 78, 1970 (2001).
+14. K. V. Vlasova, A. I. Makarov, N. F. Andreev, and A. Y. Konstantinov,
+“High-sensitive
+absorption
+measurement
+in
+transparent
+iso-
+tropic dielectrics with time-resolved photothermal common-path
+interferometry,” Appl. Opt. 57, 6318–6328 (2018).
+15. See:
+Infrared
+Multilayer
+Laboratory,
+University
+of
+Reading.
+(https://www.reading.ac.uk/ir-infraredmaterials-ge.aspx).
+16. A. Markosyan, R. Route, H. Armandula, and M. M. Fejer, “PCI
+Technique for Thermal Absorption Measurements,” Absorption Loss
+Measurements on LIGO Optics, https://dcc.ligo.org/public/0037/
+G080315/000/G080315-00.pdf
+17. J. Gong and S. Krishnan, “Mathematical Modeling of Dye-Sensitized
+Solar Cells,” in Dye-Sensitized Solar Cells: Mathematical Modelling,
+and Materials Design and Optimization, M. Soroush and K. K. S. Lau,
+eds. (Academic, 2019), pp. 51–81.
+18. M. Leidinger, S. Fieberg, N. Waasem, F. Kühnemann, K. Buse, and
+I. Breunig, “Comparative study on three highly sensitive absorption
+measurement techniques characterizing lithium niobate over its
+entire transparent spectral range,” Opt. Express 23, 21690–21705
+(2015).
+19. A. Alexandrovski, M. Fejer, and R. Route, “Optical absorption mea-
+surements in sapphire,” Stanford Photo-Thermal Solutions (SPTS),
+https://www.stan-pts.com/G000242-00.pdf
+20. H. W. C. Anthony, Handbook of Optical Microcavities, 1st ed. (CRC
+Press, 2015).
+21. B. N. Brockhouse and P. K. Iyengar, “Noissial modes of geilllanium by
+neutron spectrometry,” Phys. Rev. 111, 747–754 (1958).
+22. P.
+M.
+Amirtharaj
+and
+D.
+G.
+Seiler,
+“Optical
+Properties
+of
+Semiconductors,” in Handbook of Optics -Volume II-Devices,
+Measurements and Properties, M. Bass, E. W. Van Stryland, D. R.
+Williams, and W. L. Wolfe, eds. (McGraw Hill, 1995), Chap. 36.

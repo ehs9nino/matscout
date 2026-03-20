@@ -1,0 +1,1450 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Germanium
+2. Extract information ONLY for Germanium
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "Freund_SPIE1988_Thermalconductivityofsilicon.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Germanium, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Germanium
+
+PAPER_FILENAME:
+Freund_SPIE1988_Thermalconductivityofsilicon.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 1 ---
+Thermal Conductivity of Silicon, Germanium and Silicon-Germanium
+Single Crystals Between 85 K and 300 K
+Andreas K. FREUNDa, Jean-Alain GILLETb and Lin ZHANG
+aEuropean Synchrotron Radiation Facility, B.P. 220, F-38043 Grenoble-Cedex ,France
+bNewTone 3 Chemin des Cbs, ZIRST, F-38240 Meylan, France
+ABSTRACT
+With the aim to improve the reliability of calculating and thus predicting the thermal deformation of
+cryogenically cooled silicon monochromators for intense synchrotron x-ray beams, we have measured the
+thermal conductivity of several specimen with different purities: float zone (FZ), Czochralski (CZ) single
+crystal materials and a Si993Ge07 (SG) crystal between 85K and room temperature with 1% accuracy. We
+have shown by finite element analysis that a measured 30% increase of conductivity between the FZ and
+the CZ crystals leads to an increase of 30 to 40% of the thermal slope. Whereas the performances of these
+two materials were just acceptable, the 9 times reduced thermal conductivity of the SG crystal turned out
+to increase the thermal slope error by a factor 19 to a prohibitive value of 143 .trad, as compared to 7.6
+jtrad for the FZ crystal. Therefore, the application of SG crystals to cryogenic cooling cannot be
+recommended. In addition, we determined the thermal conductivity of germanium single crystals in the
+same temperature range. For the silicon FZ and the germanium materials, excellent agreement with
+recommended values was found. Moreover, we detected a small, but non-negligible dependence of
+thermal conductivity on the crystallographic direction (a few % at 85K) that, to our knowledge, has not
+been published in previous papers.
+Keywords : X-ray optics, synchrotron radiation, monochromator crystals, cryogenic cooling, thermal
+expansion, thermal conductivity, silicon, germanium.
+1. INTRODUCTION
+Modern third-generation synchrotron radiation x-ray sources like wigglers and undulators inserted in storage rings generate
+high energy photon beams of very high spectral brightness. In most cases, x-ray optical elements such as mirrors and single
+crystal monochromators are needed to condition the beams emitted by these very intense sources and to adapt them to the
+experiment-specific requirements. One major obstacle to preserve the outstanding beam properties like collimation and
+brilliance is the very high heat flux to which these optical elements are exposed. In fact, the heat flux carried by these
+powerful x-ray beams is comparable to or higher than the power density at the sun's surface, i.e. it can even exceed 100
+W/mm2. The total power can be several'
+To prevent melting, the first optical element of a beamline must be cooled. This introduces a temperature gradient that in
+turn causes thermal deformations characterized by a bump on the reflecting or diffracting minor or crystal surface. This
+bump can strongly decrease the transmission of a double crystal monochromator device commonly used on x-ray beamlines
+and thus significantly decrease the beamline performance. The thermal slope error is defined by the angle between the two
+slopes of the bump and is proportional to the ratio ct/K where cx is the linear expansion coefficient and K is the thermal
+conductivity. It must not exceed typically a few prad. This is only feasible by either choosing diamond single crystals at
+room temperature2 or by taking advantage of the very favorable thermal properties of silicon at low temperatures.36 Silicon
+is the most frequently used monochromator material because of its very high crystalline perfection.
+Very often double crystal -fixed exit monochromators provide monochromatic x-ray beams where the energy can be tuned
+without changing the height of the exit beam and keeping the doubly reflected beam parallel to the white incident beam.
+This can only be achieved if both crystals have exactly the same lattice spacing which means that they must be kept at the
+same temperature. However, in many cases and in particular if the second crystal is sagittally focusing, it appears to be
+difficult to keep both crystals at cryogenic temperature. To solve this problem, recently silicon-germanium mixed crystals
+where proposed that have a bigger lattice constant than pure silicon crystals. For a little less than 1% of germanium
+concentration, the difference in the lattice parameter obtained by alloying is just equal to the one produced by the
+temperature difference and a truly fixed exit monochromator can then be realized. 7,8 There are two prerequisites, however:
+Part of the SPIE Conference on Crystal and Multilayer Ootics . San Diego, California • July 1998
+362
+SPIE Vol. 3448 • 0277-786X198/$lO.OO
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 2 ---
+1. The Si-Ge crystals must be as perfect as pure Si crystals.
+2.
+Both the thermal expansion and the thermal conductivity of the Si-Ge alloy must be the same or close to the values for
+pure Si crystals.
+Condition #1 and half of the condition #2 were verified to be valid,7'8 but the thermal conductivity has not been checked till
+now. On the other hand, the literature data for the thermal conductivity show a great deal of scatter as will be shown in the
+next section. Before actually manufacturing a monochromator based on a Si-Ge crystal it was then important to measure the
+thermal conductivity of our silicon material at low temperatures. A further motivation for this work was the fact that to carry
+out precise model calculations of the thermal deformation under high heat load, accurate data for the thermal expansion and
+conductivity are needed.
+2. THERMOPHYSICAL PROPERTIES OF SILICON AND CRYOGENIC COOLING
+To briefly recall the results published earlier that were obtained by x-ray diffraction on Si and Si993Ge07, the measured
+thermal expansion coefficient is shown in Fig. 1 as a function of temperature for the pure and the alloyed
+8 For pure
+silicon excellent agreement between these results and other measurements published in the literature9"0 was found.
+According to a very recent compilation '°, between 90 and 1 300 K the thermal expansion coefficient a is described to better
+than about 1% by the analytical relation:
+a = 0.713 + 5.O4x? (ex
+1)2 + O.18O(y - 1)2.(1 + O.360y)'
+where a is in 106 K', x = 685/T, y = T1435, and T is in K. From the point of view thermal expansion, no significant
+difference between the pure and the alloyed silicon crystals was observed and the above relation can also be applied to the
+Si993Ge07 crystal proposed for cryogenic cooling of the first crystal in the fixed exit monochromator device.
+.
+I
+•
+I
+•
+I
+•
+I
+•
+•r-
+2.5x1O -
+D Silicon single crystal
+2.0x106 -
+•
+Si3Ge07 single crystal
+Q
+>•
+: l.5x106
+I
+l.0x106
+Q
+5.0x107
+:
+0
+-5.0x107
+DDD
+•
+I
+'
+I
+•
+I
+•
+I
+•
+1
+50
+100
+150
+200
+250
+300
+Temperature [K]
+Figure 1 . Measured thermal expansion of high purity float zone silicon (open squares) and a silicon -0.7% germanium
+single crystal (full squares) as afunction oftemperature. (From ref 8).
+On the contrary, as to thermal conductivity, it appears that in particular at low temperatures and below the maximum shown
+in Fig. 2 the thermal conductivity can be strongly affected by impurities.113 The important semiconductor materials silicon
+and germanium have been studied quite extensively. A summary of the results published until 1970 is shown in Fig. 2.
+Without going into details about the samples used in those studies it is obvious that there is a correlation of sample purity
+and - maybe less important - crystalline perfection (dislocation density) and thermal conductivity.
+363
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 3 ---
+364
+I->
+z0U
+2I
+I—
+Figure 2. Thermal conductivity for a variety of silicon samples. (From ref 11).
+At this point it is interesting to note that the isotopic purity of silicon and germanium (also diamond) can change the thermal
+conductivity quite substantially at low temperatures.'4 This is shown for germanium in Fig. 3 and for silicon in Fig. 4. In
+both cases the increase between the natural and the isotopically pure samples is by about a factor 5 at the maximum, but
+very much less at the temperature where thermal expansion crosses the zero line (50 K for germanium, 122 K for silicon).
+The figure-of-merit for our application is the ratio K/a. Therefore, besides the problems of supply and cost, the use of
+isotopically pure crystals does not seem to be attractive for cryogenically cooled x-ray monochromators.
+Only small changes in the thermal conductivity can introduce big effects on thermal deformation, because the calculations
+have a non-linear character that becomes very important as the power or power density exceeds a critical value. This is
+shown in Figs. 5 and 6 taken from a paper by Zhang.4 The model calculations performed using the system ANSYS used data
+for ic/a taken from the above cited references. It is clear that beyond a critical value that depends on the beam size and the
+cooling geometry, the ratio 0/P (OIP) suddenly increases with an exponent of 3.6 with increasing total power P (power
+density Ps). 0 is the thermal slope error that should be in the order of a few microradians (trad). In this critical regime any
+small error of ic/ct can entail a significant change of the results for the thermal slope error. Obviously, finite element analysis
+is a valuable tool, but it can give correct and reliable results only if the input thermophysical data are correct.
+TEMPERATURE, K
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 4 ---
+100
+10
+0.1
+I
+1.000
+0.100
+0.010
+0.00 1
+1000
+100
+10
+total power P (W)
+•
+2x2lside
+3x3/side
+•
+5x5/side
+—0-—— 2x2/bottom
+—a--—— 3x3lbottom
+—°-—— Sx5lbottom
+6x12/side
+— 6x30/side
+Figure 5. Ratio of thermal slope error to total power, OIP,as a function of total power and for different beam sizes (in mm).
+(From ref 4).
+365
+10
+100
+T(K)
+Figure 3. Thermal conductivity (Wcm'K')for germanium.
+1: measured and experimentalfor a natural sample,
+2: measured and experimentalfor an enriched sample,
+3: calculatedfor a one-isotope sample. (From ref 14).
+10
+100
+T(K)
+Figure 4. Thermal conductivity (Wcm'K')forpure silicon.
+1: measured and experimentalfor a natural sample,
+2: calculatedfor a one-isotope sample. (From ref 14).
+-=0.007 r6
+P
+PJ
+10
+100
+1000
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 5 ---
+0.10
+power density Pa (W/mm2)
+=0.35 p3•6
+100
+2x2iside
+Figure 6. Ratio of thermal slope error to power density, °'a'asa function of power density and for different beam sizes.
+(From ref 4).
+In the following we will describe the experimental determination of the thermal conductivity of silicon, germanium and a
+silicon-0.7% germanium mixed crystal and then present the results of a finite element study of the thermal deformation for
+the monochromator for the ID-22 beamline at the ESRF.
+3.1. Sample preparation
+3. MEASUREMENT OF THERMAL CONDUCTIVITY
+366
+To permit precise thermal conductivity measurements and to achieve still good mechanical properties for mounting these
+delicate and brittle crystalline materials, the sample dimensions were chosen as 2 x 2 x 40 mm3. The specimen were
+prepared in the crystal laboratory of the ESRF's Optics Group and the heat conductivity measurements were carried out by
+NewTone.
+The following samples were prepared:
+1. Three samples from very high purity, dislocation-free silicon float-zone material with the long edge oriented parallel to
+the three crystallographic directions <1 1 1>, <100> and <1 10>. Electrical resistivity >3 kcm, slightly phophor doped.
+Supplier: Wacker Chemitronics, Burghausen, Germany, WASO material. (Si-FZ- 1 1 1, Si-FZ-l00, Si-FZ-1 10).
+2. Three samples from medium purity, dislocation-free silicon Czochralski material with the long edge oriented parallel to
+the three crystallographic directions <1 1 1>, <100> and <1 10>. Electrical resistivity around 100 2cm, undoped.
+Supplier: Siltronix, France. (Si-CZ-1 1 1, Si-CZ-100, Si-CZ-1 10).
+3. Two samples from high purity, dislocation-free germanium single crystal material with the long edge oriented parallel
+to the two crystallographic directions <11 1> and <1 10>. Supplier: Metal Hoboken Overpelt, Hoboken, Belgium. (Ge-
+111, Ge-hO).
+4. One sample from a Czochralski grown silicon - 0.7% germanium crystal'6 with the long edge oriented parallel to the
+crystallographic direction <110>. Supplier: Institut für Kristallzuchtung, Berlin, Germany. (Si-Ge).
+100.00
+10.00
+d
+1.00
+z-.
+k
+3x3/side
+—.— 5x5/side
+—0-— 2x2/bottom
+.—o.—-— 3x3fbottom
+—0----- 5x5fbottom
+—I— 6xl2/side
+—a.-— 6x30/side
+0.01
+0.1
+1
+10
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 6 ---
+All samples were carefully oriented to better than 0.01 degree, cut with a diamond saw and then fine ground, etched and
+mechanically-chemically polished (SYTON) to remove all kinds of surface damage that could have affected the
+conductivity.
+3.2. Measurement technique
+The thermal conductivity was determined with a steady-state method according to the well-known rod technique measuring
+the longitudinal heat flow through the parallelepipeds of the dimensions given above. Neglecting radial heat loss or gain of
+the samples mounted in the cryostat, the thermal conductivity was given by the following expression obtained from the one-
+dimensional Fourier-B iot heat-conduction equation:
+'C = -qAx/AAT
+where K is the average thermal conductivity corresponding to the temperature of (T1 + T2)12, ztT = T1 - T2, q is the rate of
+heat flow given by the power of the heat source, A is the cross-sectional area of the specimen, and Ax is the distance
+between points of temperature measurements for T1 and T2.
+A source of heat at constant temperature was supplied at one end of the rod and heat was flowing through the rod to the heat
+sink at constant temperature at the other end of the rod. The constant heat source power was obtained to within better than
+1% through the voltage accross a 100 2 resistor measured with a Waveteck model DM 78A voltmeter and the current
+measured with a Keithley model 1 30A digital multimeter. The temperature difference was measured with two calibrated
+platinum resistors using a 4-wire Keithley model 2000 multimeter to within 0.01 K. The temperature was regulated with a
+stability of better than
+K. The vacuum inside the cryostat was < 2
+mbar and the reference temperature precision
+was 0.02 K. A thermal shield surrounded the sample and radiative losses or gains could be neglected. The power
+generated by the platinum resistors and the four 10 cm long and 7 1 m diameter constantan wires was at most 150 .tW. The
+four 20 cm long and 7 1 tm diameter copper wires connecting the power source to the samples dissipated 200 j.tW. All
+samples were measured under exactly the same conditions. Their cross-section of 4 mm2 was determined to better than
+2 106 mm2 and the distance between the temperature measurement points was about 20 mm measured with an accuracy of
+0.05 mm. The width of the platinum resistors glued on the samples was 1.5 mm and the measurement position was assumed
+to be in their middle. The total error of the conductivity was 2% on an absolute scale, but less than 1% on a relative scale
+between the different specimen.
+3.3. Results
+10,00
+8,00
+6,00
+4.00
+2,00
+0,00
+I
+I
+-
+80,00
+130,00
+180,00
+230,00
+280,00 1(K)
+Figure 7. Thermal conductivity in Wcm'K' as afunction of temperature for the reference sample Si-FZ-1]O.
+367
+FZ(110) Référencel
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 7 ---
+Fig. 7 shows the results of the thermal conductivity measurements for the high purity sample Si-FZ-1 10 that was chosen as
+the reference. One point (see the arrow in Fig. 7) was measured again after repeating a heating-cooling cycle to demonstrate
+the repeatability of the measurements. The results were ic = 2.62 Wcm1K' at T = 209.79 K and ic= 2.59 Wcm'K' at T =
+210.38 K. Smoothing with a slope of uK/ATof 0.00182 WcmK2 including the neighboring points yielded an error of
+0.012 Wcm'K' in ic or AK/ic = 0.5%. The results for all the measurement points collected on the nine specimen are
+summarized in Table 1.
+Sample Si-FZ-111
+Sample Ge-hO
+Sample Ge-ill
+Sample Si-Ge
+368
+Table 1. Resultsfor the thermal conductivily as afunction oftemperaturefor single crystal silicon CZ, silicon FZ,
+germanium and a silicon-germanium alloy.
+The results are presented graphically in Fig. 8. All the measured data points were fitted with a fifth order polynomial
+expression P5:
+K(T) = a0 + a1T+ a2T2 + a3T3 + a4T + a5T5
+I
+*K
+K
+W/cmP
+T
+*K
+K
+W/cmP
+T
+K
+K
+W/cm/*
+85,46
+—
+7,99
+85,25
+8,64
+85,40
+8,61
+90,49
+7,52
+90,29
+8,08
+90,59
+7,90
+100,52
+6,67
+100,29
+696
+100,76
+6,92
+1 20,48
+5,1 7
+1 20,39
+5,39
+1 20,87
+5,31
+1 40,iS
+4.20
+140.32
+4,j1
+TK
+K
+W/cm/°
+85,53
+11,10
+90,54
+10,06
+100,60
+8,37
+1 50,1 9
+3,80
+1 50,26
+3,84
+170,23
+3,15
+170,19
+3,24
+170,20
+3,16
+210,14
+2,43
+210,10
+2,37
+249,97
+1,93
+249,97
+140.92
+i
+150,75
+1,9Z
+4.21
+120,60
+1.71
+3,82
+140.54
+I!0,q
+s,1f
+6,04
+T
+K
+K
+W/cmP
+150.14
+269.77
+1.16
+270.26
+1.74
+210,35
+2,35
+250,16
+1,89
+1 70,24
+4.16
+299,77
+1,61
+300,17
+1,57
+85,94
+91.16
+3,40
+11,67
+101,21
+8.63
+210,27
+2,45
+111,10
+7,43
+249,94
+1 98
+1 20,97
+6,33
+269,75
+1 ,80
+1 30,81
+5,52
+299,73
+1,68
+140,76
+4,88
+299,63
+1,56
+Sample Si-CZ-100
+Sample Si-CZ-i 10
+T
+K
+K
+W/cmP
+TK
+K
+W/cm/*
+86,41
+11,64
+85,09
+2,56
+Sample Si-CZ- 111
+150.67
+4.34
+Sample Si-FZ-100
+170,56
+3,56
+190,13
+3,03
+209,79
+2,62
+210,38
+2,59
+230,29
+2,30
+250,15
+2,09
+269,78
+1,92
+289,54
+1,78
+299,24
+1,73
+T
+K
+K
+W/cmP
+TK
+K
+W/cmP
+84,76
+2,51
+84,69
+1,29
+91.71
+10.45
+89,98
+2,27
+2,33
+101,74
+8,71
+99,99
+2,00
+100,23
+2,00
+99,77
+1,12
+121,93
+6,28
+120,02
+1,59
+120,13
+1,60
+119,67
+0,98
+141,37
+4,76
+139,82
+1,38
+140,14
+1,38
+139,65
+0,88
+151,39
+4,32
+I
+149,83
+1,27
+150,12
+1,27
+149,63
+0,83
+171,25
+3,55
+169,77
+1,12
+170,05
+1,11
+169,66
+0,76
+211,11
+2,63
+I
+209,73
+0,90
+210,21
+0,90
+209,77
+0,65
+210,97
+2,60
+249,65
+0,79
+249,97
+0,80
+249,69
+0,60
+250,75
+2,1 1
+269,89
+0,75
+269,76
+0,74
+269,60
+0,59
+270,60
+1 95
+299,77
+0,68
+299,57
+0,71
+299,39
+0,59
+300.53
+Sample Si-FZ-1 10
+1,81
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 8 ---
+69E 
+•pis1co 
+poxiui 
+mo 
+U! 
+iusatd 
+swo 
+0oT•c 
+Jo 
+LU 
+°'.P 
+opq 
+oz 
+ioj 
+i 
+cq 
+si 
+uidop 
+s!qT 
+OS 
+UJD 
+5WO 
+OTS 
+UOO1fl 
+çjSi4JO 
+UOD!I!S 
+(swo 
+sV 
+6101 
+L 
+T) 
+pdop 
+/cJA1q 
+1 
+.ioj 
+N 
+c 
+u 
+pAJsqo 
+s 
+j7 
+JO1WJ 
+I 
+1q 
+Z,UJOJJIp 
+1 
+'uos!JgdwoD 
+.ioj 
+•ouij 
+SJ!J 
+Tg 
+uisuthns 
+sri 
+Duwodwi 
+si 
+iojj 
+u 
+s 
+o 
+p1Dodxo 
+o 
+qnoqv 
+iowj 
+noq 
+js 
+us 
+q 
+u 
+DJJ 
+Aujndwi 
+O1.J2 
+uiooi 
+UA 
+sain2iJdiuT 
+jo 
+sJUi 
+jpjnj 
+o 
+spu 
+iiqi 
+j 
+cg 
+i 
+pAJsqo 
+Si 
+6 
+JO1DJ 
+cq 
+Ao 
+-is 
+pui 
+p!Jm 
+Zd 
+-fl 
+ouiojjip 
+nq 
+' 
+'piiqj 
+j 
+cg 
+11 
+)1/)1S7 
+UI 
+%O 
+S 
+qonw 
+SI? 
+O 
+STUflOUI1 
+iiq 
+us 
+Si 
+[L!Jo:11Tu 
+z 
+aind 
+ss 
+P2!I 
+' 
+pu 
+Z4 
+41 
+uMq 
+ouiojjip 
+uoijiuis 
+'puOo 
+•suOi:nnojo 
+I1D!1/cI1u1 
+pu1 
+stsicjiu 
+wiup 
+o11u!J 
+J!P 
+JOJ 
+iip 
+soi.p 
+JO 
+Sfl 
+42 
+uouasod 
+v 
+sijusn1 
+siqj 
+• j 
+I 
+•jai 
+U! 
+UA1 
+p 
+ppui.umOoJ 
+qIM 
+jM 
+/JA 
+j 
+TZtI-'S 
+ODUJJJ 
+j3 
+JOJ 
+1PI 
+JflO 
+'TSJIj 
+S1jflSJ 
+SIj 
+IUOJJ 
+Ofl1' 
+q 
+uo 
+SUO11AJSO 
+jJAS 
+UdU 
+OS7V 
+Si 
+VW 
+ivzuawziadx 
+qz 
+waif 
+:(l)wV 
+uopvtap 
+tunw!rvw 
+y1 
+(ça9l) 
+/VJS(%:Jd 
+Collv 
+wniuvuua-uoqls 
+1J 
+VUV 
+/V1JdWW 
+(crz) 
+z 
+pun 
+(crzi) 
+it! 
+'(+Ed!S 
+'UO3flS 
+aind 
+iofsanjmt 
+papuwwodJ) 
+[1 
+fdA 
+UIOJfUO3iiS' 
+lv1s'tCid 
+a/XU1S 
+.iofainwidwafo 
+uoipunfv 
+SD 
+tCTh%?pnpuod 
+l"'-''P 
+aqi 
+Pw1t 
+• 
+Iq1L 
+(uodilis 
+dJfld 
+iofvwp 
+ppuwtuoai) 
+[ 
+fti 
+woftnvp 
+o 
+spuodsaiio 
+x 
+joqui 
+qj 
+z 
+qvj 
+01 
+UV 
+uoiivnba 
+a4oqv 
+dtjl 
+01 
+Xu!pJo33t 
+JiviwOUaTiOd 
+ayj 
+aiD 
+s;iuij 
+p1/os 
+aqj 
+vistCid 
+aQ-7 
+paxiw 
+at/;l 
+puv 
+uQ3!l!s' 
+[ I 
+[-zc, 
+puv 
+or 
+[Zt1 
+and 
+iofanividwajo 
+uoipunfv 
+sv 
+Q!(t?J3npuo3 
+1VULIaLLL 
+•-o]flI 
+ZT I 
+£L0996 
+6o-zccI 
+cW6 
+9OLi6 
+to-6z6zcgL 
+zo-c9t'9t'z8- 
+oo÷I6zo8cct 
+Z60 
+cd°O'S 
+I 
+13LL0998Z 
+8o-Lo96c 
+co-9L6fro9I- 
+OLOZS86 
+iO1t$t'9I 
+s.c- 
+Jo+co9cz 
+OLO 
+çdZJ 
+OI6g96O! 
+LOOL69OZT 
+co-396cIc- 
+co-9t8oz- 
+ZO-iOT8IT 
+o-oizw 
+zr 
+OO+3Zt'occT 
+It 
+To+L8cw9 
+IO+aOwzL 
+O? 
+6LI 
+tt.o 
+%xwV 
+9dZd 
++flS 
+oo 
+ocz 
+oo 
+(,I) 
+I 
+oci 
+ooT 
++d'S 
+-——---———--——--—-—--——— 
+----------------------- 
+——--——————--:--—------- 
+— 
+—— 
+—-— 
+——— 
+— 
+— 
+— 
+— 
+— 
+— 
+— 
+s:— 
+— 
+— 
+— 
+UDflOIflOj-!S 
+cdD!S— 
+oO!SD 
+cdZ—. 
+(1tT)zDv 
+cdZ1— 
+ji:(OIj)Zdo 
+— 
+— 
+— 
+— 
+—- 
+— 
+— 
+— 
+— 
+— 
+— 
+— 
+— 
+\ 
+— 
+— 
+——-—— 
+—————- 
+———————---—-\—— 
+i 
+oc 
+0 
+9 
+6 
+zI 
+cT 
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 9 ---
+370
+Figure 9. Thermal conductivity as a function of temperature
+for pure FZ-11O and CZ-111 silicon crystals and for different
+lattice orientations. The solid lines are guides to the eye.
+Next we focused closer on the difference not only between
+the FZ and the CZ material, but also on the effect of
+specimen orientation with respect to the main
+crystallographic axes. In particular for the low temperature
+range shown in the insert of Fig. 9 a difference between the
+results for the 100-orientation and the 1 10- and 1 1 1-
+orientation is clearly visible and far outside the experimental
+error bars. At 85 K, this difference is uK/K = 4.8% for the
+FZ and 7.4% for the CZ material on a relative scale and ic
+= 0.55 Wcm'K1 and 0.64 Wcm1K' on an absolute scale,
+respectively. Because silicon single crystals are elastically
+anisotropic and also their phonon dispersion curves and
+densities of state are different in different lattice directions,
+an effect can be expected. However, we have no ambition
+here to quantify theoretically these subtleties and to compare
+theory and experiment. On the other hand, we have not seen
+such experimental observations published elsewhere and it
+might be interesting for theoriticians to provide a
+quantitative explanation of our results. Usually, the existing
+treatments average over all lattice directions. These effects
+should become even more pronounced at lower temperatures
+at the maximum of the thermal conductivity. If this appears
+to be of interest, suitable experiments could be done that are
+out of the frame of the present study, but might be
+performed elsewhere. We would be pleased to provide our
+samples to those interested in the doing the measurements.
+As to germanium, the thermal conductivity for the two directions 1 10 and 1 1 1 was practically the same over the whole
+temperature range. We had not prepared a 100-oriented sample to see whether the thermal anisotropy could also be observed
+for this material. The observed average values of 2.54 Wcm'K1 at 85 K and 0.70 Wcm1K' at 300 K (see Table 1) are in
+excellent agreement with data cited recently in ref. 14 (see Fig. 3).
+3. SLOPE ERROR DETERMINATION BY FINITE ELEMENT ANALYSIS
+The aim of this exercise was to study the feasibility of using the Si993Ge07 crystal as a first cryogenically cooled crystal in a
+double crystal fixed exit monochromator scheme as proposed earlier7'8 taking into account the measured heat conductivity.
+To this end, model calculations were carried out using finite element analysis and the ANSYS computer code that is
+commonly applied to this kind of thermal deformation and slope error determinations. As an example for the synchrotron x-
+ray source, the conditions at beamline ID-22 of the ESRF were chosen. The operating characteristics were:
+The results for the slope errors are shown as graphs in Fig. 10 and the numbers are given in Table 3. From both
+presentations it is obvious that the slope error of 143 grad for the Si993Ge07 crystal is much too big to be acceptable for
+actual operating conditions and that, therefore, the use of that crystal is ruled out. The difference between the recommended
+values11 and our FZ material is very small, but FZ and CZ silicon crystals give significantly different results for the slope
+error: a slope error increase between 30% and 40% is observed for the CZ crystal with respect to the FZ material which
+E
+80
+100
+120
+140
+160
+180
+200
+220
+240
+260
+280
+30()
+T (K)
+. Geometryof the crystal (L x W x T):
+S
+Beam cross section (horizontal x vertical):
+.
+Bragg angle:
+.
+Peakpower density at normal incidence:
+• Beam power distribution function:
+• Cooling geometry:
+• Heat transfer coefficient:
+100 x 40 x 50 mm3.
+LOx 1.0 mm2.
+20 degrees.
+two cases: 60 and 30 W/mm2.
+vertical: Gaussian; horizontal: rectangular.
+side cooling with liquid nitrogen at 80 K.
+two cases: 5000 and 2000 Wm2K'.
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 10 ---
+60
+40j
+201
+-40
+-30
+-20
+-10
+10
+20
+30
+40
+5
+-20
+-40
+-60
+——
+slope distribution along the crystal length
+for 3 Si crystals (Si, FZ, CZ) and I SiGe crystal
+4
+-1-
+2 J\
+I
+, -
+-\
+,,
+z (mm)
+2
+— SiGeP5
+—
+'NN:
+10
+jgure 10. Thermally induced slope error profile along the beamfootprint parallel to the crystal length.
+material
+Hcv
+Pa
+Palts'tot
+Tp T
+S1OpCpq
+W/m2.C
+W/mm2
+W
+K
+K
+murad
+Si
+FZ
+cz
+SiGe
+5000
+60
+58.667
+81.5
+96.8
+7.9
+81.5
+96.1
+7.6
+81.6
+102.7
+10.2
+83.3
+191.6
+140.2
+Si
+FZ
+cz
+SiGe
+2000
+60
+58.667
+83.3
+99.2
+7.8
+83.3
+98.4
+7.5
+83.4
+105.2
+9.8
+85.6
+191.6
+145.6
+Si
+FZ
+cz
+SiGe
+5000
+30
+29.277
+80.7
+3.8
+80.7
+87.6
+3.8
+80.8
+906
+5.3
+81.6
+151.5
+15.2
+Si
+FZ
+cz
+SiGe
+2000
+30
+29.277
+81.6
+88.7
+3.8
+81.6
+88.6
+3.8
+81.7
+91.6
+5.3
+82.8
+151.7
+16.6
+Table 3. Results for the thermal parameters of the cryogenically
+cooled silicon and silicon-germanium crystals. H. -heat exchange
+coefficient, P power density, 'dabs-tot total absorbed power, Twmax
+maximum cold wall temperature, Tm maximum temperature on the
+crystal suiface, slope -peak-to-valley slope error (jtrad).
+reflects the difference of heat conductivity that was
+30%. Therefore, not only from the imaging but also
+from the cooling performance point of view, the
+choice of the best available crystal material for
+synchrotron x-ray monochromators is very important.
+On the other hand, there is no strong influence of the
+heat transfer coefficient.
+It is worth noting that the case presently studied, i.e.
+a beam size of 1 mm2, a power of 60 W and power
+density of 60 W/mm2, a slope error of 7.6 .trad (FZ
+silicon) and side cooling, is situated at the onset of
+the strong increase shown in Figs. 5 and 6. The slope
+error increase by a factor 19 caused by a conductivity
+increase by a factor 9 of the SiGe crystal showed the
+non-linear behaviour of the thermal deformation
+beyond the onset.
+4. CONCLUSIONS
+With the aim to improve the reliability of calculating and thus predicting the thermal deformation of cryogenically cooled
+silicon monochromators for intense synchrotron x-ray beams, we have measured the thermal conductivity of several
+specimen with different purities: float zone (FZ), Czochralski (CZ) single crystal materials and a Si993Ge07 (SG) crystal
+between 85 K and room temperature with 1% accuracy. We have shown by finite element analysis that a 30% increase of
+conductivity between the FZ and the CZ crystals leads to an increase of 30 to 40% of the thermal slope error that
+characterizes the thermal deformation for a typical beamline optics application at the ESRF. Whereas the performances of
+these two materials were just acceptable, the 9 times reduced thermal conductivity of the SG crystal turned out to increase
+371
+slope distribution along the crystal length
+for 3 Si crystals (Si, FZ. CZ) and 1 SiGe crystal
+(mm)
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx
+
+
+--- FILE: Freund_SPIE1988_Thermalconductivityofsilicon.pdf | PAGE 11 ---
+372
+the thermal slope error to a prohibitive value of 143 trad, as compared to 7.6 trad for the FZ crystal. Therefore, the
+application of SG crystals to cryogenic cooling cannot be recommended. For a truly fixed exit geometry of double crystal
+monochromators, the second crystal has to be cooled, too, which seems to be feasible by relatively simple means, because
+the heat absorbed by the second crystal is quite
+17
+In addition, we determined the thermal conductivity of germanium single crystals in the same temperature range. For the
+silicon FZ and the germanium materials, excellent agreement with recommended values was found. Moreover, we detected
+a small but non—negligible dependence of thermal conductivity on the crystallographic direction (a few % at 85K) that, to
+our knowledge, has not been published in previous papers.
+The next step of this work is to measure the thermal deformation by rocking curve techniques and to compare these
+experimental results with a new type of calculation where a finite element diffraction theory based on the Takagi-Taupin
+approach is used to compute the diffraction profile directly from afinite element thermal deformation analysis.
+ACKNOWLEDGMENTS
+The silicon-germanium mixed crystal was kindly supplied free of charge by the Institut für Kristallzuchtung, Berlin. The
+authors are indebted to A. Paul, J.P. Vassalli and P. Villermet for the skilful cutting and polishing of the samples.
+REFERENCES
+1. AK. Freund, F. de Bergevin, G. Marot, C. Riekel, J. Susini, L. Zhang and E. Ziegler, "X-ray mirrorsfor the European
+Synchrotron Radiation Facility ", Opt. Eng. 29, 928 (1990).
+2. AK. Freund, "Diamond single crystals: the ultimate monochromator materialfor high power x-ray beams ", Opt. Eng.
+34, 432-440 (1995).
+3. G. Marot, "Cryogenic cooling ofhigh heat load optics ",Opt. Eng. 34, 426-431 (1995).
+4.
+L. Zhang, "Cryogenically cooled silicon-based x-ray optical elements: heat load limit ",SPIE Proceedings 1997, 223-
+235 (1993).
+5.
+CS. Rogers, D.M. Mills, W.K. Lee, G.S. Knapp, J. Holmberg, A.K. Freund, M. Wulff, M. Rossat, M. Hanfland and H.
+Yamaoka, "Performance of a liquid-nitrogen-cooled, thin silicon crystal monochromator on a high-power, focused
+wiggler synchrotron beam", Rev. Sci. Instr. 66, 3494-3499 (1995).
+6. CS. Rogers, D.M. Mills, P.B. Fernandez, G.S. Knapp, M. Wulif, M. Hanfland, M. Rossat, AK. Freund, G. Marot, J.
+Holmberg and H. Yamaoka, "Further tests on liquid-nitrogen-cooled, thin silicon-crystal monochromators using a
+focused wiggler synchrotron beam ", Rev. Sci. Instr. 67 (CD ROM), paper B26, 3 pages (1996).
+7. A. Souvorov and A.A. Snigirev, "New approach to the cooling offixed exit double crystal monochromator at the
+ESRF", Rev. Sci. Instrum. 68 (7), 2909-2910 (1997).
+8. A. Souvorov, N. Abrosimov, M. Drakopoulos, A. Erko, W. Gudat, A. Freund, S. Rassolenko, W. Schröder, I. Snigireva
+and A. Snigirev, "Newfixed exit double crystal monochromator with one cooled crystal", SPIE Proceedings 3151, 338-
+341 (1997).
+9. KG. Lyon, G.E Salinger and C.A. Swenson, "Linear thermal expansion measurements on siliconfrom 6 to 340 K", J.
+Appi. Phys. 48, 865-868 (1977).
+10. G.K. White and ML. Minges, "Thermophysical properties ofsome key solids: an update", Int. J. Thermophysics 18,
+1269-1327 (1997).
+11. Y.S. Touloukian, R.W. Powell, C.Y. Ho and PG. Kiemens, "THERMAL CONDUCTIVITY - Metallic Elements and
+Alloys", in: Thermophysical Properties of Materials, vol. 1, IFljPlenum, New York - Washington (1970).
+12. G. Knapp, personal communication (1997).
+13. M.G. Holland, "Analysis oflattice thermal conductivity", Phys. Rev. 132(6), 2461-247 1 (1963).
+14. M. Omini and A. Sparavigna, "Heat transport in dielectric solids with diamond structure", Ii Nuovo Cimento 19(10),
+1537-1563 (1997).
+15. L. Weber and E. Gmelin, "Transportproperties ofsilicon ",Appl. Phys. A53, 136 -140 (1991).
+16. NV. Abrosimov, S.N. Rossolenko, V. Alex, A. Gerhardt and W. Schröder, "Single crystal growth of Si1Ge by the
+Czochralski technique", J. Cryst. Growth 166, 657-662(1996).
+17. 0. Knapp, C.A. Kurtz and M. Beno, "Second-crystal cooling on cryogenically cooled undulator and wiggler double
+crystal monochromators ", SPIE Proceedings 3448, this conference, paper 3448-03 (1998).
+Downloaded From: http://proceedings.spiedigitallibrary.org/ on 05/04/2016 Terms of Use: http://spiedigitallibrary.org/ss/TermsOfUse.aspx

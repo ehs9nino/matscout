@@ -1,0 +1,20 @@
+{
+  "material": "Germanium",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "Casimir_free_energy_of_dielectric_films_Classical_.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "static_permittivity",
+      "eps0": 16.2,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "Casimir_free_energy_of_dielectric_films_Classical_.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}

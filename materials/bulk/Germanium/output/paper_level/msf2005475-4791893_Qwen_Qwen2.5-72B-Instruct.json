@@ -1,0 +1,22 @@
+{
+  "material": "Germanium",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "msf2005475-4791893.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "melting_temperature",
+      "Tm": 1211.4,
+      "Tm_units": "K",
+      "Tm_error": null,
+      "Tm_method": "Clapeyron equation",
+      "source": {
+        "paper": "msf2005475-4791893.pdf",
+        "doi": null,
+        "year": 2005
+      }
+    }
+  ]
+}

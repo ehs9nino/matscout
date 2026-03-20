@@ -1,0 +1,227 @@
+{
+  "material": "Synthetic Sapphire",
+  "material_type": "bulk",
+  "properties": [
+
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 5.57,
+      "Eg_units": "eV",
+      "Eg_temperature": 300,
+      "Method": "UV-Vis spectroscopy",
+      "gap_type": "direct",
+      "source": {
+        "journal": "Journal of Applied Sciences",
+        "year": 2011,
+        "doi": "10.3923/jas.2011.888.891",
+        "title": "Optical Energy Gap of Ti:Al2O3 Single Crystals",
+        "url": "888-891.pdf"
+      }
+    },
+
+
+    {
+      "property": "static_permittivity",
+      "eps0": 10,
+      "source": {
+        "journal": "Advanced Materials",
+        "year": 2024,
+        "doi": "10.1002/adma.202312899",
+        "title": "Long-Range Atomic Order on Double-Stepped Al2O3(0001) Surfaces",
+        "url": "Advanced Materials - 2024 - Smink.pdf"
+      }
+    },
+
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": 3.1,
+      "eps_inf_temperature": 300,
+      "source": {
+        "journal": "Physical Review B",
+        "quartile": "Q1",
+        "year": 2000,
+        "doi": "10.1103/PhysRevB.61.8187",
+        "title": "Infrared dielectric anisotropy and phonon modes of sapphire",
+        "url": "schubertPRB61p8187_2000.pdf"
+      }
+    },
+
+   {
+      "property": "refractive_index",
+      "n_value": 1.76565,
+      "n_temperature": 297,
+      "wavelength_um": 0.633,
+      "source": {
+        "journal": "Journal of the Optical Society of America A",
+        "year": 1986,
+        "doi": null,
+        "title": "Index of refraction of sapphire between 24 and 1060°C for wavelengths of 633 and 799 nm",
+        "url": "article.pdf"
+      }
+    },
+
+    
+   {
+      "property": "absorption_coefficient",
+      "alpha_value": 3.0e-4,
+      "alpha_units": "cm^-1",
+      "alpha_region": "IR (2.4 µm)",
+      "alpha_temperature": 300,
+      "source": {
+        "journal": "Crystran Materials Datasheet",
+        "year": null,
+        "doi": null,
+        "title": "Sapphire (Al2O3) Optical and Physical Properties",
+        "url": "14652077700.pdf"
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": 266,
+      "sigma_dc_units": "S/cm",
+      "sigma_dc_temperature": 10116,
+      "sigma_dc_type": "liquid Al2O3 (Hugoniot state, optical conductivity approximation)",
+      "source": {
+        "journal": "Scientific Reports",
+        "year": 2015,
+        "doi": "10.1038/srep12823",
+        "title": "The electrical conductivity of Al2O3 under shock-compression",
+        "url": "srep12823.pdf"
+      }
+    },
+
+   
+
+    {
+      "property": "density",
+      "density_value": 3.97,
+      "density_units": "g/cm3",
+      "density_type": "single-crystal sapphire (Al2O3)",
+      "source": {
+        "journal": "Crystran Materials Datasheet",
+        "year": null,
+        "doi": null,
+        "title": "Sapphire (Al2O3) Optical and Physical Properties",
+        "url": "14652077700.pdf"
+      }
+    },
+
+
+    {
+      "property": "melting_temperature",
+      "Tm": 2303,
+      "Tm_units": "K",
+      "Tm_error": null,
+      "Tm_method": "experimental",
+      "source": {
+        "journal": "Tydex Synthetic Sapphire Datasheet",
+        "quartile": null,
+        "year": null,
+        "author": null,
+        "doi": null,
+        "title": "Synthetic Sapphire",
+        "url": "Synthetic_Sapphire.pdf"
+      }
+    },
+
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "journal": null,
+        "quartile": null,
+        "year": null,
+        "doi": null,
+        "note": null
+      }
+    },
+
+    
+
+   {
+      "property": "elastic_tensor",
+      "tensor_type": "stiffness",
+      "representation": "voigt_6x6",
+      "units": "GPa",
+
+      "C_voigt": [
+        [479.6, 153.7, 115.0, 19.2, 0, 0],
+        [153.7, 479.6, 115.0, -19.2, 0, 0],
+        [115.0, 115.0, 471.62, 0, 0, 0],
+        [19.2, -19.2, 0, 145.7, 0, 0],
+        [0, 0, 0, 0, 145.7, 19.2],
+        [0, 0, 0, 0, 19.2, 162.95]
+      ],
+
+      "temperature": 0,
+
+      "source": {
+        "journal": "IOP Conference Series: Earth and Environmental Science",
+        "year": 2022,
+        "doi": "10.1088/1755-1315/1003/1/012021"
+      }
+    },
+
+   {
+      "property": "hardness",
+      "hardness_value": 1420,
+      "hardness_error": null,
+      "hardness_scale": "Vickers (HV)",
+      "hardness_units": null,
+      "source": {
+        "journal": "International Journal of Mechanical and Production Engineering Research and Development",
+        "quartile": null,
+        "year": 2018,
+        "doi": null
+      }
+    },
+
+
+   {
+      "property": "thermal_conductivity",
+      "kappa_value": 40,
+      "kappa_units": "W m^-1 K^-1",
+      "kappa_temperature": 300,
+      "source": {
+        "journal": "Journal of Scientific Research, Chulalongkorn University",
+        "quartile": null,
+        "year": 2005,
+        "author": "Shigetaka Wada et al.",
+        "doi": null
+      }
+    },
+
+    {
+      "property": "heat_capacity",
+      "Cp_value": 79,
+      "Cp_units": "J/mol·K",
+      "Cp_temperature": 300,
+      "source": {
+        "journal": "Journal of Chemical Thermodynamics",
+        "quartile": null,
+        "year": null,
+        "doi": null
+      }
+    },
+
+   {
+      "property": "linear_thermal_expansion",
+      "alpha_L": 1.07e-5,
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 293,
+        "T_max": 973
+      },
+      "source": {
+        "journal": "Applied Surface Science",
+        "year": 2006,
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "title": "Thermal expansion coefficient of alumina films developed by oxidation of a FeCrAl alloy determined by a deflection technique"
+      }
+    }
+
+  ]
+}

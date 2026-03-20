@@ -1,0 +1,2385 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a repair agent for materials extraction.
+
+TASK:
+You are given:
+- the target material
+- the current merged JSON
+- the validator report
+- relevant evidence text retrieved from all papers
+
+Your job:
+Fill ONLY the missing properties listed in the validator report.
+
+RULES:
+1. Do NOT change already-correct properties
+2. Add ONLY missing properties
+3. Do NOT use outside knowledge
+4. Do NOT guess
+5. Use only evidence from PAPER_TEXT
+6. Follow SCHEMA_JSON exactly
+7. If a missing property still cannot be supported, leave it absent
+8. For source fields, use the file that best supports the property
+
+Return exactly one valid JSON object containing only the repaired properties.
+
+MATERIAL_NAME:
+Sapphire
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+CURRENT_JSON:
+{
+  "material": "Sapphire",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "merged_from_paper_level_outputs",
+    "extraction_model": "merged"
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 6,
+      "Eg_units": "eV",
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": "srep12823.pdf",
+        "doi": "10.1038/srep12823",
+        "year": 2015
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 0.3,
+      "alpha_units": "cm-1",
+      "alpha_region": "2.4 µm",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "14652077700.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": 181,
+      "sigma_dc_units": "Ω−1cm−1",
+      "sigma_dc_temperature": 10116,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": "srep12823.pdf",
+        "doi": "10.1038/srep12823",
+        "year": 2015
+      }
+    },
+    {
+      "property": "density",
+      "density_value": 7.24,
+      "density_units": "g/cm3",
+      "density_type": null,
+      "source": {
+        "paper": "srep12823.pdf",
+        "doi": "10.1038/srep12823",
+        "year": 2015
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 10116,
+      "Tm_units": "K",
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": "srep12823.pdf",
+        "doi": "10.1038/srep12823",
+        "year": 2015
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": 2000,
+      "hardness_error": null,
+      "hardness_scale": "Knoop",
+      "hardness_units": "gidenter",
+      "source": {
+        "paper": "Synthetic_Sapphire.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 27.21,
+      "kappa_units": "W m-1 K-1",
+      "kappa_temperature": 300,
+      "source": {
+        "paper": "14652077700.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 763,
+      "Cp_units": "J Kg-1 K-1",
+      "Cp_temperature": 293,
+      "source": {
+        "paper": "14652077700.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": 1.07e-05,
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 20,
+        "T_max": 700
+      },
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    }
+  ],
+  "_merged_sources": {
+    "band_gap_energy": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "Synthetic_Sapphire_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}
+
+VALIDATOR_REPORT:
+{
+  "material_match": false,
+  "material_type_match": true,
+  "missing_properties": [],
+  "extra_properties": [],
+  "incomplete_properties": {
+    "band_gap_energy": {
+      "Eg_temperature": {
+        "reason": "null_or_empty"
+      },
+      "Method": {
+        "reason": "null_or_empty"
+      },
+      "gap_type": {
+        "reason": "null_or_empty"
+      }
+    },
+    "static_permittivity": {
+      "eps0": {
+        "reason": "null_or_empty"
+      }
+    },
+    "high_frequency_permittivity": {
+      "eps_inf": {
+        "reason": "null_or_empty"
+      },
+      "eps_inf_temperature": {
+        "reason": "null_or_empty"
+      }
+    },
+    "refractive_index": {
+      "n_value": {
+        "reason": "null_or_empty"
+      },
+      "n_temperature": {
+        "reason": "null_or_empty"
+      },
+      "wavelength_um": {
+        "reason": "missing_key"
+      }
+    },
+    "absorption_coefficient": {
+      "alpha_temperature": {
+        "reason": "null_or_empty"
+      }
+    },
+    "dc_electrical_conductivity": {
+      "sigma_dc_type": {
+        "reason": "null_or_empty"
+      }
+    },
+    "density": {
+      "density_type": {
+        "reason": "null_or_empty"
+      }
+    },
+    "melting_temperature": {
+      "Tm_method": {
+        "reason": "null_or_empty"
+      }
+    },
+    "elastic_tensor": {
+      "tensor_type": {
+        "reason": "null_or_empty"
+      },
+      "units": {
+        "reason": "null_or_empty"
+      },
+      "C_voigt": {
+        "reason": "null_or_empty"
+      },
+      "temperature": {
+        "reason": "null_or_empty"
+      }
+    }
+  },
+  "complete_properties": [
+    "decomposition_temperature",
+    "hardness",
+    "thermal_conductivity",
+    "heat_capacity",
+    "linear_thermal_expansion"
+  ],
+  "ground_truth_property_count": 14,
+  "prediction_property_count": 14,
+  "complete_property_count": 5,
+  "property_coverage": 0.357,
+  "merged_sources": {
+    "band_gap_energy": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "Synthetic_Sapphire_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}
+
+PAPER_TEXT:
+
+--- PROPERTY: absorption_coefficient | FILE: 14652077700.pdf | PAGE 1 ---
+Materials Data from Crystran Ltd . Poole . UK
+sales@crystran.co.uk             +44 1202 307650
+www.crystran.co.uk
+Sapphire (Al2O3)
+µm 
+No
+Ne
+µm
+No
+Ne
+0.193  
+1.9288 
+1.9174 
+0.213  
+1.8890 
+1.8784
+0.222  
+1.8754 
+1.8650 
+0.226  
+1.8702 
+1.8599
+0.244  
+1.8506 
+1.8407 
+0.248  
+1.8470 
+1.8372
+0.257  
+1.8393 
+1.8297 
+0.266  
+1.8330 
+1.8236
+0.280  
+1.8244 
+1.8151 
+0.308  
+1.8110 
+1.8020
+0.325  
+1.8047 
+1.7958 
+0.337  
+1.8001 
+1.7921
+0.351  
+1.7969 
+1.7882 
+0.355  
+1.7960 
+1.7883
+0.442  
+1.7804 
+1.7721 
+0.458  
+1.7784 
+1.7702
+0.488  
+1.7753 
+1.7671 
+0.515  
+1.7730 
+1.7649
+0.532  
+1.7717 
+1.7636 
+0.590  
+1.7680 
+1.7600
+0.633  
+1.7659 
+1.7579 
+0.670  
+1.7643 
+1.7563
+0.694  
+1.7634 
+1.7554 
+0.755  
+1.7614 
+1.7535
+0.780  
+1.7607 
+1.7527 
+0.800  
+1.7601 
+1.7522
+0.820  
+1.7596 
+1.7517 
+0.980  
+1.7561 
+1.7482
+1.064  
+1.7545 
+1.7466 
+1.320  
+1.7501 
+1.7423
+1.550  
+1.7462 
+1.7384 
+2.010  
+1.7375 
+1.7297
+2.249  
+1.7323 
+1.7243 
+2.703  
+1.719 
+1.711
+2.941  
+1.712 
+1.711 
+3.333  
+1.701 
+1.693
+3.704  
+1.687 
+1.679 
+4.000  
+1.674 
+1.666
+4.348  
+1.658 
+1.65 
+4.762  
+1.636 
+1.628
+5.000  
+1.623 
+1.615 
+5.263  
+1.607 
+1.599
+0.5mm
+1mm
+4mm
+200
+300
+400
+500
+600
+20
+40
+60
+80
+100
+Selected UV grade 2mm
+Standard grade 2mm
+Sapphire Al2O3
+Sapphire Al2O3
+Wavelength µm
+Wavelength nm
+%T
+%T
+Sapphire (Al2O3)
+APPLICATIONS: Sapphire is used for its extreme toughness and strength. Sapphire
+is a very useful optical window material for use in the UV, visible, and near infra-red.
+Transmission Range 
+0.17 to 5.5µm
+Refractive Index 
+No 1.75449; Ne 1.74663 at 1.06µm (1)
+Reflection Loss 
+14% at 1.06µm
+Absorption Coefficient 
+0.3 x 10-3 cm-1 at 2.4µm (2)
+Reststrahlen Peak 
+13.5µm
+dn/dT 
+13.1 x 10-6 at 0.546µm (3)
+dn/dµ = 0 
+1.5µm
+Density 
+3.97 g/cc
+Melting Point 
+2040°C
+Thermal Conductivity 
+27.21 W m-1 K-1 at 300K
+Ther
+
+--- PROPERTY: absorption_coefficient | FILE: Heat_capacity_and_thermodynamic_function6.pdf | PAGE 3 ---
+3 
+ 
+1. Introduction 
+ 
+The physical properties of alumina make it a versatile material with a wide variety of 
+applications, such as the production of aluminum metal, abrasion protection, as an abrasive, in 
+catalytic supports, and as a thermal conductor or insulator depending on the structure [1-6]. 
+Alumina can be found virtually everywhere as it almost instantly forms when aluminum metal is 
+in contact with oxygen [7]. This thin covering of aluminum oxide passivates aluminum and gives 
+aluminum its resistance to corrosion [8]. Often, manufacturers wishing to give their aluminum 
+products increased protection will thicken the layer of aluminum oxide via anodizing [9]. 
+ 
+Alumina’s great versatility arises primarily from its structure. It has at least fifteen 
+different phases (alpha, gamma, delta, kappa, etc.), but each phase has a distinct physical 
+structure with a different set of properties [10-14]. One of the most common forms of alumina is 
+α-Al2O3, also known as corundum or sapphire. Another common phase of alumina, γ-Al2O3, is 
+valuable in the field of catalysis because of its porous structure and excellent thermal stability 
+[15-17]. This phase of alumina generally has large surface areas ranging from 160 to 400 m2/g 
+[18, 19], which is one of the factors that makes it significantly more hygroscopic than many of 
+the other alumina counterparts [20]. 
+ 
+The water that is adsorbed to the surface of γ-Al2O3 influences its properties appreciably. 
+Investigations into the nature of the water-surface interactions in high-surface area materials 
+have been reported previously for TiO2 anatase and rutile and for SnO2 cassiterite [21-24]. 
+Essentially, these studies found water is adsorbed in layers, typically with a tighter bound “inner” 
+layer of water and more loos
+
+--- PROPERTY: band_gap_energy | FILE: 1-s2.0-S0169433205012924-main.pdf | PAGE 1 ---
+Thermal expansion coefﬁcient of alumina ﬁlms
+developed by oxidation of a FeCrAl alloy
+determined by a deﬂection technique
+A.M. Huntz a,*, L. Mare´chal a, B. Lesage a, R. Molins b
+a LEMHE, Laboratory d’Etude des Mate´riaux Hors-Equilibre, CNRS UMR 8647,
+Universite´ Paris XI, Centre d’Orsay, F-91405 Orsay Cedex, France
+b ENSMP, Centre des Mate´riaux, CNRS UMR 7633, BP 87, F-91003 Evry, France
+Received 29 March 2005; accepted 31 August 2005
+Available online 2 November 2005
+Abstract
+Thermal expansion coefﬁcients of a alumina ﬁlms formed by oxidation of an oxide dispersion strengthened (ODS) FeCrAl
+alloy have been determined between 20 and 900 8C using an original deﬂection test. This technique is based on the curvature of a
+dissymmetrical sample consisting of a thin and elongated metallic substrate covered on one of its large sides by an oxide ﬁlm.
+The average value of the expansion coefﬁcient of the compact columnar a alumina ﬁlm is found to equal 10.3  106 K1 which
+is higher than most values given in the literature.
+# 2005 Elsevier B.V. All rights reserved.
+PACS: 65.70.+y; 68.55.a; 68.60.Dv; 68.60.p
+Keywords: Thermal expansion coefﬁcient; Alumina ﬁlms; Deﬂection tests; FeCrAl
+1. Introduction
+Oxide coatings are widely used for high tempera-
+ture
+applications
+in
+order
+to
+protect
+industrial
+components and increase their lifetime during service.
+However, the integrity of such systems (ﬁlm + alloy)
+will depend on the difference in the thermal expansion
+coefﬁcients of the various phases constituting the
+system, this difference being at the origin of so-called
+thermal stresses which will lead to spallation during
+non-isothermal testing. The greater the difference in
+the thermal expansion coefﬁcients, the higher the
+thermally induced stresses during cooling are and the
+highe
+
+--- PROPERTY: band_gap_energy | FILE: 1-s2.0-S0169433205012924-main.pdf | PAGE 4 ---
+[2,4]). In this study, due to the low temperature
+range, to the heating rate sufﬁciently fast and to the
+small oxygen pressure, the effect of the bare face
+oxidation can be neglected compared with the effect
+of expansion phenomena.
+3. Results and discussion
+It was observed that a ﬁrst test, limited in
+temperature, e.g. up to 700 8C, was necessary in
+order to get rid of the relaxation of stresses generated
+during prior polishing of the alumina ﬁlm on one large
+face of the sample. Indeed, as shown by Fig. 3, after a
+slight decrease, the deﬂection increases at about
+400 8C, which is representative of the relaxation of
+compressive stresses in the substrate (i.e. bare side of
+the sample). This is conﬁrmed by the fact that this
+change around 400 8C no longer occurs in a second or
+a third test on the same sample. Thus, stress relaxation
+of the polished sample takes place between 400 and
+600 8C. Further tests, as shown in Fig. 3, conﬁrm the
+reproducibility of the curve obtained during heating,
+once the stresses due to polishing were eliminated. It
+also indicates that the effect of the bare surface
+oxidation is negligible.
+Fig. 4 gives results obtained by heating up to
+900 8C. Both Figs. 3 and 4 show that at the end of the
+heating and cooling cycles, the sample comes back to
+its primary position indicating that the phenomenon,
+which is responsible for the deviation, is a complete
+reversible one. According to literature data [5], the
+thermal expansion coefﬁcients of bulk alumina and
+A.M. Huntz et al. / Applied Surface Science 252 (2006) 7781–7787
+7784
+Fig. 3. Successive deﬂection tests on a PM 2000 sample with
+heating at 600 K/h up to 700 8C, isothermal treatment for 1 h and
+cooling at 500 K/h in Ar–H2–H2O atmosphere.
+Fig. 4. Successive deﬂection tests on PM 2000. Heating at 600 
+
+--- PROPERTY: dc_electrical_conductivity | FILE: 14652077700.pdf | PAGE 1 ---
+Materials Data from Crystran Ltd . Poole . UK
+sales@crystran.co.uk             +44 1202 307650
+www.crystran.co.uk
+Sapphire (Al2O3)
+µm 
+No
+Ne
+µm
+No
+Ne
+0.193  
+1.9288 
+1.9174 
+0.213  
+1.8890 
+1.8784
+0.222  
+1.8754 
+1.8650 
+0.226  
+1.8702 
+1.8599
+0.244  
+1.8506 
+1.8407 
+0.248  
+1.8470 
+1.8372
+0.257  
+1.8393 
+1.8297 
+0.266  
+1.8330 
+1.8236
+0.280  
+1.8244 
+1.8151 
+0.308  
+1.8110 
+1.8020
+0.325  
+1.8047 
+1.7958 
+0.337  
+1.8001 
+1.7921
+0.351  
+1.7969 
+1.7882 
+0.355  
+1.7960 
+1.7883
+0.442  
+1.7804 
+1.7721 
+0.458  
+1.7784 
+1.7702
+0.488  
+1.7753 
+1.7671 
+0.515  
+1.7730 
+1.7649
+0.532  
+1.7717 
+1.7636 
+0.590  
+1.7680 
+1.7600
+0.633  
+1.7659 
+1.7579 
+0.670  
+1.7643 
+1.7563
+0.694  
+1.7634 
+1.7554 
+0.755  
+1.7614 
+1.7535
+0.780  
+1.7607 
+1.7527 
+0.800  
+1.7601 
+1.7522
+0.820  
+1.7596 
+1.7517 
+0.980  
+1.7561 
+1.7482
+1.064  
+1.7545 
+1.7466 
+1.320  
+1.7501 
+1.7423
+1.550  
+1.7462 
+1.7384 
+2.010  
+1.7375 
+1.7297
+2.249  
+1.7323 
+1.7243 
+2.703  
+1.719 
+1.711
+2.941  
+1.712 
+1.711 
+3.333  
+1.701 
+1.693
+3.704  
+1.687 
+1.679 
+4.000  
+1.674 
+1.666
+4.348  
+1.658 
+1.65 
+4.762  
+1.636 
+1.628
+5.000  
+1.623 
+1.615 
+5.263  
+1.607 
+1.599
+0.5mm
+1mm
+4mm
+200
+300
+400
+500
+600
+20
+40
+60
+80
+100
+Selected UV grade 2mm
+Standard grade 2mm
+Sapphire Al2O3
+Sapphire Al2O3
+Wavelength µm
+Wavelength nm
+%T
+%T
+Sapphire (Al2O3)
+APPLICATIONS: Sapphire is used for its extreme toughness and strength. Sapphire
+is a very useful optical window material for use in the UV, visible, and near infra-red.
+Transmission Range 
+0.17 to 5.5µm
+Refractive Index 
+No 1.75449; Ne 1.74663 at 1.06µm (1)
+Reflection Loss 
+14% at 1.06µm
+Absorption Coefficient 
+0.3 x 10-3 cm-1 at 2.4µm (2)
+Reststrahlen Peak 
+13.5µm
+dn/dT 
+13.1 x 10-6 at 0.546µm (3)
+dn/dµ = 0 
+1.5µm
+Density 
+3.97 g/cc
+Melting Point 
+2040°C
+Thermal Conductivity 
+27.21 W m-1 K-1 at 300K
+Ther
+
+--- PROPERTY: dc_electrical_conductivity | FILE: Danso_2022_IOP_Conf._Ser.__Earth_Environ._Sci._1003_012021.pdf | PAGE 3 ---
+International Conference on Earth Resources (ICER 2020)
+IOP Conf. Series: Earth and Environmental Science
+1003 (2022) 012021
+IOP Publishing
+doi:10.1088/1755-1315/1003/1/012021
+2
+ 
+ 
+ 
+ 
+ 
+ 
+Bose et al, the secondary and tertiary fractures are so small and consequently do not accommodate 
+commonly used proppants but rather close with time unless propped by finer mesh proppant[5], [7], 
+[9]. So far, micron-sized proppants and nano-sized proppants have been recommended for propping 
+these induced fractures. In the case of micro-sized proppants, field trials have reported their success in 
+optimizing fracture conductivity of complex fracture networks. However, no nanosized proppants 
+have been reported for field trials. Only a handful of experiments have been conducted on the 
+feasibility of this technology. This could be due to a lack of adequate laboratory studies and modelling 
+in relation to nanoproppant technology. Currently, only fly ash nanoparticles have been investigated as 
+potential nano propping agents [9]. Yekeen et al [10] have suggested the investigation of the propping 
+potential of other commonly used nanomaterials in fracturing fluids such as other SiO2, CuO, Al2O3, 
+ZnO, and TiO2 [9]. The vital properties of an ideal proppant have been noted as high sphericity and 
+roundness, high closure stress resistance, high hardness, and elasticity [11]. Elasticity may provide 
+information about the extent of deformation a material can undergo when subjected to stress [9]. The 
+hardness of a material is how resistant the material is to permanent deformation under the influence of 
+stress [9]. The conductivity of a fracture is adversely affected when proppants get compressed [3]. It is 
+therefore worthwhile to know the elastic behaviour and hardness of some commonly e
+
+--- PROPERTY: density | FILE: 14652077700.pdf | PAGE 1 ---
+Materials Data from Crystran Ltd . Poole . UK
+sales@crystran.co.uk             +44 1202 307650
+www.crystran.co.uk
+Sapphire (Al2O3)
+µm 
+No
+Ne
+µm
+No
+Ne
+0.193  
+1.9288 
+1.9174 
+0.213  
+1.8890 
+1.8784
+0.222  
+1.8754 
+1.8650 
+0.226  
+1.8702 
+1.8599
+0.244  
+1.8506 
+1.8407 
+0.248  
+1.8470 
+1.8372
+0.257  
+1.8393 
+1.8297 
+0.266  
+1.8330 
+1.8236
+0.280  
+1.8244 
+1.8151 
+0.308  
+1.8110 
+1.8020
+0.325  
+1.8047 
+1.7958 
+0.337  
+1.8001 
+1.7921
+0.351  
+1.7969 
+1.7882 
+0.355  
+1.7960 
+1.7883
+0.442  
+1.7804 
+1.7721 
+0.458  
+1.7784 
+1.7702
+0.488  
+1.7753 
+1.7671 
+0.515  
+1.7730 
+1.7649
+0.532  
+1.7717 
+1.7636 
+0.590  
+1.7680 
+1.7600
+0.633  
+1.7659 
+1.7579 
+0.670  
+1.7643 
+1.7563
+0.694  
+1.7634 
+1.7554 
+0.755  
+1.7614 
+1.7535
+0.780  
+1.7607 
+1.7527 
+0.800  
+1.7601 
+1.7522
+0.820  
+1.7596 
+1.7517 
+0.980  
+1.7561 
+1.7482
+1.064  
+1.7545 
+1.7466 
+1.320  
+1.7501 
+1.7423
+1.550  
+1.7462 
+1.7384 
+2.010  
+1.7375 
+1.7297
+2.249  
+1.7323 
+1.7243 
+2.703  
+1.719 
+1.711
+2.941  
+1.712 
+1.711 
+3.333  
+1.701 
+1.693
+3.704  
+1.687 
+1.679 
+4.000  
+1.674 
+1.666
+4.348  
+1.658 
+1.65 
+4.762  
+1.636 
+1.628
+5.000  
+1.623 
+1.615 
+5.263  
+1.607 
+1.599
+0.5mm
+1mm
+4mm
+200
+300
+400
+500
+600
+20
+40
+60
+80
+100
+Selected UV grade 2mm
+Standard grade 2mm
+Sapphire Al2O3
+Sapphire Al2O3
+Wavelength µm
+Wavelength nm
+%T
+%T
+Sapphire (Al2O3)
+APPLICATIONS: Sapphire is used for its extreme toughness and strength. Sapphire
+is a very useful optical window material for use in the UV, visible, and near infra-red.
+Transmission Range 
+0.17 to 5.5µm
+Refractive Index 
+No 1.75449; Ne 1.74663 at 1.06µm (1)
+Reflection Loss 
+14% at 1.06µm
+Absorption Coefficient 
+0.3 x 10-3 cm-1 at 2.4µm (2)
+Reststrahlen Peak 
+13.5µm
+dn/dT 
+13.1 x 10-6 at 0.546µm (3)
+dn/dµ = 0 
+1.5µm
+Density 
+3.97 g/cc
+Melting Point 
+2040°C
+Thermal Conductivity 
+27.21 W m-1 K-1 at 300K
+Ther
+
+--- PROPERTY: density | FILE: Danso_2022_IOP_Conf._Ser.__Earth_Environ._Sci._1003_012021.pdf | PAGE 2 ---
+Content from this work may be used under the terms of the Creative Commons Attribution 3.0 licence. Any further distribution
+of this work must maintain attribution to the author(s) and the title of the work, journal citation and DOI.
+Published under licence by IOP Publishing Ltd
+International Conference on Earth Resources (ICER 2020)
+IOP Conf. Series: Earth and Environmental Science
+1003 (2022) 012021
+IOP Publishing
+doi:10.1088/1755-1315/1003/1/012021
+1
+ 
+ 
+ 
+ 
+ 
+ 
+First principle elastic property study of -Al2O3 for 
+application as nano-proppants 
+D K Danso 1,2, B M Negash 1,2, E Padmanabhan 2 
+1 Department of Petroleum Engineering, Universiti Teknologi PETRONAS, 32610 
+Bandar Seri Iskandar, Perak Darul Ridzuan, MALAYSIA 
+2 Shale Gas Research Group (SGRG), Universiti Teknologi PETRONAS, 32610 
+Bandar Seri Iskandar, Perak Darul Ridzuan, MALAYSIA 
+Corresponding author: david_17007361@utp.edu.my 
+Abstract. Slickwater hydraulic fracturing creates complex fracture networks in unconventional 
+shale gas reservoirs. The use of spherical micron and nano-sized particles have been proposed 
+as suitable sized materials to keep nano fractures conductive. Few materials have been 
+investigated for occupying induced unpropped nano fractures. In this study, the 
+nanomechanical properties of -Al2O3, a commonly used fracture fluid nanomaterial is 
+calculated using the density functional theory to study its pressure-dependent elasticity and 
+hardness. The elastic properties of -Al2O3 are calculated within the CASTEP code under 
+different hydrostatic pressures between 0 and 1 GPa. -Al2O3 experienced a 0.11% and 0.34% 
+in structural lattice constant and volume, respectively. Material mechanical properties such as 
+the Bulk modulus B, decrease Shear modulus G, Young's modulus and Poisson
+
+--- PROPERTY: elastic_tensor | FILE: 14652077700.pdf | PAGE 1 ---
+Materials Data from Crystran Ltd . Poole . UK
+sales@crystran.co.uk             +44 1202 307650
+www.crystran.co.uk
+Sapphire (Al2O3)
+µm 
+No
+Ne
+µm
+No
+Ne
+0.193  
+1.9288 
+1.9174 
+0.213  
+1.8890 
+1.8784
+0.222  
+1.8754 
+1.8650 
+0.226  
+1.8702 
+1.8599
+0.244  
+1.8506 
+1.8407 
+0.248  
+1.8470 
+1.8372
+0.257  
+1.8393 
+1.8297 
+0.266  
+1.8330 
+1.8236
+0.280  
+1.8244 
+1.8151 
+0.308  
+1.8110 
+1.8020
+0.325  
+1.8047 
+1.7958 
+0.337  
+1.8001 
+1.7921
+0.351  
+1.7969 
+1.7882 
+0.355  
+1.7960 
+1.7883
+0.442  
+1.7804 
+1.7721 
+0.458  
+1.7784 
+1.7702
+0.488  
+1.7753 
+1.7671 
+0.515  
+1.7730 
+1.7649
+0.532  
+1.7717 
+1.7636 
+0.590  
+1.7680 
+1.7600
+0.633  
+1.7659 
+1.7579 
+0.670  
+1.7643 
+1.7563
+0.694  
+1.7634 
+1.7554 
+0.755  
+1.7614 
+1.7535
+0.780  
+1.7607 
+1.7527 
+0.800  
+1.7601 
+1.7522
+0.820  
+1.7596 
+1.7517 
+0.980  
+1.7561 
+1.7482
+1.064  
+1.7545 
+1.7466 
+1.320  
+1.7501 
+1.7423
+1.550  
+1.7462 
+1.7384 
+2.010  
+1.7375 
+1.7297
+2.249  
+1.7323 
+1.7243 
+2.703  
+1.719 
+1.711
+2.941  
+1.712 
+1.711 
+3.333  
+1.701 
+1.693
+3.704  
+1.687 
+1.679 
+4.000  
+1.674 
+1.666
+4.348  
+1.658 
+1.65 
+4.762  
+1.636 
+1.628
+5.000  
+1.623 
+1.615 
+5.263  
+1.607 
+1.599
+0.5mm
+1mm
+4mm
+200
+300
+400
+500
+600
+20
+40
+60
+80
+100
+Selected UV grade 2mm
+Standard grade 2mm
+Sapphire Al2O3
+Sapphire Al2O3
+Wavelength µm
+Wavelength nm
+%T
+%T
+Sapphire (Al2O3)
+APPLICATIONS: Sapphire is used for its extreme toughness and strength. Sapphire
+is a very useful optical window material for use in the UV, visible, and near infra-red.
+Transmission Range 
+0.17 to 5.5µm
+Refractive Index 
+No 1.75449; Ne 1.74663 at 1.06µm (1)
+Reflection Loss 
+14% at 1.06µm
+Absorption Coefficient 
+0.3 x 10-3 cm-1 at 2.4µm (2)
+Reststrahlen Peak 
+13.5µm
+dn/dT 
+13.1 x 10-6 at 0.546µm (3)
+dn/dµ = 0 
+1.5µm
+Density 
+3.97 g/cc
+Melting Point 
+2040°C
+Thermal Conductivity 
+27.21 W m-1 K-1 at 300K
+Ther
+
+--- PROPERTY: elastic_tensor | FILE: Danso_2022_IOP_Conf._Ser.__Earth_Environ._Sci._1003_012021.pdf | PAGE 2 ---
+Content from this work may be used under the terms of the Creative Commons Attribution 3.0 licence. Any further distribution
+of this work must maintain attribution to the author(s) and the title of the work, journal citation and DOI.
+Published under licence by IOP Publishing Ltd
+International Conference on Earth Resources (ICER 2020)
+IOP Conf. Series: Earth and Environmental Science
+1003 (2022) 012021
+IOP Publishing
+doi:10.1088/1755-1315/1003/1/012021
+1
+ 
+ 
+ 
+ 
+ 
+ 
+First principle elastic property study of -Al2O3 for 
+application as nano-proppants 
+D K Danso 1,2, B M Negash 1,2, E Padmanabhan 2 
+1 Department of Petroleum Engineering, Universiti Teknologi PETRONAS, 32610 
+Bandar Seri Iskandar, Perak Darul Ridzuan, MALAYSIA 
+2 Shale Gas Research Group (SGRG), Universiti Teknologi PETRONAS, 32610 
+Bandar Seri Iskandar, Perak Darul Ridzuan, MALAYSIA 
+Corresponding author: david_17007361@utp.edu.my 
+Abstract. Slickwater hydraulic fracturing creates complex fracture networks in unconventional 
+shale gas reservoirs. The use of spherical micron and nano-sized particles have been proposed 
+as suitable sized materials to keep nano fractures conductive. Few materials have been 
+investigated for occupying induced unpropped nano fractures. In this study, the 
+nanomechanical properties of -Al2O3, a commonly used fracture fluid nanomaterial is 
+calculated using the density functional theory to study its pressure-dependent elasticity and 
+hardness. The elastic properties of -Al2O3 are calculated within the CASTEP code under 
+different hydrostatic pressures between 0 and 1 GPa. -Al2O3 experienced a 0.11% and 0.34% 
+in structural lattice constant and volume, respectively. Material mechanical properties such as 
+the Bulk modulus B, decrease Shear modulus G, Young's modulus and Poisson
+
+--- PROPERTY: high_frequency_permittivity | FILE: 14652077700.pdf | PAGE 1 ---
+Materials Data from Crystran Ltd . Poole . UK
+sales@crystran.co.uk             +44 1202 307650
+www.crystran.co.uk
+Sapphire (Al2O3)
+µm 
+No
+Ne
+µm
+No
+Ne
+0.193  
+1.9288 
+1.9174 
+0.213  
+1.8890 
+1.8784
+0.222  
+1.8754 
+1.8650 
+0.226  
+1.8702 
+1.8599
+0.244  
+1.8506 
+1.8407 
+0.248  
+1.8470 
+1.8372
+0.257  
+1.8393 
+1.8297 
+0.266  
+1.8330 
+1.8236
+0.280  
+1.8244 
+1.8151 
+0.308  
+1.8110 
+1.8020
+0.325  
+1.8047 
+1.7958 
+0.337  
+1.8001 
+1.7921
+0.351  
+1.7969 
+1.7882 
+0.355  
+1.7960 
+1.7883
+0.442  
+1.7804 
+1.7721 
+0.458  
+1.7784 
+1.7702
+0.488  
+1.7753 
+1.7671 
+0.515  
+1.7730 
+1.7649
+0.532  
+1.7717 
+1.7636 
+0.590  
+1.7680 
+1.7600
+0.633  
+1.7659 
+1.7579 
+0.670  
+1.7643 
+1.7563
+0.694  
+1.7634 
+1.7554 
+0.755  
+1.7614 
+1.7535
+0.780  
+1.7607 
+1.7527 
+0.800  
+1.7601 
+1.7522
+0.820  
+1.7596 
+1.7517 
+0.980  
+1.7561 
+1.7482
+1.064  
+1.7545 
+1.7466 
+1.320  
+1.7501 
+1.7423
+1.550  
+1.7462 
+1.7384 
+2.010  
+1.7375 
+1.7297
+2.249  
+1.7323 
+1.7243 
+2.703  
+1.719 
+1.711
+2.941  
+1.712 
+1.711 
+3.333  
+1.701 
+1.693
+3.704  
+1.687 
+1.679 
+4.000  
+1.674 
+1.666
+4.348  
+1.658 
+1.65 
+4.762  
+1.636 
+1.628
+5.000  
+1.623 
+1.615 
+5.263  
+1.607 
+1.599
+0.5mm
+1mm
+4mm
+200
+300
+400
+500
+600
+20
+40
+60
+80
+100
+Selected UV grade 2mm
+Standard grade 2mm
+Sapphire Al2O3
+Sapphire Al2O3
+Wavelength µm
+Wavelength nm
+%T
+%T
+Sapphire (Al2O3)
+APPLICATIONS: Sapphire is used for its extreme toughness and strength. Sapphire
+is a very useful optical window material for use in the UV, visible, and near infra-red.
+Transmission Range 
+0.17 to 5.5µm
+Refractive Index 
+No 1.75449; Ne 1.74663 at 1.06µm (1)
+Reflection Loss 
+14% at 1.06µm
+Absorption Coefficient 
+0.3 x 10-3 cm-1 at 2.4µm (2)
+Reststrahlen Peak 
+13.5µm
+dn/dT 
+13.1 x 10-6 at 0.546µm (3)
+dn/dµ = 0 
+1.5µm
+Density 
+3.97 g/cc
+Melting Point 
+2040°C
+Thermal Conductivity 
+27.21 W m-1 K-1 at 300K
+Ther
+
+--- PROPERTY: high_frequency_permittivity | FILE: Synthetic_Sapphire.pdf | PAGE 1 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+          Synthetic Sapphire
+Sapphire 
+is 
+an 
+anisotropic 
+monoaxial 
+crystal. It is one of the hardest and durable 
+materials, chemically inert, with low friction 
+coefficient, excellent optical and dielectrical 
+characteristics, and thermal stability to 
+1600ºC. Its abrasion stability is by 8 times 
+higher than that of steel. Due to these unique 
+properties and wide optical transmission 
+range (0.17 - 5.5 μm) sapphire is used as the 
+material for production of UV, visible, and NIR 
+optics for operation under critical conditions like high temperature, 
+high pressure, chemically aggressive or abrasive environment.
+Physical properties of sapphire
+Chemical formula
+Al2O3
+Crystal class
+Hexagonal system, rhomboidal class 3 m
+Lattice constants, Å
+a=4.758  c=12.991
+Density, g/cm3
+3.98
+Hardness
+2000 with 2000 gidenter (Knoop) 9 (Mohs)
+Surface quality, scr/dig
+60/40
+Optical transmission range, μm
+0.17-5.5
+Refractive index at 0.532 μm
+no =1.7717, ne =1.76355
+Water absorption
+nil
+Young Modulus, Gpa
+345
+Shear Modulus, Gpa
+145
+Bulk Modulus, Gpa
+240
+Bending Modulus
+(Modulus of Rupture), Mpa
+420 at 20ºC
+280 at 500ºC
+Elastic Coefficient
+C11=496, C12=164, C13=115, C33=498, 
+C44=148
+Poisson ratio
+0.25-0.30
+Friction coefficient
+0.15 on steel, 0.10 on sapphire
+Thermal properties of sapphire
+Melting point, K
+2303
+Specific heat, J/(kg x K)
+105 at 91К, 761 at 291К
+Thermal coefficient of linear expansion, K-1, at 323K
+6.66 x 10-6 parallel to optical axis, 5 
+x 10-6 perpendicular to optical axis
+Thermal conductivity, W/(m x K) at 300K
+23.1 parallel to optical axis, 
+25.2 perpendicular to optical axis
+Electrical propertie
+
+--- PROPERTY: melting_temperature | FILE: 1-s2.0-S0169433205012924-main.pdf | PAGE 2 ---
+coefﬁcients given for bulk components (single crystal
+or polycrystalline), according to the available data.
+But, for anisotropic materials, it is well-known, or
+assumed, that thermal expansion coefﬁcients vary
+according to the crystallographic orientation. Thus, in
+the
+case
+of
+thin
+ﬁlms,
+the
+thermal
+expansion
+coefﬁcients will depend on the growth mechanism
+of the ﬁlm. That is why, it is of great importance to
+determine thermal expansion coefﬁcients of thin ﬁlms
+which can differ from those generally determined for
+bulk materials.
+The objective of this study was to perform
+deﬂection
+tests
+in
+order
+to
+determine
+thermal
+expansion coefﬁcients of an a alumina ﬁlm developed
+by oxidation of an industrial FeCrAl oxide dispersion
+strengthened (ODS) alloy, widely used for high
+temperature applications.
+2. Experimental
+The studied alloy is an oxide dispersion strength-
+ened FeCrAl alloy, PM 2000, supplied by Plansee as
+plate. The chemical composition of the alloy is given
+in Table 1. Its microstructure consists of large
+elongated centimetric grains containing a homoge-
+neous distribution of strengthening Y2O3 particles of
+20 nm diameter. Titanium and aluminium contents are
+designed to improve oxidation resistance of the alloy
+when submitted to oxidation [1].
+The oxidation behaviour of this commercial alloy
+was studied by thermogravimetry between 1000 and
+1300 8C in 1 atm O2 [1]. After oxidation, the
+microstructure of the samples was observed by
+scanning and/or transmission electron microscopy
+and cross-sections were also analysed by electron
+probe microanalysis (EPMA) using X-ray maps and
+diffusion proﬁles [2]. After oxidation treatments, for
+temperatures equal or higher than 1100 8C, an a
+alumina ﬁlm was always observed, with a homo-
+geneous
+and
+compact
+aspect
+and
+without
+any
+spal
+
+--- PROPERTY: melting_temperature | FILE: 1-s2.0-S0169433205012924-main.pdf | PAGE 3 ---
+differences in the thermal expansion coefﬁcients of the
+ﬁlm and of the substrate.
+The deﬂection experiments detailed here have
+been performed during limited time by heating the
+asymmetrical sample at 600 K/h up to either 700 or
+900 K/h in an Ar–H2–H2O mixture, maintaining it
+during 1 h at 700/900 8C and subsequently cooling
+down to 450 8C at 500 K/h. Below this temperature,
+the cooling rate was imposed by the furnace inertia.
+The used test gas consisted of Ar with 100 vpm H2.
+The gas passed through a catalyst, then through
+a circuit
+maintained at 60 8C to produce a
+pH2O = 5.26  106 atm. The theoretical oxygen
+pressure, pO2, imposed by the equilibrium: H2 +
+(1/2)O2 $ H2O, for which DG8 (J) = 249700 +
+57.07 T, was 1.4  1019 atm at 900 8C, a small
+value, nevertheless higher than the dissociation
+pressure of alumina at this temperature. Conse-
+quently, when heating at temperatures between 700
+and 900 8C, a small oxidation of the pre-polished
+face was detected with formation of transition
+aluminas so that, in another study, the deﬂection
+tests were used for studying the kinetics of alumina
+phase transformation (g–a alumina transformation
+A.M. Huntz et al. / Applied Surface Science 252 (2006) 7781–7787
+7783
+Fig. 1. (a) SEM image of PM 2000 oxidized in air for 1 month at 1300 8C, showing the inner columnar alumina layer and the outer layer with
+little equiaxed grains, (b) TEM image of PM 2000 oxidized in air for 20 h at 1100 8C showing the inner columnar a alumina layer and (c) TEM
+image of PM 2000 oxidized in Ar–H2–H2O for 10 h at 960 8C showing columnar a alumina grains.
+
+
+--- PROPERTY: refractive_index | FILE: 14652077700.pdf | PAGE 1 ---
+Materials Data from Crystran Ltd . Poole . UK
+sales@crystran.co.uk             +44 1202 307650
+www.crystran.co.uk
+Sapphire (Al2O3)
+µm 
+No
+Ne
+µm
+No
+Ne
+0.193  
+1.9288 
+1.9174 
+0.213  
+1.8890 
+1.8784
+0.222  
+1.8754 
+1.8650 
+0.226  
+1.8702 
+1.8599
+0.244  
+1.8506 
+1.8407 
+0.248  
+1.8470 
+1.8372
+0.257  
+1.8393 
+1.8297 
+0.266  
+1.8330 
+1.8236
+0.280  
+1.8244 
+1.8151 
+0.308  
+1.8110 
+1.8020
+0.325  
+1.8047 
+1.7958 
+0.337  
+1.8001 
+1.7921
+0.351  
+1.7969 
+1.7882 
+0.355  
+1.7960 
+1.7883
+0.442  
+1.7804 
+1.7721 
+0.458  
+1.7784 
+1.7702
+0.488  
+1.7753 
+1.7671 
+0.515  
+1.7730 
+1.7649
+0.532  
+1.7717 
+1.7636 
+0.590  
+1.7680 
+1.7600
+0.633  
+1.7659 
+1.7579 
+0.670  
+1.7643 
+1.7563
+0.694  
+1.7634 
+1.7554 
+0.755  
+1.7614 
+1.7535
+0.780  
+1.7607 
+1.7527 
+0.800  
+1.7601 
+1.7522
+0.820  
+1.7596 
+1.7517 
+0.980  
+1.7561 
+1.7482
+1.064  
+1.7545 
+1.7466 
+1.320  
+1.7501 
+1.7423
+1.550  
+1.7462 
+1.7384 
+2.010  
+1.7375 
+1.7297
+2.249  
+1.7323 
+1.7243 
+2.703  
+1.719 
+1.711
+2.941  
+1.712 
+1.711 
+3.333  
+1.701 
+1.693
+3.704  
+1.687 
+1.679 
+4.000  
+1.674 
+1.666
+4.348  
+1.658 
+1.65 
+4.762  
+1.636 
+1.628
+5.000  
+1.623 
+1.615 
+5.263  
+1.607 
+1.599
+0.5mm
+1mm
+4mm
+200
+300
+400
+500
+600
+20
+40
+60
+80
+100
+Selected UV grade 2mm
+Standard grade 2mm
+Sapphire Al2O3
+Sapphire Al2O3
+Wavelength µm
+Wavelength nm
+%T
+%T
+Sapphire (Al2O3)
+APPLICATIONS: Sapphire is used for its extreme toughness and strength. Sapphire
+is a very useful optical window material for use in the UV, visible, and near infra-red.
+Transmission Range 
+0.17 to 5.5µm
+Refractive Index 
+No 1.75449; Ne 1.74663 at 1.06µm (1)
+Reflection Loss 
+14% at 1.06µm
+Absorption Coefficient 
+0.3 x 10-3 cm-1 at 2.4µm (2)
+Reststrahlen Peak 
+13.5µm
+dn/dT 
+13.1 x 10-6 at 0.546µm (3)
+dn/dµ = 0 
+1.5µm
+Density 
+3.97 g/cc
+Melting Point 
+2040°C
+Thermal Conductivity 
+27.21 W m-1 K-1 at 300K
+Ther
+
+--- PROPERTY: refractive_index | FILE: Synthetic_Sapphire.pdf | PAGE 1 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+          Synthetic Sapphire
+Sapphire 
+is 
+an 
+anisotropic 
+monoaxial 
+crystal. It is one of the hardest and durable 
+materials, chemically inert, with low friction 
+coefficient, excellent optical and dielectrical 
+characteristics, and thermal stability to 
+1600ºC. Its abrasion stability is by 8 times 
+higher than that of steel. Due to these unique 
+properties and wide optical transmission 
+range (0.17 - 5.5 μm) sapphire is used as the 
+material for production of UV, visible, and NIR 
+optics for operation under critical conditions like high temperature, 
+high pressure, chemically aggressive or abrasive environment.
+Physical properties of sapphire
+Chemical formula
+Al2O3
+Crystal class
+Hexagonal system, rhomboidal class 3 m
+Lattice constants, Å
+a=4.758  c=12.991
+Density, g/cm3
+3.98
+Hardness
+2000 with 2000 gidenter (Knoop) 9 (Mohs)
+Surface quality, scr/dig
+60/40
+Optical transmission range, μm
+0.17-5.5
+Refractive index at 0.532 μm
+no =1.7717, ne =1.76355
+Water absorption
+nil
+Young Modulus, Gpa
+345
+Shear Modulus, Gpa
+145
+Bulk Modulus, Gpa
+240
+Bending Modulus
+(Modulus of Rupture), Mpa
+420 at 20ºC
+280 at 500ºC
+Elastic Coefficient
+C11=496, C12=164, C13=115, C33=498, 
+C44=148
+Poisson ratio
+0.25-0.30
+Friction coefficient
+0.15 on steel, 0.10 on sapphire
+Thermal properties of sapphire
+Melting point, K
+2303
+Specific heat, J/(kg x K)
+105 at 91К, 761 at 291К
+Thermal coefficient of linear expansion, K-1, at 323K
+6.66 x 10-6 parallel to optical axis, 5 
+x 10-6 perpendicular to optical axis
+Thermal conductivity, W/(m x K) at 300K
+23.1 parallel to optical axis, 
+25.2 perpendicular to optical axis
+Electrical propertie
+
+--- PROPERTY: static_permittivity | FILE: 14652077700.pdf | PAGE 1 ---
+Materials Data from Crystran Ltd . Poole . UK
+sales@crystran.co.uk             +44 1202 307650
+www.crystran.co.uk
+Sapphire (Al2O3)
+µm 
+No
+Ne
+µm
+No
+Ne
+0.193  
+1.9288 
+1.9174 
+0.213  
+1.8890 
+1.8784
+0.222  
+1.8754 
+1.8650 
+0.226  
+1.8702 
+1.8599
+0.244  
+1.8506 
+1.8407 
+0.248  
+1.8470 
+1.8372
+0.257  
+1.8393 
+1.8297 
+0.266  
+1.8330 
+1.8236
+0.280  
+1.8244 
+1.8151 
+0.308  
+1.8110 
+1.8020
+0.325  
+1.8047 
+1.7958 
+0.337  
+1.8001 
+1.7921
+0.351  
+1.7969 
+1.7882 
+0.355  
+1.7960 
+1.7883
+0.442  
+1.7804 
+1.7721 
+0.458  
+1.7784 
+1.7702
+0.488  
+1.7753 
+1.7671 
+0.515  
+1.7730 
+1.7649
+0.532  
+1.7717 
+1.7636 
+0.590  
+1.7680 
+1.7600
+0.633  
+1.7659 
+1.7579 
+0.670  
+1.7643 
+1.7563
+0.694  
+1.7634 
+1.7554 
+0.755  
+1.7614 
+1.7535
+0.780  
+1.7607 
+1.7527 
+0.800  
+1.7601 
+1.7522
+0.820  
+1.7596 
+1.7517 
+0.980  
+1.7561 
+1.7482
+1.064  
+1.7545 
+1.7466 
+1.320  
+1.7501 
+1.7423
+1.550  
+1.7462 
+1.7384 
+2.010  
+1.7375 
+1.7297
+2.249  
+1.7323 
+1.7243 
+2.703  
+1.719 
+1.711
+2.941  
+1.712 
+1.711 
+3.333  
+1.701 
+1.693
+3.704  
+1.687 
+1.679 
+4.000  
+1.674 
+1.666
+4.348  
+1.658 
+1.65 
+4.762  
+1.636 
+1.628
+5.000  
+1.623 
+1.615 
+5.263  
+1.607 
+1.599
+0.5mm
+1mm
+4mm
+200
+300
+400
+500
+600
+20
+40
+60
+80
+100
+Selected UV grade 2mm
+Standard grade 2mm
+Sapphire Al2O3
+Sapphire Al2O3
+Wavelength µm
+Wavelength nm
+%T
+%T
+Sapphire (Al2O3)
+APPLICATIONS: Sapphire is used for its extreme toughness and strength. Sapphire
+is a very useful optical window material for use in the UV, visible, and near infra-red.
+Transmission Range 
+0.17 to 5.5µm
+Refractive Index 
+No 1.75449; Ne 1.74663 at 1.06µm (1)
+Reflection Loss 
+14% at 1.06µm
+Absorption Coefficient 
+0.3 x 10-3 cm-1 at 2.4µm (2)
+Reststrahlen Peak 
+13.5µm
+dn/dT 
+13.1 x 10-6 at 0.546µm (3)
+dn/dµ = 0 
+1.5µm
+Density 
+3.97 g/cc
+Melting Point 
+2040°C
+Thermal Conductivity 
+27.21 W m-1 K-1 at 300K
+Ther
+
+--- PROPERTY: static_permittivity | FILE: Synthetic_Sapphire.pdf | PAGE 1 ---
+          
+16 Domostroitelnaya str. 
+194292 St. Petersburg, Russia 
+www.tydex.ru 
+Phone: 7-812-3318702              
+Fax: 7-812-3092958                
+E-mail: optics@tydex.ru
+          Synthetic Sapphire
+Sapphire 
+is 
+an 
+anisotropic 
+monoaxial 
+crystal. It is one of the hardest and durable 
+materials, chemically inert, with low friction 
+coefficient, excellent optical and dielectrical 
+characteristics, and thermal stability to 
+1600ºC. Its abrasion stability is by 8 times 
+higher than that of steel. Due to these unique 
+properties and wide optical transmission 
+range (0.17 - 5.5 μm) sapphire is used as the 
+material for production of UV, visible, and NIR 
+optics for operation under critical conditions like high temperature, 
+high pressure, chemically aggressive or abrasive environment.
+Physical properties of sapphire
+Chemical formula
+Al2O3
+Crystal class
+Hexagonal system, rhomboidal class 3 m
+Lattice constants, Å
+a=4.758  c=12.991
+Density, g/cm3
+3.98
+Hardness
+2000 with 2000 gidenter (Knoop) 9 (Mohs)
+Surface quality, scr/dig
+60/40
+Optical transmission range, μm
+0.17-5.5
+Refractive index at 0.532 μm
+no =1.7717, ne =1.76355
+Water absorption
+nil
+Young Modulus, Gpa
+345
+Shear Modulus, Gpa
+145
+Bulk Modulus, Gpa
+240
+Bending Modulus
+(Modulus of Rupture), Mpa
+420 at 20ºC
+280 at 500ºC
+Elastic Coefficient
+C11=496, C12=164, C13=115, C33=498, 
+C44=148
+Poisson ratio
+0.25-0.30
+Friction coefficient
+0.15 on steel, 0.10 on sapphire
+Thermal properties of sapphire
+Melting point, K
+2303
+Specific heat, J/(kg x K)
+105 at 91К, 761 at 291К
+Thermal coefficient of linear expansion, K-1, at 323K
+6.66 x 10-6 parallel to optical axis, 5 
+x 10-6 perpendicular to optical axis
+Thermal conductivity, W/(m x K) at 300K
+23.1 parallel to optical axis, 
+25.2 perpendicular to optical axis
+Electrical propertie

@@ -1,0 +1,1919 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Germanium
+2. Extract information ONLY for Germanium
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "Casimir_free_energy_of_dielectric_films_Classical_.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Germanium, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Germanium
+
+PAPER_FILENAME:
+Casimir_free_energy_of_dielectric_films_Classical_.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 1 ---
+arXiv:1705.02897v1  [cond-mat.mtrl-sci]  8 May 2017
+Casimir free energy of dielectric ﬁlms: Classical
+limit, low-temperature behavior and control
+G L Klimchitskaya1,2 and V M Mostepanenko1,2,3
+1Central Astronomical Observatory at Pulkovo of the Russian Academy of Sciences,
+Saint Petersburg, 196140, Russia
+2Institute of Physics, Nanotechnology and Telecommunications, Peter the Great
+Saint Petersburg Polytechnic University, Saint Petersburg, 195251, Russia
+3Kazan Federal University, Kazan, 420008, Russia
+E-mail: g.klimchitskaya@gmail.com
+Abstract.
+The Casimir free energy of dielectric ﬁlms, both free-standing in vacuum
+and deposited on metallic or dielectric plates, is investigated. It is shown that the
+values of the free energy depend considerably on whether the calculation approach used
+neglects or takes into account the dc conductivity of ﬁlm material. We demonstrate
+that there are the material-dependent and universal classical limits in the former and
+latter cases, respectively. The analytic behavior of the Casimir free energy and entropy
+for a free-standing dielectric ﬁlm at low temperature is found. According to our results,
+the Casimir entropy goes to zero when the temperature vanishes if the calculation
+approach with neglected dc conductivity of a ﬁlm is employed. If the dc conductivity
+is taken into account, the Casimir entropy takes the positive value at zero temperature,
+depending on the parameters of a ﬁlm, i.e., the Nernst heat theorem is violated. By
+considering the Casimir free energy of SiO2 and Al2O3 ﬁlms deposited on a Au plate in
+the framework of two calculation approaches, we argue that physically correct values
+are obtained by disregarding the role of dc conductivity. A comparison with the well
+known results for the conﬁguration of two parallel plates is made. Finally, we compute
+the Casimir free energy of SiO2, Al2O3 and Ge ﬁlms deposited on high-resistivity Si
+plates of diﬀerent thicknesses and demonstrate that it can be positive, negative and
+equal to zero. The eﬀect of illumination of a Si plate with laser light is considered.
+Possible applications of the obtained results to thin ﬁlms used in microelectronics are
+discussed.
+PACS numbers: 77.55.-g, 77.22.Ch
+Keywords: Casimir free energy, dielectric ﬁlms, Nernst heat theorem, dc conductivity.
+Submitted to: J. Phys.: Condens. Matter
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 2 ---
+Casimir free energy of dielectric ﬁlms
+2
+1. Introduction
+The ﬂuctuation-induced phenomena and, speciﬁcally, the van der Waals and Casimir
+forces, play a progressively increasing role in many topics of physics, chemistry and
+biology (see the monographs [1, 2] and reviews [3, 4, 5, 6].
+They are responsible
+for interaction of electrically neutral, but polarizable, particles with material surfaces
+[7, 8, 9, 10], ﬁnd applications in nanoscience [11, 12, 13, 14], play important role in
+many eﬀects of condensed matter physics [15, 16, 17, 18, 19, 20], and are even used
+in elementary particle physics for constraining some theoretical predictions beyond the
+standard model [21, 22, 23].
+When considering the Casimir interaction, the conﬁguration of two material bodies
+interacting through a vacuum gap is in most common use.
+Thus, the fundamental
+theory of the van der Waals and Casimir forces (the Lifshitz theory) was originally
+formulated for two parallel semispaces separated by some distance a [1, 2, 24]. Later
+on, this theory was generalized for the cases of arbitrarily many plane parallel material
+layers and closely spaced surfaces of any geometrical shape [2, 6].
+Another system described by the Lifshitz theory is a free-standing or deposited
+on a thick plate material ﬁlm.
+Electromagnetic ﬂuctuations result in some Casimir
+free energy of a ﬁlm, which should be taken into account in the balance of energies
+responsible for its stability. This problem was formulated more than 80 years ago by
+Derjaguin and has been investigated using several approximate approaches in physical
+chemistry of surfaces [25].
+Recently it was shown that the Casimir free energy of both nonmagnetic and
+magnetic metallic ﬁlms calculated rigorously in the framework of the Lifshitz theory
+diﬀer considerably depending on whether the Drude or the plasma model is used
+for extrapolation of the optical data for the complex index of refraction to zero
+frequency [26, 27, 28]. It is well known that there is an outstanding problem in the
+Lifshitz theory [2, 3, 6].
+The point is that the low-frequency response of metals to
+classical electromagnetic ﬁelds is commonly described by the dissipative Drude model.
+However, the predictions of the Lifshitz theory are excluded by the experimental data
+of all precise experiments on measuring the Casimir force between two metallic test
+bodies if this model is used to describe the response of metals to a ﬂuctuating ﬁeld
+[29, 30, 31, 32, 33, 34, 35, 36]. The same experiments are in a very good agreement with
+the Lifshitz theory if the lossless plasma model is used for extrapolation of the optical
+data of metals to zero frequency [29, 30, 31, 32, 33, 34, 35, 36, 37].
+It must be emphasized that in all precise experiments on measuring the absolute
+values of the Casimir force [29, 30, 31, 32, 33, 34, 35] (or force gradients) at separations
+below 1 µm theoretical predictions of the Lifshitz theory using the Drude and the plasma
+models diﬀer by only a few percent. The diﬀerence in theoretical predictions by up to
+a factor of two is reached only at separations of a few micrometers, where the absolute
+value of the measured force becomes too small. Large diﬀerences in the predictions
+of both approaches are reached in the recently proposed [38, 39, 40] diﬀerential force
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 3 ---
+Casimir free energy of dielectric ﬁlms
+3
+measurements, but in the experiments of this kind the measured force signal is also
+rather low [36]. Unlike the conﬁguration of two metallic plates separated with a gap,
+the absolute values of the Casimir free energy and pressure of metallic ﬁlms, as thin as
+of 50 or 100 nm thickness, can diﬀer by the factors of hundreds and even thousands
+when the calculation approaches using the Drude and the plasma models are used
+[26, 27, 28]. Thus, the Drude-plasma dilemma becomes extremely important not only
+from the theoretical point of view, but for important technological applications as well.
+In this paper, we investigate the Casimir free energy of dielectric ﬁlms, either
+free-standing or deposited on metallic or dielectric plate. It is shown that, in some
+analogy to already investigated case of metallic ﬁlms [26, 27, 28], the Lifshitz theory
+leads to considerably diﬀerent results depending on whether one takes into account the
+conductivity of ﬁlm material at nonzero temperature or omits it in calculations. Similar
+result has been obtained previously in calculations of the measured Casimir forces
+between two bodies separated by a vacuum gap with one of them made of dielectric
+material [41, 42, 43, 44, 45], but the diﬀerences in theoretical predictions were much
+less than we ﬁnd here for a dielectric ﬁlm. It was shown that the Lifshitz theory is
+excluded by the measurement data if the conductivity at a constant current (i.e., the dc
+conductivity) is taken into account in computations. If the dc conductivity is omitted
+in computations, the Lifshitz theory was found to be in a good agreement with the
+experimental data [41, 42, 43, 44, 45]. One more experiment of this type was proposed
+in [46].
+Furthermore, for two plates or for an atom above a plate it has been shown
+[47, 48, 49, 50, 51] that the Lifshitz theory with included dc conductivity violates the
+third law of thermodynamics (the Nernst heat theorem), whereas the same theory is in
+perfect agreement with thermodynamics when the dc conductivity is omitted. According
+to the Nernst heat theorem, in thermal equilibrium the entropy of a physical system
+must go to the universal constant, which does not depend on the parameters of a system,
+when the temperature vanishes [52, 53]. It is conventional to put this constant equal
+to zero. The rigorous proof of the Nernst heat theorem is given in the framework of
+quantum statistical physics [52, 53]. In so doing, entropy at zero temperature proves to
+be proportional to the logarithm of the number of states with the lowest energy. For the
+nondegenerate dynamical state of lowest energy the entropy at zero temperature is equal
+to zero. Note that for metals with perfect crystal lattices the Lifshitz theory violates
+the Nernst theorem when the Drude model is used and satisﬁes it if the plasma model
+is employed [54, 55, 56, 57, 58]. For metals with impurities the Nernst heat theorem is
+satisﬁed because at very low temperature the Casimir entropy abruptly jumps to zero
+starting from the negative value [59]. This, however, does not solve the problem because
+the crystal with perfect crystal lattice is a truly equilibrium system with a nondegenerate
+ground state, and the Nernst heat theorem must be satisﬁed in this case.
+Here, we devote main attention to the consideration of the Casimir free energy
+rather than the Casimir pressure of a ﬁlm.
+The point is that the ﬁlm stability is
+determined by the sign of the total ﬁlm free energy to which the Casimir free energy is
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 4 ---
+Casimir free energy of dielectric ﬁlms
+4
+one of important contributions. The ﬁlm stability is reached when the total free energy
+is negative. Thus, we investigate in detail when the Casimir contribution to the total
+free energy changes its sign (under this condition the Casimir pressure changes its sign
+as well).
+According to our results, the Casimir free energy of dielectric ﬁlm reaches the
+classical limit irrespective of whether it is described with included or omitted dc
+conductivity. In the latter case, the Casimir free energy goes to the universal limit with
+increasing ﬁlm thickness, whereas in the former the limiting value of the Casimir free
+energy depends on the ﬁlm material. Unlike the case of two dielectric plates separated
+with a vacuum gap, the classical limit is already reached for relatively thin ﬁlms of less
+than 3 µm thickness at room temperature.
+We ﬁnd asymptotic expressions for the Casimir free energy of dielectric ﬁlms at
+low temperature. It is shown that for a ﬁlm made of perfect dielectric (i.e., having zero
+electric conductivity at all temperatures) the Casimir entropy satisﬁes the Nernst heat
+theorem. If the dc conductivity, which is inherent to any dielectric material at nonzero
+temperature, is included in calculations, the Casimir entropy of a ﬁlm takes the positive
+value at zero temperature. This value depends on the ﬁlm parameters, i.e., the Nernst
+heat theorem is violated. We also perform numerical computations for the Casimir free
+energy of dielectric ﬁlms, both free standing and deposited on metallic plate, and show
+that it takes negative and positive values, respectively.
+Finally, the possibilities to control the Casimir free energy of dielectric ﬁlms
+deposited on a dielectric plate are investigated.
+For this purpose, the free energies
+of silica, sapphire and germanium ﬁlms deposited on silicon plates of diﬀerent thickness
+are computed. The role of illumination of a silicon plate with laser light is considered.
+It is shown that the Casimir free energy of a ﬁlm can take both negative and positive
+values, but an illumination of a plate makes it positive with exception of only very thin
+Ge ﬁlms.
+The obtained results can be used in numerous applications of novel dielectric ﬁlms
+in optics and advanced microelectronics including better understanding of physical
+principles of thin ﬁlm deposition [60].
+2. General formalism for a dielectric ﬁlm deposited on material plate
+In this section, we formulate several results of the Lifshitz theory in the form convenient
+for application to thin ﬁlms. We also ﬁnd the classical limit for the free energy of a
+free-standing ﬁlm and demonstrate its dependence on an inclusion of the dc conductivity
+of dielectric material.
+2.1. Lifshitz-type formula for a ﬁlm
+All the conﬁgurations of our interest can be considered as particular cases of a system
+consisting of the dielectric ﬁlm of thickness a with dielectric permittivity εf(ω) deposited
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 5 ---
+Casimir free energy of dielectric ﬁlms
+5
+on a material plate of thickness d with dielectric permittivity εp(ω). We assume that
+this system is at temperature T in vacuum in thermal equilibrium with an environment.
+Then, the Casimir free energy of a ﬁlm per unit area is given by the following Lifshits-
+type formula [2, 24]:
+F(a, T) = kBT
+2π
+∞
+X
+l=0
+′ Z ∞
+0
+k⊥dk⊥
+X
+α
+ln
+
+1 −r(f,v)
+α
+(iξl, k⊥)
+× R(f,p)
+α
+(iξl, k⊥) e−2akf (iξl,k⊥)
+.
+(1)
+Here, kB is the Boltzmann constant, k⊥is the magnitude of the projection of the wave
+vector on the plane of a ﬁlm, ξl = 2πkBTl/ℏwith l = 0, 1, 2, . . . are the Matsubara
+frequencies, the prime on the summation sign in l multiplies the term with l = 0 by 1/2,
+and the sum in α makes a summation on the transverse magnetic (TM) and transverse
+electric (TE) polarizations of the electromagnetic ﬁeld.
+The reﬂection coeﬃcients on the boundary surface between a ﬁlm and a vacuum
+are deﬁned as
+r(f,v)
+TM (iξl, k⊥) = kf(iξl, k⊥) −εf,l q(iξl, k⊥)
+kf(iξl, k⊥) + εf,l q(iξl, k⊥),
+r(f,v)
+TE (iξl, k⊥) = kf(iξl, k⊥) −q(iξl, k⊥)
+kf(iξl, k⊥) + q(iξl, k⊥),
+(2)
+where εf,l = εf(iξl) and
+kf(iξl, k⊥) =
+r
+k2
+⊥+ εf,l
+ξ2
+l
+c2 ,
+q(iξl, k⊥) =
+r
+k2
+⊥+ ξ2
+l
+c2 .
+(3)
+The reﬂection coeﬃcients on the boundary surface between a ﬁlm and a plate of
+ﬁnite thickness d are given by
+R(f,p)
+α
+(iξl, k⊥) = r(f,s)
+α
+(iξl, k⊥) + r(p,v)
+α
+(iξl, k⊥)e−2dkp(iξl,k⊥)
+1 + r(f,s)
+α
+(iξl, k⊥)r(p,v)
+α
+(iξl, k⊥)e−2dkp(iξl,k⊥),
+(4)
+where the reﬂection coeﬃcients r(f,s)
+TM,TE on the plane between a ﬁlm and a semispace,
+made of the same material as a plate, take the form
+r(f,s)
+TM (iξl, k⊥) = εp,lkf(iξl, k⊥) −εf,lkp(iξl, k⊥)
+εp,lkf(iξl, k⊥) + εf,lkp(iξl, k⊥),
+r(f,s)
+TE (iξl, k⊥) = kf(iξl, k⊥) −kp(iξl, k⊥)
+kf(iξl, k⊥) + kp(iξl, k⊥),
+(5)
+and
+kp(iξl, k⊥) =
+r
+k2
+⊥+ εp,l
+ξ2
+l
+c2 .
+(6)
+The remaining coeﬃcients r(p,v)
+α
+in (4) are given by (2) with a replacement of the index
+f (ﬁlm) with the index p (plate).
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 6 ---
+Casimir free energy of dielectric ﬁlms
+6
+Thick plates can be considered as semispaces. The Casimir free energy of a dielectric
+ﬁlm deposited on a thick plate is obtained from (1) and (4) by limiting transition d →∞.
+In this case we have
+R(f,p)
+TM,TE(iξl, k⊥) = r(f,s)
+TM,TE(iξl, k⊥).
+(7)
+For a free-standing ﬁlm in vacuum one has εp,l = 1 and
+R(f,p)
+TM,TE(iξl, k⊥) = r(f,v)
+TM,TE(iξl, k⊥).
+(8)
+Below we make the asymptotic expansions and numerical computations using (1)–
+(8). For this purpose it is convenient to introduce the dimensionless variables
+y = 2aq(iξl, k⊥),
+(9)
+ζl = ξl
+ωc
+= 2aξl
+c
+≡τl,
+where an important parameter τ is given by
+τ = 4πkBTa
+ℏc .
+(10)
+In terms of this variables the Casimir free energy of a ﬁlm takes the form
+F(a, T) = kBT
+8πa2
+∞
+X
+l=0
+′ Z ∞
+ζl
+y dy
+X
+α
+ln
+
+1 −r(f,v)
+α
+(iζl, y)
+× R(f,p)
+α
+(iζl, y) e−√
+y2+(εf,l−1)ζ2
+l
+i
+.
+(11)
+Here, the reﬂection coeﬃcients r(f,v)
+α
+are
+r(f,v)
+TM (iζl, y) =
+p
+y2 + (εf,l −1)ζ2
+l −εf,ly
+p
+y2 + (εf,l −1)ζ2
+l + εf,ly
+,
+r(f,v)
+TE (iζl, y) =
+p
+y2 + (εf,l −1)ζ2
+l −y
+p
+y2 + (εf,l −1)ζ2
+l + y
+.
+(12)
+The reﬂection coeﬃcients R(f,p)
+α
+expressed in terms of the variables (9) are given by (4)
+where ξl and k⊥are replaced with ζl and y,
+r(f,s)
+TM (iζl, y) = εp,l
+p
+y2 + (εf,l −1)ζ2
+l −εf,l
+p
+y2 + (εp,l −1)ζ2
+l
+εp,l
+p
+y2 + (εf,l −1)ζ2
+l + εf,l
+p
+y2 + (εp,l −1)ζ2
+l
+,
+r(f,s)
+TE (iζl, y) =
+p
+y2 + (εf,l −1)ζ2
+l −
+p
+y2 + (εp,l −1)ζ2
+l
+p
+y2 + (εf,l −1)ζ2
+l +
+p
+y2 + (εp,l −1)ζ2
+l
+,
+(13)
+the reﬂection coeﬃcients r(p.v)
+TM,TE are obtained from (12) by a replacement of the index
+f for p and
+kp(iζl, y) = 1
+2a
+q
+y2 + (εp,l −1)ζ2
+l .
+(14)
+We consider, ﬁrst, the Casimir free energy (11) in the limiting case of large
+separations (high temperatures). For the conﬁguration of two parallel plates separated
+with a gap, the main contribution to the Casimir free energy does not depend on ℏin
+this case, i.e., becomes classical.
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 7 ---
+Casimir free energy of dielectric ﬁlms
+7
+2.2. Classical limit
+It is well known [2] that at suﬃciently high temperatures
+T ≫Teﬀ=
+ℏc
+2akB
+(15)
+the zero-frequency term of the Lifshitz formula (11) gives the dominant contribution
+to the Casimir free energy, whereas contributions of all nonzero Matsubara frequencies
+become exponentially small. The condition (15) can be rewritten as a ≫ℏc/(2kBT),
+i.e., as a restriction on the separation between two parallel plates or on a ﬁlm thickness
+depending on the meaning of the parameter a.
+For a free-standing dielectric ﬁlm in vacuum with ﬁnite static dielectric permittivity
+εf,0 = εl(0) < ∞the zero-frequency contribution to the Casimir free energy (11) is given
+by
+F (l=0)(a, T) = kBT
+16πa2
+Z ∞
+0
+ydy ln(1 −r2
+f,0e−y),
+(16)
+where, according to (8) and (12),
+r(f,v)
+TM (0, y) ≡rf,0 = 1 −εf,0
+1 + εf,0
+,
+r(f,v)
+TE (0, y) = 0.
+(17)
+Expanding the logarithm in (16) in power series and integrating, one arrives at
+F (l=0)(a, T) = −kBT
+16πa2
+∞
+X
+n=1
+r2n
+f,0
+n
+Z ∞
+0
+ydye−ny
+= −kBT
+16πa2
+∞
+X
+n=1
+r2n
+f,0
+n3 = −kBT
+16πa2Li3(r2
+f,0),
+(18)
+where Lik(z) is the polylogarithm function.
+Under the condition (15) it is easy also to estimate the contribution of the ﬁrst
+Matsubara frequency to the Casimir free energy of dielectric ﬁlm. For this purpose, we
+take into account that the TE contribution remains negligibly small and obtain from
+(11)
+F (l=1)(a, T) ≈kBT
+8πa2
+Z ∞
+τ
+ydy ln
+h
+1 −r(f,v)
+TM
+2(iτ, y)
+× e−√
+y2+(εf,1−1)τ 2 i
+.
+(19)
+To obtain an order of magnitude estimation, it is safe to replace εf,1 with εf,0 and
+r(f,v)
+TM with rf,0. Then, (19) results in
+F (l=1)(a, T) ∼kBT
+8πa2
+Z ∞
+τ
+ydy ln
+
+1 −r2
+f,0e−√
+y2+(εf,0−1)τ 2
+.
+(20)
+Under the condition (15) one can preserve only the ﬁrst term in the series expansion of
+the logarithm and ﬁnd
+F (l=1)(a, T) ∼−kBT
+8πa2r2
+f,0
+Z ∞
+τ
+ydye−√
+y2+(εf,0−1)τ 2
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 8 ---
+Casimir free energy of dielectric ﬁlms
+8
+= −kBT
+8πa2r2
+f,0(1 + √εf,0τ)e−√εf,0τ
+≈−kBT
+8πa2r2
+f,0
+√εf,0τe−√εf,0τ.
+(21)
+In the last approximate equality we have taken into account that due to the condition
+(15) and deﬁnition of τ (9) it holds τ ≫1. Note that the quantity (21) is not classical
+because τ depends on ℏ.
+Repeating similar estimations for the well known case of two thick parallel plates
+separated with a vacuum gap, one arrives at the familiar result
+F (l=1)
+pp
+(a, T) ∼−kBT
+8πa2r2
+p,0τe−τ
+(22)
+for the contribution of the ﬁrst Matsubara frequency and to the same result, as in (18),
+for the zero-frequency contribution.
+We are now in a position to compare two minimum values of τ such that the
+classical limit is already reached for a pair of plates separated with a vacuum gap and
+for a free-standing dielectric ﬁlm made of the same material. Let for two plates one can
+neglect by the contribution of the ﬁrst Matsubara frequency (22) for all τ exceeding τpp
+(at T = 300 K this is the case at a ⩾5 µm, i.e., τpp ≈9.22). Then, by comparing (21)
+and (22), we conclude that for a dielectric ﬁlm the contribution of the ﬁrst Matsubara
+frequency becomes negligibly small, as compared to the zero-frequency contribution
+(18), at some τf satisfying the condition
+√εf,0τfe−√εf,0τf = τppe−τpp,
+(23)
+i.e., at τf = τpp/√εf,0. Therefore, for a dielectric ﬁlm at T = 300 K the classical limit
+is reached for rather thin ﬁlms of af ≈5/√εf,0 µm thickness. Numerical computations
+below demonstrate a very good agreement with this result.
+In the above it was assumed that the static dielectric permittivity of ﬁlm material is
+ﬁnite. It is common knowledge, however, that at any nonzero temperature all dielectric
+materials possess some nonzero conductivity. With account of this conductivity, the
+dielectric permittivity of ﬁlm material takes the form [2, 61]
+˜εf(ω) = εf(ω) + i4πσ0(T)
+ω
+,
+(24)
+where σ0 is the static conductivity which goes to zero exponentially fast with vanishing
+temperature.
+Substituting (24) in (11), for the zero-frequency contribution to the Casimir free
+energy of a free-standing dielectric ﬁlm one obtains
+F (l=0)(a, T) = kBT
+16πa2
+Z ∞
+0
+ydy ln(1 −e−y)
+= −kBT
+16πa2 ζ(3),
+(25)
+where ζ(z) is the Riemann zeta function. This is the same result which is known for two
+plates separated by a gap, irrespective of whether they are made of a metal described by
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 9 ---
+Casimir free energy of dielectric ﬁlms
+9
+the Drude model or dielectric with taken into account dc conductivity. In doing so, the
+estimations of the role of ﬁrst Matsubara frequency in (21) and (22) remain unchanged.
+One can conclude that the Casimir free energy of a dielectric ﬁlm reaches the
+classical limit, no matter whether the dc conductivity is included in calculations or
+not. If the dc conductivity is omitted, the classical limit (18) is diﬀerent for diﬀerent
+dielectrics. If the dc conductivity is included in calculations, the classical limit (25) does
+not depend on a speciﬁc material. In all cases, however, the classical limit is reached
+for thinner ﬁlms than for two plates separated by a gap of the same width as the ﬁlm
+thickness. We note also that in the case of metallic ﬁlms described by the plasma model
+the Casimir free energy does not reach the classical limit at any ﬁlm thickness and
+temperature [26, 27, 28].
+3. Nernst heat theorem for a free-standing dielectric ﬁlm
+Taking into account that the inclusion and neglect of the dc conductivity lead to
+signiﬁcantly diﬀerent predictions for the Casimir free energy of dielectric ﬁlms, here
+we investigate the thermodynamic properties of both theoretical approaches. The point
+of our interest is the analytic behavior of the Casimir free energy and entropy of a
+dielectric ﬁlm at low temperature.
+3.1. Perfect dielectric
+It is convenient to present the Casimir free energy of a ﬁlm (11) as a sum of the zero-
+temperature contribution and the thermal correction to it [2, 3]
+F(a, T) = E(a) + ∆T F(a, T).
+(26)
+Here, the Casimir energy of a ﬁlm at T = 0 is
+E(a) =
+ℏc
+32π2a3
+Z ∞
+0
+dζ Φ(ζ),
+(27)
+where
+Φ(x) =
+Z ∞
+x
+dy f(x, y),
+(28)
+f(x, y) = y
+n
+ln
+h
+1 −r(f,v)
+TM
+2(ix, y)e−√
+y2+(εf(ix)−1)x2i
++ ln
+h
+1 −r(f,v)
+TE
+2(ix, y)e−√
+y2+(εf (ix)−1)x2io
+,
+and ∆TF is given by
+∆TF(a, T) =
+iℏcτ
+32π2a3
+Z ∞
+0
+dtΦ(iτt) −Φ(−iτt)
+e2πt −1
+.
+(29)
+The dielectric permittivity of perfect (i.e., having zero conductivity) dielectric along
+the imaginary frequency axis can be represented in an oscillator form [1]
+εf(iζ) = 1 +
+N
+X
+j=1
+gj
+ω2
+j + ω2
+cζ2 + γjωcζ ,
+(30)
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 10 ---
+Casimir free energy of dielectric ﬁlms
+10
+where N is the number of oscillators, gj are the oscillator strengths, ωj are the
+oscillator frequencies, and γj are the relaxation parameters. This leads to the following
+permittivity at zero frequency:
+εf,0 = 1 +
+N
+X
+j=1
+gj
+ω2
+j
+.
+(31)
+We are looking for the behavior of the temperature correction (29) at low T, i.e., at
+τ ≪1. To ﬁnd it, we take into account that the dominant contribution to the integral in
+(29) is given by t ∼1/(2π) and, thus, τt ≪1. Now we determine the analytic behavior
+of the diﬀerence
+∆Φ(τt) = Φ(iτt) −Φ(−iτt)
+(32)
+under this condition.
+As the ﬁrst step, we expand the dielectric permittivity εf(ix) appearing in (28) up
+to the second power in small x. Using (30), one obtains
+εf(ix) ≈εf,0 −c1x + c2x2,
+(33)
+where
+c1 =
+N
+X
+j=1
+gjγjωc
+ω4
+j
+,
+c2 =
+N
+X
+j=1
+gjω2
+c
+ω4
+j
+
+1 + γ2
+j
+ω2
+j
+
+.
+(34)
+Then, we perform similar expansions for the second powers of reﬂection coeﬃcients
+(12), where ζl is replaced with a continuous variable x in accordance to (28). For the
+TM mode the result is
+r(f,v)
+TM
+2(ix, y) ≈r2
+f,0 +
+4rf,0c1
+(1 + εf,0)2x −2εf,0r2
+f,0
+1 + εf,0
+x2
+y2
++
+4c2
+1(2 −εf,0)
+(1 + εf,0)4
+−
+4rf,0c2
+(1 + εf,0)2
+
+x2.
+(35)
+Note that the perturbation expansion of r(f,v)
+TE
+2 starts from the fourth order term and,
+thus, the TE mode does not contribute to the leading orders considered here.
+For the exponential factor, entering (28), one ﬁnds
+e−√
+y2+(εf(ix)−1)x2 ≈e−y
+
+1 −εf,0 −1
+2
+x2
+y
+
+.
+(36)
+Substituting this in (28) and expanding the logarithm up to the second power in x, we
+arrive at
+f(x, y) ≈y ln(1 −r2
+f,0e−y) −
+4rf,0c1
+(1 + εf,0)2
+yx
+ey −r2
+f,0
++
+2εf,0r2
+f,0
+(1 + εf,0)(ey −r2
+f,0)
+x2
+y + εf,0 −1
+2
+r2
+f,0x2
+ey −r2
+f,0
+(37)
+−
+4c2
+1(2 −εf,0) + 2c2
+1r2
+f,0
+(1 + εf,0)4
+−
+4rf,0c2
+(1 + εf,0)2
+
+yx2
+ey −r2
+f,0
+.
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 11 ---
+Casimir free energy of dielectric ﬁlms
+11
+Now we substitute (37) in (28) and perform integration with respect to y. It is
+easily seen [47] that the ﬁrst, fourth and ﬁfth terms on the right-hand side of (37) do
+not contribute up to the second order in τt inclusive in the diﬀerence (32). Because
+of this, we focus our attention on the contributions of the second and third terms.
+Considering the second term, one ﬁnds the following contribution to the function Φ
+deﬁned in (28):
+Φ2(x) = −4rf,0c1x
+(1 + εf,0)2
+Z ∞
+x
+ydy
+ey −r2
+f,0
+=
+4c1x
+ε2
+f,0 −1
+∞
+X
+n=1
+r2n
+f,0
+Z ∞
+x
+y dye−ny
+=
+4c1x
+ε2
+f,0 −1Li2(r2
+f,0) + O(x3).
+(38)
+This results in respective contribution to the diﬀerence (32)
+∆Φ2(τt) = iτt
+8c1
+ε2
+f,0 −1Li2(r2
+f,0) + O(τ 3t3).
+(39)
+In a similar way, the third term on the right-hand side of (37) leads to
+Φ3(x) = 2εf,0r2
+f,0x2
+1 + εf,0
+Z ∞
+x
+dy
+y(ey −r2
+f,0)
+= 2εf,0x2
+1 + εf,0
+∞
+X
+n=1
+r2n
+f,0
+Z ∞
+x
+dy
+y e−ny
+= 2εf,0x2
+1 + εf,0
+∞
+X
+n=1
+r2n
+f,0Ei(−nx),
+(40)
+where Ei(z) is the integral exponent.
+The respective contribution to the diﬀerence (32) is
+∆Φ3(τt) = τ 2t2 2εf,0
+1 + εf,0
+∞
+X
+n=1
+r2n
+f,0iπ
+= iπτ 2t2r2
+f,0
+1 + εf,0
+2
+.
+(41)
+By summing up (39) and (41), we ﬁnally obtain
+∆Φ(τt) = iτt
+8c1
+ε2
+f,0 −1Li2(r2
+f,0) + iπτ 2t2r2
+f,0
+1 + εf,0
+2
+.
+(42)
+This expression coincides with the result presented with no derivation in [62] for the
+case of two parallel dielectric plates separated with a vacuum gap.
+Substituting (42) in (29) and integrating, one ﬁnds the low-temperature behavior
+of the Casimir free energy of a dielectric ﬁlm
+∆TF(a, T) = −(kBT)2
+ℏa2
+Li2(r2
+f,0)
+12(ε2
+f,0 −1)
+N
+X
+j=1
+gjγj
+ω4
+j
+−(kBT)3
+(ℏc)2
+ζ(3)r2
+f,0(εf,0 + 1)
+4π
+.
+(43)
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 12 ---
+Casimir free energy of dielectric ﬁlms
+12
+The respective Casimir entropy of a dielectric ﬁlm is given by
+S(a, T) = −∂∆T F(a, T)
+∂T
+= k2
+BT
+ℏa2
+Li2(r2
+f,0)
+6(ε2
+f,0 −1)
+N
+X
+j=1
+gjγj
+ω4
+j
++ kB
+kBT
+ℏc
+2 3ζ(3)r2
+f,0(εf,0 + 1)
+4π
+.
+(44)
+As is seen from (44), the Casimir entropy of a ﬁlm goes to zero with vanishing
+temperature, i.e., the Nernst heat theorem is satisﬁed.
+This makes the calculation
+approach with omitted dc conductivity thermodynamically consistent.
+3.2. Account of dc conductivity
+Now we consider the dielectric ﬁlm described by the dielectric permittivity (24) taking
+into account the dc conductivity. The Casimir free energy in this case can be presented
+in the form
+˜F(a, T) = F(a, T) + kBT
+16πa2
+Z ∞
+0
+y dy ln(1 −e−y)
+−
+Z ∞
+0
+y dy ln(1 −r2
+f,0e−y)
+
++ R(a, T).
+(45)
+Here, F is the Casimir free energy (26) calculated with omitted dc conductivity and the
+second term is the diﬀerence of the zero-frequency terms of the Lifshitz formula with
+included and omitted dc conductivity. The last term R(a, T) is given by
+R(a, T) = kBT
+8πa2
+∞
+X
+l=1
+Z ∞
+ζl
+y dy
+×
+X
+α
+h
+ln
+
+1 −˜r(f,v)
+α
+2e−√
+y2+(˜εf,l−1)ζ2
+l
+
+−ln
+
+1 −r(f,v)
+α
+2e−√
+y2+(˜εf,l−1)ζ2
+l
+i
+.
+(46)
+It represents the diﬀerence of all nonzero-frequency Matsubara terms computed with
+included and omitted dc conductivity.
+The dielectric permittivity (24) at the imaginary Matsubara frequencies can be
+rewritten in the form
+˜εf,l = εf,l + β(T)
+l
+,
+(47)
+where β(T) = 2ℏσ0(T)/(kBT).
+As mentioned in Sec. II, σ0 ∼exp(−b/T), where b
+is some constant depending on the type of dielectric material. Thus, β goes to zero
+exponentially fast with decreasing temperature. As an example, at room temperature
+for SiO2 it holds β(T = 300 K) ∼10−12 [63].
+Because of this, the inclusion of an
+additional term β(T)/l in (47) may be considered as superﬂuous. Below it is shown,
+however, that in the Lifshitz theory the presence of this term, in spite of its smallness,
+leads to important qualitative and quantitative consequences.
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 13 ---
+Casimir free energy of dielectric ﬁlms
+13
+Following the same lines, as in [47] (Appendix C), it can be shown that
+R(a, T) ∼ln T e−b/T
+(48)
+at low T, i.e., R goes to zero together with its derivative with respect to T when T →0.
+Thus, performing the integrations in (45) and dropping the negligibly small terms, one
+obtains
+˜F(a, T) = F(a, T) −kBT
+16πa2
+
+ζ(3) −Li3(r2
+f,0)
+
+.
+(49)
+Calculating the negative derivative with respect to T on both sides of (49) and
+considering the limiting case of zero temperature, we arrive at
+˜S(a, 0) =
+kB
+16πa2
+
+ζ(3) −Li3(r2
+f,0)
+
+> 0.
+(50)
+This is a nonzero quantity depending on the parameters of a ﬁlm (the thickness and
+static dielectric permittivity. This means that the Nernst heat theorem is violated. One
+can conclude that the calculation procedure with taken into account dc conductivity
+of ﬁlm material is thermodynamically inconsistent. Note that the Casimir entropy of
+metallic ﬁlms satisﬁes the Nernst heat theorem if the relaxation of free electrons is
+omitted and violates it if the relaxation properties are taken into account [64].
+4. Dielectric ﬁlms with negative and positive Casimir free energy
+In this section we present the results of numerical computations for the Casimir free
+energy of fused silica (SiO2) and sapphire (Al2O3) dielectric ﬁlms either free-standing or
+covering a Au plate. All computations are performed both with omitted and included dc
+conductivity of a ﬁlm material demonstrating large diﬀerences even for relatively thin
+ﬁlms.
+4.1. Free-standing ﬁlm
+The Casimir free energy of SiO2 and Al2O3 ﬁlms in vacuum is computed by (11), (12)
+and (8) over the wide range of thicknesses. For this purposes the dielectric permittivities
+εf of SiO2 and Al2O3 along the imaginary frequency axis presented in [65] have been
+used. They are shown by the two bottom lines in ﬁgure 1. Speciﬁcally, for SiO2 and
+Al2O3 we have εf,0 = 3.8 and 10.1, respectively.
+The computational results for the Casimir free energy per unit area of SiO2 and
+Al2O3 ﬁlms multiplied by the third power of ﬁlm thickness a at T = 300 K are shown
+in ﬁgure 2 by the top and bottom solid lines, respectively, in the region of a from 5 to
+1000 nm. As is seen in ﬁgure 2, the larger magnitudes of the negative Casimir free energy
+are obtained for a Al2O3 ﬁlm which is characterized by the larger value of ε (see ﬁgure 1).
+According to our computational results, for a SiO2 ﬁlm the magnitude of the zero-
+frequency term |F (l=0)| becomes approximately equal to the contribution of all nonzero
+Matsubara frequencies to the Casimir free energy |F (l⩾1)| for a = 465 nm ﬁlm thickness.
+The classical limit (18) is reached for a = 2.6 µm, where |F (l⩾1)|/|F (l=0)| ≈5×10−3. This
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 14 ---
+Casimir free energy of dielectric ﬁlms
+14
+%
+1013
+1014
+1015
+1016
+1017
+0
+5
+10
+15
+ξ (rad/s)
+ε(iξ)
+SiO2
+Al2O3
+Si
+Ge
+Figure 1. The dielectric permittivities of Ge, high-resistivity Si, Al2O3 and SiO2 along
+the imaginary frequency axis are shown by the four solid lines from top to bottom,
+respectively.
+is in a very good agreement with the analytic result of Sec. II. For a free-standing Al2O3
+ﬁlm |F (l=0)| ≈|F (l⩾1)| for a = 340 nm and |F (l⩾1)|/|F (l=0)| ≈5 × 10−3 for a = 2.1 µm.
+The computations of the Casimir free energy of a ﬁlm have been repeated using
+the same equations, but with the dielectric permittivity (47) taking into account the dc
+conductivity of the ﬁlm material. Note that the results of computations do not depend
+on speciﬁc values of the coeﬃcient β in (47), but only on the fact that it is not equal to
+zero. The computational results for a3 ˜F are shown in ﬁgure 2 by the top and bottom
+dashed lines for SiO2 and Al2O3 ﬁlms, respectively. As is seen in ﬁgure 2, the Casimir
+free energies computed using both approaches demonstrate considerable diﬀerences even
+for relatively thin ﬁlms. Thus, for SiO2 ﬁlms of a = 50, 100, 200, 500, and 1000 nm
+thicknesses the values of | ˜F| are greater than |F| by the factors 1.22, 1.39, 1.66, 2.27,
+200
+400
+600
+800
+1000
+-0.6
+-0.5
+-0.4
+-0.3
+-0.2
+-0.1
+0.0
+a (nm)
+a3F (eV nm)
+SiO2
+Al2O3
+Figure 2.
+The Casimir free energy of free-standing ﬁlms made of SiO2 (the top
+pair of solid and dashed lines) and of Al2O3 (the bottom pair of solid and dashed
+lines), multiplied by the third power of ﬁlm thickness, is computed as the function
+of ﬁlm thickness with neglected (the solid lines) and included (the dashed lines) dc
+conductivity.
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 15 ---
+Casimir free energy of dielectric ﬁlms
+15
+and 2.92, respectively. For Al2O3 ﬁlms the quantity | ˜F|/|F| is equal to 1.07, 1.12, 1.20,
+1.39, and 1.54 at the same respective thicknesses.
+As can be seen from ﬁgure 2, the Casimir free energies computed for diﬀerent
+materials with account of the dc conductivity go to one and the same classical limit (25)
+with increasing ﬁlm thickness. For SiO2 and Al2O3 ﬁlms the classical limit is reached
+for a = 2.1 and 1.9 µm, respectively, i.e., for somewhat thinner ﬁlms than in the case of
+neglected dc conductivity. The approximate equality | ˜F (l=0)| ≈| ˜F (l⩾1)| holds for a = 220
+and 240 nm for SiO2 and Al2O3 ﬁlms, respectively. In the classical limit, the magnitude
+of the Casimir free energy computred with included dc conductivity is substantially
+larger than that computed with neglected dc conductivity. Thus, | ˜F (l=0)|/|F (l=0)| = 3.37
+and 1.61 for SiO2 and Al2O3 ﬁlms, respectively.
+4.2. Dielectric ﬁlms deposited on metallic plate
+Here, we compute the Casimir free energy of SiO2 and Al2O3 ﬁlms deposited on a
+Au plate which can be considered as a semispace. The computations are performed
+by using (11)–(13) and (7).
+The dielectric permittivity of Au along the imaginary
+frequency axis is obtained from the tabulated optical data [61] extrapolated to lower
+frequencies by means of the Drude or plasma models using the standard procedures
+[2, 3, 29, 30, 31, 32, 33, 34, 35, 36]. In the conﬁguration of a dielectric ﬁlm deposited
+on a Au plate both extrapolations lead to almost coinciding results for the Casimir free
+energy of a ﬁlm (up to 0.3%) because the TE reﬂection coeﬃcient at the boundary
+surface between a dielectric ﬁlm and vacuum vanishes at zero frequency.
+The Casimir free energy of SiO2 and Al2O3 ﬁlms deposited on a Au plate was
+computed with neglected dc conductivity and multiplied by the third power of ﬁlm
+thickness.
+The computational results are shown in ﬁgure 3 by the bottom and top
+solid lines, respectively, in the region a from 5 to 2500 nm. Unlike the case of free-
+standing ﬁlms, the Casimir free energy of ﬁlms deposited on a Au plate is positive. The
+approximate equality F (l=0) ≈F (l⩾1) holds for the ﬁlm thicknesses a = 680 nm (SiO2)
+and 550 nm (Al2O3). The classical limit is reached for a = 2.95 µm (SiO2 ﬁlm) and
+2.25 µm (Al2O3 ﬁlm). In doing so it holds F (l⩾1)/F (l=0) ≈5 × 10−3.
+In the same ﬁgure the Casimir free energy of SiO2 and Al2O3 ﬁlms computed with
+included dc conductivity is shown for the thinnest ﬁlms by the lower and upper dashed
+lines, respectively.
+For ﬁlm thicknesses a > 500 nm the dashed lines change places
+and the one for SiO2 takes an upper position.
+For both SiO2 and Al2O3 ﬁlms the
+approximate equation ˜F (l=0) ≈˜F (l⩾1) holds for a = 490 nm. For a = 500 and 2000 nm
+the ratio ˜F/F takes the values 1.25 and 1.62, respectively for SiO2 ﬁlms, and 1.09
+and 1.20, respectively, for Al2O3 ﬁlms. In conﬁgurations with taken into account dc
+conductivity of ﬁlm material, the classical limit is reached for a = 2.75 µm (SiO2) and
+2.2 µm (Al2O3). In the inset in ﬁgure 3, the case of ﬁlm thicknesses from 5 to 50 nm is
+shown in an enlarged scale for better visualization.
+In the end of this section we note that the computational results for the Casimir
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 16 ---
+Casimir free energy of dielectric ﬁlms
+16
+%
+0
+500
+1000
+1500
+2000
+2500
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+a (nm)
+a3F (eV nm)
+SiO2
+Al2O3
+10
+20
+30
+40
+50
+0.00
+0.05
+0.10
+0.15
+0.20
+0.25
+0.30
+a (nm)
+a3F (eV nm)
+SiO2
+Al2O3
+Figure 3.
+The Casimir free energy of SiO2 (the bottom pair of solid and dashed
+lines) and of Al2O3 (the top pair of solid and dashed lines) ﬁlms deposited on a
+Au plate, multiplied by the third power of ﬁlm thickness, is computed as a function
+of ﬁlm thickness with neglected (the solid lines) and included (the dashed lines) dc
+conductivity. The case of thinnest ﬁlms is shown in the inset on an enlarged scale.
+free energy of dielectric ﬁlms obtained with taken into account dc conductivity (the
+dashed lines in ﬁgures 2 and 3) are not realistic because this calculation approach is
+thermodynamically inconsistent (see section 3).
+Speciﬁcally, the intersection of the
+dashed lines in ﬁgure 3 is nonphysical. It is our opinion that the physically correct
+values of the Casimir free energy of dielectric ﬁlms, both free-standing and deposited
+on metallic plate, are given by the solid lines in ﬁgures 2 and 3.
+5. Control of the Casimir free energy of ﬁlms deposited on a dielectric plate
+In this section, we calculate the Casimir free energy of SiO2, Al2O3 and Ge ﬁlms
+deposited on the plates made of high-resistivity Si. We investigate how the relationship
+between F and a depends on the thickness of a Si plate. It is shown that the values
+of the free energy and even its sign depend critically on the thickness of a dielectric
+substrate. We demonstrate also that one can control the Casimir free energy of a ﬁlm
+by illuminating the plate with laser pulses.
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 17 ---
+Casimir free energy of dielectric ﬁlms
+17
+5.1. Silica ﬁlms
+We have performed numerical computations of the Casimir free energy of SiO2 ﬁlm of
+thickness a deposited on the plate of ﬁnite thickness d made of high-resistivity Si with
+εp,0 = 11.7. For this purpose (11) has been used where the reﬂection coeﬃcients are
+given by (12) and (4). The latter equation was expressed in terms of the dimensionless
+variables with account of (14). We show that if the plate is made of dielectric material
+its thickness may have a profound eﬀect on the Casimir free energy of a ﬁlm.
+The dielectric permittivity of SiO2 was already used above in computations of
+section 4. The dielectric permittivity of high-resistivity Si along the imaginary frequency
+axis is obtained by means of the Kramers-Kronig relation from the tabulated optical
+data Si [66]. It is shown in ﬁgure 1 as a function of frequency. In this section, we do not
+include the contribution of dc conductivity in the permittivities of dielectric materials
+because this inclusion leads to contradictions with thermodynamics (see section 3).
+In ﬁgure 4 we present the computational results for the free energy per unit area
+of SiO2 ﬁlm deposited on Si plate of ﬁnite thickness d as a function of ﬁlm thickness
+a. These results are multiplied by the third power of the ﬁlm thickness. The six lines
+counted from the ﬁgure bottom are plotted for the plates of d = 1, 2, 5, 10, 20, and
+⩾100 µm thickness. In so doing, it is assumed that a < d, i.e., that the plate is thicker
+than a ﬁlm. The top line in ﬁgure 4 demonstrates the computational results for the case
+of Si plate illuminated with laser pulses (see below).
+As is seen in ﬁgure 4, the Casimir free energy of SiO2 ﬁlm is positive, but
+decreases with decreasing thickness of Si plate. This can be explained by the following.
+Computations show that the contribution of all nonzero Matsubara frequencies, F (l⩾1),
+into the total Casimir free energy is almost independent on the thickness of a Si plate
+d. Thus, for a = 1 µm F (l⩾1) changes for only 0.2% when d increases from 1 µm to
+0
+1000
+2000
+3000
+4000
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+a (nm)
+a3F (eV nm)
+Figure 4. The Casimir free energy of SiO2 ﬁlms deposited on Si plates of diﬀerent
+thicknesses equal to 1, 2, 5, 10, 20, and ⩾100 µm, multiplied by the third power of ﬁlm
+thickness, is shown by the six lines counted from the ﬁgure bottom, respectively. The
+top line shows the Casimir free energy of SiO2 ﬁlm when the Si plate is illuminated
+with laser pulses.
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 18 ---
+Casimir free energy of dielectric ﬁlms
+18
+%
+0.2
+0.4
+0.6
+0.8
+1.0
+-0.15
+-0.10
+-0.05
+0.00
+0.05
+0.10
+0.15
+a/d
+s0
+Ge
+Al2O3
+SiO2
+Figure 5. The normalized zero-frequency contribution to the Casimir free energy of
+SiO2, Al2O3 and Ge ﬁlms deposited on Si plate is shown by the three lines from top
+to bottom, respectively, as a function of the ratio of ﬁlm to plate thicknesses.
+∞. One concludes that the dependence of F on d is mostly determined by the zero-
+frequency contribution F (l=0). The latter depends on d through the reﬂection coeﬃcient
+R(f,p)
+TM (0, y) deﬁned in (4) and (14) as
+R(f,p)
+TM (0, y) = r(f,s)
+TM (0) + r(p,v)
+TM (0) e−dy/a
+1 + r(f,s)
+TM (0)r(p,v)
+TM (0) e−dy/a.
+(51)
+For the ﬁlm and plate materials under consideration, from (12) and (13) we have
+r(f,s)
+TM (0) = εp,0 −εf,0
+εp,0 + εf,0
+≈0.51,
+r(p,v)
+TM (0) = 1 −εp,0
+1 + εp,0
+≈−0.84.
+(52)
+Taking into account that the dominant contribution to the zero-frequency term of
+the free energy (11) is given by y ∼1, one concludes that both the numerator and
+denominator in (51) are positive. For the ﬁxed ﬁlm thickness a the relative role of the
+negative coeﬃcient r(p,v)
+TM (0) increases with decreasing d and, as a result, the free energy F
+decreases. In doing so, it remains positive, because, according to (17), another reﬂection
+coeﬃcient in (11) is negative, r(f,v)
+TM (0) ≈−0.58.
+It is instructive to compute the quantity s0 deﬁned as
+F (l=0)(a, T) = kBT
+8πa2 s0(a, T),
+(53)
+which is in fact the function of the ratio a/d. For SiO2 ﬁlm deposited on a Si plate the
+computational results are shown by the top line in ﬁgure 5. As is seen in ﬁgure 5, the
+quantity s0 is positive for all values of a/d in accordance with the computational results
+presented in ﬁgure 4.
+Below we show that this quantity determines the qualitative
+behavior of the Casimir free energy of dielectric ﬁlms deposited on a dielectric plate.
+Now we show that it is possible to signiﬁcantly increase the Casimir free energy of
+dielectric ﬁlm deposited on a plate and make it independent on the plate thickness. For
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 19 ---
+Casimir free energy of dielectric ﬁlms
+19
+this purpose one can use the illumination by laser pulses from a 514 nm Ar laser incident
+on the bottom surface of the plate. Note that the eﬀect of illumination was considered
+in the system Au-ethanol-Si [67].
+Here, we consider the same parameters as in the
+experiment on optically modulated Casimir forces [2, 3, 41]. The high-resistivity Si was
+p-doped with charge carrier density n0 ≈5 × 1014 cm−3 [66]. In the presence of pulse an
+equilibrium concentration of charge carriers (electrons and holes) of ne ≈2 × 1019 cm−3
+is rapidly established in the plate with some deﬁnite absorbed power [2, 3, 41]. Then,
+the dielectric permittivity of the plate is given by
+˜εp(iζ) = εp(iζ) +
+˜ω2
+p(e)
+ζ[ζ + ˜γ(e)] +
+˜ω2
+p(p)
+ζ[ζ + ˜γ(p)].
+(54)
+Here, ˜ωp(e,p) = ωp(e,p)/ωc are the dimensionless plasma frequencies for electrons and
+holes, respectively, and the dimensional ones are equal to ωp(e) ≈5.0 × 1014 rad/s
+and ωp(p) ≈5.6 × 1014 rad/s [2, 3, 41].
+In a similar way, the dimensionless and
+dimensional relaxation parameters are ˜γ(e,p) = γ(e,p)/ωc, γ(e) ≈1.8 × 1013 rad/s and
+γ(p) ≈5.0 × 1012 rad/s [68]. Note that ˜εp in (54) notates the permittivity of Si in the
+metallic state, and not an inclusion of the dc conductivity in the dielectric state.
+The Casimir free energy of SiO2 ﬁlm in the presence of laser light on a Si plate
+was computed by (11), (12), (4), and (54), as a function of ﬁlm thickness for diﬀerent
+thicknesses of Si plate. Almost the same computational results are obtained if one puts
+in (54) ˜γ(e,p) = 0, i.e., if the plasma model in place of the Drude model is used. The
+computational results are shown by the top line in ﬁgure 4. They are independent of
+the plate thickness. The classical limit is reached for ﬁlm thicknesses a ⩾2500 nm.
+5.2. Sapphire ﬁlms
+Now we show that the Casimir free energy of a dielectric ﬁlm deposited on Si plate can
+be signiﬁcantly diﬀerent depending on the ﬁlm material. For this purpose, we consider
+Al2O3 ﬁlms covering a Si plate and perform numerical computations using the same
+(11), (12), and (4), as for SiO2 ﬁlms.
+The computational results for the Casimir free energy of Al2O3 ﬁlm deposited on
+Si plate of 1, 2, 5, 10, 20, 50, and ⩾100 µm thickness are multiplied by a3 and shown
+in ﬁgure 6(a) by seven lines counted from the ﬁgure bottom, respectively, as a function
+of ﬁlm thickness under a condition a < d. Similar to the case of SiO2 ﬁlms, the Casimir
+free energy of Al2O3 ﬁlms for ﬁxed a decreases with decreasing thickness d of a Si plate.
+However, unlike the case of SiO2 ﬁlms, the Casimir free energy of Al2O3 ﬁlms takes both
+positive and negative values. This is explained by the following.
+First we note that the dependence of F on d is again determined by the contribution
+of F (l=0). For Al2O3 ﬁlm of a = 1 µm thickness the contribution of F (l⩾1) to F changes
+in the limits of 0.3% when d varies from 1 µm to ∞. Then we take into account that the
+reﬂection coeﬃcients in (51) are now equal to r(f,s)
+TM (0) ≈0.073 and r(p,v)
+TM (0) ≈−0.84.
+The smallness of r(f,s)
+TM (0) results in the fact that even for d/a = 1 the numerator in (51)
+is negative whereas the denominator is positive. Taking into account that for Al2O3 ﬁlm
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 20 ---
+Casimir free energy of dielectric ﬁlms
+20
+%
+0
+1000
+2000
+3000
+4000
+-0.2
+-0.1
+0.0
+0.1
+0.2
+a (nm)
+a3F (eV nm)
+0
+500 1000 1500 2000 2500 3000 3500 4000
+0.0
+0.5
+1.0
+1.5
+a (nm)
+a3F (eV nm)
+(b)
+(a)
+Figure 6.
+(a) The Casimir free energy of Al2O3 ﬁlms deposited on Si plates of
+diﬀerent thicknesses equal to 1, 2, 5, 10, 20, 50, and ⩾100 µm, multiplied by the third
+power of ﬁlm thickness, is shown by the seven lines counted from the ﬁgure bottom,
+respectively. (b) The top line shows the Casimir free energy of Al2O3 ﬁlm when the Si
+plate is illuminated with laser pulses. The three lines counted from the ﬁgure bottom
+reproduce that ones plotted in ﬁgure 6(a).
+r(f,v)
+TM (0) ≈−0.82, one obtains from Eq. (11) that the Casimir free energies of suﬃciently
+thick ﬁlms are negative. According to ﬁgure 6(a), the Casimir free energy of Al2O3 ﬁlms
+of thicknesses equal to 855, 1150, 2050, and 3000 nm vanishes if these ﬁlms are deposited
+on Si plates with thicknesses of 1, 2, 5, and 10 µm, respectively. Thus, by matching the
+thicknesses of a ﬁlm and a plate, one can control the sign and value of the Casimir free
+energy. The classical limit is again reached for ﬁlm thicknesses exceeding 2500 nm.
+Finally, we consider the eﬀect of illumination of a Si plate with laser pulses. The
+same parameters as above and the dielectric permittivity (54) for Si in the presence of
+laser light have been used in computations. The computational results for the Casimir
+free energy of Al2O3 ﬁlm deposited on illuminated Si plates of diﬀerent thicknesses are
+shown in ﬁgure 6(b) by the top line as a function of ﬁlm thickness. For comparison
+purposes, the same Casimir free energies, as in ﬁgure 6(a), are shown by the three lines
+counted from the ﬁgure bottom for the ﬁlms deposited on Si plates of 1, 2, and 5 nm
+thickness, respectively, with no illumination. It is seen that in the presence of laser light
+the Casimir free energy of a ﬁlm is positive for any ﬁlm thickness and does not depend
+on the thickness of a plate.
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 21 ---
+Casimir free energy of dielectric ﬁlms
+21
+5.3. Germanium ﬁlms
+Here, we consider the Casimir free energy of Ge ﬁlms deposited on Si plates.
+The
+dielectric permittivity of Ge along the imaginary frequency axis is taken from [69]. It
+is shown by the top line in ﬁgure 1. The static dielectric permittivity of Ge is equal to
+ǫf ≈16.2.
+The computational results for the Casimir free energy of Ge ﬁlm deposited on Si
+plates of 1, 2, 5, 10, 20, and ⩾100 µm thickness are multiplied by a3 and shown in
+ﬁgure 7(a) by six lines counted from the ﬁgure bottom, respectively, as a function of
+ﬁlm thickness under a condition a < d. From ﬁgure 7(a) it is seen that the Casimir free
+energy of a ﬁlm is negative and decreases with decreasing ﬁlm thickness.
+The dependence of the Casimir free energy on d is again determined by the zero-
+temperature contribution F (l=0). Computations show that F (l⩾1) decreases for 1% when
+the plate thickness d increases from 1 µm to ∞. For Ge the reﬂection coeﬃcients in (51)
+are equal to r(f,s)
+TM (0) ≈−0.16 and r(p,v)
+TM (0) ≈−0.84, i.e., are both negative. This leads
+to R(f,p)
+TM (0) < 0. Taking into account that for Ge r(f,v)
+TM (0) ≈−0.88, one ﬁnds that
+F (l=0) < 0.
+In the case of Ge ﬁlms, illumination of a Si plate with laser light makes the strongest
+eﬀect on the Casimir free energy. In this case the reﬂection coeﬃcient r(f,s)
+TM (0) on the
+boundary plane between Ge and Si changes not only its magnitude, but the sign as well
+0
+500 1000 1500 2000 2500 3000 3500 4000
+-0.6
+-0.5
+-0.4
+-0.3
+-0.2
+-0.1
+0.0
+a (nm)
+a3F (eV nm)
+200
+400
+600
+800
+1000
+-0.2
+-0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+a (nm)
+a3F (eV nm)
+(b)
+(a)
+Figure 7. (a) The Casimir free energy of Ge ﬁlms deposited on Si plates of diﬀerent
+thicknesses equal to 1, 2, 5, 10, 20, and ⩾100µm, multiplied by the third power of ﬁlm
+thickness, is shown by the six lines counted from the ﬁgure bottom, respectively. (b)
+The top line shows the Casimir free energy of Ge ﬁlm when the Si plate is illuminated
+with laser pulses. The three lines counted from the ﬁgure bottom reproduce that ones
+plotted in ﬁgure 7(a).
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 22 ---
+Casimir free energy of dielectric ﬁlms
+22
+by becoming positive in the presence of laser light. This leads to the change of a sign
+of the Casimir free energy.
+In ﬁgure 7(b) the computational results for the Casimir free energy of Ge ﬁlm
+multiplied by the third power of ﬁlm thickness in the presence of laser light on a Si plate
+are shown by the top line as a function of ﬁlm thickness. For comparison purposes, the
+Casimir free energies of Ge ﬁlms deposited on nonilluminated Si plates of 1, 2, and 5 µm
+thickness are plotted by the three lines counted from the ﬁgure bottom, respectively.
+As is seen in ﬁgure 7(b), the Casimir free energy of the thinnest Ge ﬁlms deposited
+on illuminated Si plates is negative. The values of the free energy do not depend on
+the thickness of a Si plate. For a ﬁlm of 44 nm thickness, the Casimir free energy takes
+the zero value and for thicker ﬁlms becomes positive. For Ge ﬁlms deposited on the
+illuminated Si plate the classical limit is reached for the ﬁlm thickness equal to 1600 nm.
+6. Conclusions and discussion
+In the foregoing, we have investigated the Casimir free energy of dielectric ﬁlms, both
+free-standing in vacuum and deposited on material plates. It is shown that the Casimir
+free energy of free-standing ﬁlms made of SiO2 and Al2O3 depends considerably on
+whether one neglects by the role of dc conductivity of ﬁlm material or includes it in
+computations. The obtained diﬀerences in theoretical predictions are much larger than
+for the case of two parallel plates separated with a gap. In both theoretical approaches
+the classical limit is reached, but for thinner ﬁlms, as compared to the gap width
+in the conﬁguration of two parallel plates.
+If the dc conductivity is neglected, the
+classical limit depends on ﬁlm material. With included dc conductivity, the classical
+limit demonstrates a universal behavior.
+To ﬁnd a convincing theoretical argument in favor of one or other calculation
+approach, we have investigated analytic behaviors of the Casimir free energy and entropy
+of a dielectric ﬁlm at arbitrarily low temperature. It is shown that if the dc conductivity
+is neglected the Casimir entropy goes to zero with vanishing temperature in accordance
+to the third law of thermodynamics (the Nernst heat theorem). If the dc conductivity
+of ﬁlm material is included in calculations, the Casimir entropy at zero temperature is
+shown to be equal to a positive quantity depending on the ﬁlm parameters in violation
+of the Nernst heat theorem.
+Similar situation takes place for two dielectric plates separated with a vacuum
+gap, where the inclusion of dc conductivity results in violation of the Nernst theorem
+[47, 48, 49, 50, 51]. In this respect one cannot overemphasize the fact that measurements
+of the Casimir interaction in dielectric systems are in good agreement with the
+thermodynamically consistent approach and exclude that one violating the Nernst
+theorem [41, 42, 43, 44, 45].
+The problem of consistency with thermodynamics is
+interesting also for some conﬁgurations involving graphene and topological insulators
+which have been used to show the possibility of Casimir repulsion through a vacuum
+gap [70, 71, 72].
+Using the formalism of the polarization tensor [73, 74, 75, 76], it
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 23 ---
+Casimir free energy of dielectric ﬁlms
+23
+was shown [77] that the Casimir entropy of graphene satisﬁes the Nernst heat theorem.
+Then, it is hardly surprising that measurements of the Casimir interaction in graphene
+system [78] were found in agreement with theoretical predictions exploiting the same
+formalism [79]. The validity of the Nernst theorem for the surface states of topological
+insulators is an open question to be solved in near future.
+We have computed the Casimir free energy of SiO2 and Al2O3 ﬁlms deposited on
+Au plates.
+It was shown that the computational results are almost independent on
+whether the Drude or the plasma model is used to describe the dielectric permittivity of
+Au at low frequencies. The obtained free energies are also independent on a thickness of
+Au plate provided it is larger than several tens nanometers. However, the Casimir free
+energy of dielectric ﬁlms deposited on a Au plate are shown to be sensitive to an account
+or neglect of the dc conductivity of ﬁlm material. According to our argumentation, the
+physically correct results are obtained within the calculation approach which ignores
+the dc conductivity of dielectric ﬁlms.
+Special attention was paid to the possibility of controlling the Casimir free energy
+of dielectric ﬁlms made of diﬀerent materials, such as SiO2, Al2O3 and Ge. For this
+purpose, dielectric ﬁlms deposited on dielectric (high-resistivity Si) plates of ﬁnite
+thickness were considered. It is shown that for a ﬁxed ﬁlm thickness the Casimir free
+energy of a ﬁlm decreases with increasing thickness of the plate.
+According to our
+results, the free energy of a ﬁlm deposited on a Si plate can be positive (SiO2 ﬁlms),
+positive, zero or negative depending on the ﬁlm and plate thicknesses (Al2O3 ﬁlms) and
+negative (Ge ﬁlms). Illumination of the Si plate with laser light of Ar laser results in an
+independent of the plate thickness Casimir free energy of a ﬁlm, which is mostly positive
+(with exception of only the case of very thin Ge ﬁlms).
+Taking into account a tendency for further miniaturization in various technologies,
+the above results may be useful in numerous applications of dielectric ﬁlms in optics and
+microelectronics, where the ﬂuctuation-induced forces are coming to play their role.
+Acknowledgments
+The work of V.M.M. was partially supported by the Russian Government Program of
+Competitive Growth of Kazan Federal University.
+References
+[1] Parsegian V A 2005 Van der Waals forces: A Handbook for Biologists, Chemists, Engineers, and
+Physicists (Cambridge: Cambridge University Press)
+[2] Bordag M, Klimchitskaya G L, Mohideen U and Mostepanenko V M 2009 Advances in the Casimir
+Eﬀect (Oxford: Oxford University Press)
+[3] Klimchitskaya G L, Mohideen U and Mostepanenko V M 2009 Rev. Mod. Phys. 81 1827
+[4] Rodriguez A W, Capasso F and Johnson S G 2011 Nature Photon. 5 211
+[5] French R H, Parsegian V A, Podgornik R, et al 2010 Rev. Mod. Phys. 82 1887
+[6] Woods L M, Dalvit D A R, Tkatchenko A, Rodrigues-Lopez P, Rodrigues A W and Podgornik R
+2016 Rev. Mod. Phys. 88 045003
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 24 ---
+Casimir free energy of dielectric ﬁlms
+24
+[7] Caride A O, Klimchitskaya G L, Mostepanenko V M and Zanette S I 2005 Phys. Rev. A 71 042901
+[8] Buhmann S Y and Scheel S 2008 Phys. Rev. Lett. 100 253201
+[9] Safari H, Welsch D-G, Buhmann S Y and Scheel S 2008 Phys. Rev. A 78 062901
+[10] Chaichian M, Klimchitskaya G L, Mostepanenko V M and Tureanu A 2012 Phys. Rev. A 86 012515
+[11] Chan H B, Aksyuk V A, Kleiman R N, Bishop D J and Capasso F 2001 Science 291 1941
+[12] Esquivel-Sirvent R and P´erez-Pascual R 2013 Eur. Phys. J. B 86 467 (2013).
+[13] Zou J, Marcet Z, Rodriguez A W, Reid M T H, McCauley A P, Kravchenko I I, Lu T, Bao Y,
+Johnson S G and Chan H B 2013 Nature Commun. 4 1845
+[14] Sedighi M, Broer W H, Palasantzas G and Kooi B J 2013 Phys. Rev. B 88 165423
+[15] Chen F, Klimchitskaya G L, Mostepanenko V M and Mohideen U 2006 Phys. Rev. Lett. 97 170402
+[16] van Zwol P J, Palasantzas G and De Hosson J Th M 2008 Phys. Rev. B 77 075412
+[17] G´omez-Santos G 2009 Phys. Rev. B 80 245424
+[18] Bordag M, Klimchitskaya G L and Mostepanenko V M 2012 Phys. Rev. B 86 165429
+[19] Sernelius Bo E 2015 J. Phys.: Condens. Matter 27 214017
+[20] de Man S, Heeck K and Iannuzzi D 2010 Phys. Rev. A 82 062512
+[21] Bezerra V B, Klimchitskaya G L, Mostepanenko V M and Romero C 2010 Phys. Rev. D 81 055003
+[22] Klimchitskaya G L and Mostepanenko V M 2015 Eur. Phys. J. C 75 164
+[23] Bezerra V B, Klimchitskaya G L, Mostepanenko V M and Romero C 2016 Phys. Rev. D 94 035011
+[24] Lifshitz E M 1955 Zh. Eksp. Teor. Fiz. 29 94 (1956 Sov. Phys. JETP 2 73)
+[25] Adamson A W and Gast A P 1997 Physical Chemistry of Surfaces (New York: Wiley)
+[26] Klimchitskaya G L and Mostepanenko V M 2015 Phys. Rev. A 92 042109
+[27] Klimchitskaya G L and Mostepanenko V M 2016 Phys. Rev. A 93 042508
+[28] Klimchitskaya G L and Mostepanenko V M 2016 Phys. Rev. B 94 045404
+[29] Decca R S, Fischbach E, Klimchitskaya G L, Krause D E, L´opez D and Mostepanenko V M 2003
+Phys. Rev D 68 116003
+[30] Decca R S, L´opez D, Fischbach E, Klimchitskaya G L, Krause D E and Mostepanenko V M 2005
+Ann. Phys. NY 318 37
+[31] Decca R S, L´opez D, Fischbach E, Klimchitskaya G L, Krause D E and Mostepanenko V M 2007
+Phys. Rev D 75 077101
+[32] Decca R S, L´opez D, Fischbach E, Klimchitskaya G L, Krause D E and Mostepanenko V M 2007
+Eur. Phys. J. C 51 963
+[33] Chang C-C, Banishev A A, Castillo-Garza R, Klimchitskaya G L, Mostepanenko V M and
+Mohideen U 2012 Phys. Rev. B 85 165443
+[34] Banishev A A, Klimchitskaya G L, Mostepanenko V M and Mohideen U 2013 Phys. Rev. Lett.
+110 137401
+[35] Banishev A A, Klimchitskaya G L, Mostepanenko V M and Mohideen U 2013 Phys. Rev. B 88
+155410
+[36] Bimonte G, L´opez D and Decca R S 2016 Phys. Rev. B 93 184434
+[37] Mostepanenko V M 2015 J. Phys.: Condens. Matter 27 214013
+[38] Bimonte G 2014 Phys. Rev. Lett. 112 240401
+[39] Bimonte G 2014 Phys. Rev. Lett. 113 240405
+[40] Bimonte G 2015 Phys. Rev. B 91 205443
+[41] Chen F, Klimchitskaya G L, Mostepanenko V M and Mohideen U 2007 Phys. Rev. B 76 035338
+[42] Obrecht J M, Wild R J, Antezza M, Pitaevskii L P, Stringari S and Cornell E A 2007 Phys. Rev.
+Lett. 98 063201
+[43] Chang C-C, Banishev A A, Klimchitskaya G L, Mostepanenko V M and Mohideen U 2011 Phys.
+Rev. Lett. 107 090403
+[44] Banishev A A, Chang C-C, Castillo-Garza R, Klimchitskaya G L, Mostepanenko V M and
+Mohideen U 2012 Phys. Rev. B 85 045436
+[45] Klimchitskaya G L and Mostepanenko V M 2008 J. Phys. A: Math. Theor. 41 312002
+[46] Klimchitskaya G L, Mohideen U and Mostepanenko V M 2012 J. Phys.: Condens. Matter 24
+
+
+--- FILE: Casimir_free_energy_of_dielectric_films_Classical_.pdf | PAGE 25 ---
+Casimir free energy of dielectric ﬁlms
+25
+424202
+[47] Geyer B, Klimchitskaya G L and Mostepanenko V M 2005 Phys. Rev. D 72 085009
+[48] Klimchitskaya G L, Geyer B and Mostepanenko V M 2006 J. Phys. A: Math. Gen. 39 6495
+[49] Klimchitskaya G L, Mohideen U and Mostepanenko V M 2008 J. Phys. A: Math. Theor. 41 432001
+[50] Geyer B, Klimchitskaya G L and Mostepanenko V M 2008 Ann. Phys. NY 323 291
+[51] Klimchitskaya G L and Korikov C C 2015 J. Phys.: Condens. Matter 27 214007
+[52] Landau L D and Lifshitz E M 1980 Statistical Physics, part I (Oxford: Pergamon Press)
+[53] Rumer Yu B and Ryvkin M Sh 1980 Thermodynamics, Statistical Physics, and Kinetics (Moscow:
+Mir)
+[54] Bezerra V B, Klimchitskaya G L and Mostepanenko V M 2002 Phys. Rev. A 65 052113
+[55] Bezerra V B, Klimchitskaya G L and Mostepanenko V M 2002 Phys. Rev. A 66 062112
+[56] Bezerra V B, Klimchitskaya G L, Mostepanenko V M and Romero C 2004 Phys. Rev. A 69 022119
+[57] Bordag M and Pirozhenko I 2010 Phys. Rev. D 82, 125016
+[58] Klimchitskaya G L and Korikov C C 2015 Phys. Rev. A 91 032119
+[59] Bostr¨om M and Sernelius Bo E 2004 Physica A 339 53
+[60] Baklanov M, Maex K and Green M (eds) 2007 Dielectric Films for Advanced Microelectronics
+(Chichester: Wiley)
+[61] Palik E D (ed) 1985 Handbook of Optical Constants of Solids, vol 1 (New York: Academic)
+[62] Klimchitskaya G L and Geyer B 2008 J. Phys. A: Math. Theor. 41 164032
+[63] Shackelford J F and Alexander W 2001 (eds) Materials Science and Engineering Handbook (Boca
+Raton: CRC Press)
+[64] Klimchitskaya G L and Mostepanenko V M 2017 Phys. Rev. A 95 012130
+[65] Bergstr¨om L 1997 Adv. Colloid Interface Sci. 70 125
+[66] Palik E D (ed) 1991 Handbook of Optical Constants of Solids, vol 2 (New York: Academic)
+[67] Klimchitskaya G L, Mohideen U and Mostepanenko V M 2007 J. Phys. A: Math. Theor. 40 841
+[68] Vogel T, Dodel G, Holzhauer E, Salzmann H and Theurer A 1992 Appl. Opt. 31 329
+[69] http://www.ioﬀe.ru/SVA/NSM
+[70] Grushin A G and Cortijo A 2011 Phys. Rev. Lett. 106 020403
+[71] Martinez J C and Jalil M B A 2013 J. Appl. Phys. 113 204302
+[72] Martinez J C and Jalil M B A 2015 J. Opt. Soc. Am. B 32 157
+[73] Bordag M, Fialkovsky I V, Gitman D M and Vassilevich D V 2009 Phys. Rev. B 80 245406
+[74] Fialkovsky I V, Marachevsky V N and Vassilevich D V 2011 Phys. Rev. B 84 035446
+[75] Bordag M, Klimchitskaya G L, Mostepanenko V M and Petrov V M 2015 Phys. Rev. D 91 045037
+[76] Bordag M, Klimchitskaya G L, Mostepanenko V M and Petrov V M 2016 Phys. Rev. D 93
+089907(E)
+[77] Bezerra V B, Klimchitskaya G L, Mostepanenko V M and Romero C 2016 Phys. Rev. A 94 042501
+[78] Banishev A A, Wen H, Xu J, Kawakami R K, Klimchitskaya G L, Mostepanenko V M and Mohideen
+U 2013 Phys. Rev. B 87 205433
+[79] Klimchitskaya G L, Mohideen U and Mostepanenko V M 2014 Phys. Rev. B 89 115419

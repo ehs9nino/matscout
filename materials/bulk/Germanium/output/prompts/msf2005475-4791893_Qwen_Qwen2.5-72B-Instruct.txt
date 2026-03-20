@@ -1,0 +1,577 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Germanium
+2. Extract information ONLY for Germanium
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "msf2005475-4791893.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Germanium, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Germanium
+
+PAPER_FILENAME:
+msf2005475-4791893.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: msf2005475-4791893.pdf | PAGE 1 ---
+Effect of pressure on melting temperature of silicon and germanium 
+C. C. Yang1 and Q. Jianga 
+1Key Laboratory of Automobile Materials (Jilin University), Ministry of Education, and Department of 
+Materials Science and Engineering, Jilin University, Changchun 130025, China 
+aJiangq@jlu.edu.cn 
+Keywords: Phase transitions; Semiconductors; Surface stress 
+Abstract: The pressure-dependent melting temperature of bulk Si, bulk Ge and nanocrystalline (nc) 
+Si are predicted by the Clapeyron equation where the pressure-dependent volume difference is 
+modeled by introducing the effect of surface stress induced pressure. The predictions are found to 
+be consistent with the present experimental and other theoretical results. 
+Introduction 
+Structural phase transitions in semiconductors under pressure are a subject of considerable 
+experimental and theoretical research activity in recent years [1]. It is found the melting 
+temperatures Tm of a stable Si (bulk or nc) and Ge in diamond structure decrease as the pressure P 
+increases, or dTm/dP < 0 since ρl > ρs where ρ denotes the density and the subscripts l and s show 
+liquid and crystal, respectively [2-8]. However, since high-temperature and high-pressure 
+experiments are difficult with worse measuring accuracy, the available data need further theoretical 
+confirmation. One of classic equations to determine the Tm-P curve is the famous Clapeyron 
+equation in the following form [6-9], 
+ 
+dP = {∆Hm(Tm,P)/[∆Vm(Tm,P)Tm]}dTm                   (1) 
+ 
+where ∆Hm(Tm,P) denotes molar melting enthalpy and ∆Vm(Tm,P) is molar volume change during 
+the melting with ∆ denoting the change. Eq. (1) is useful in the description of dTm/dP along the 
+phase equilibrium lines and also in estimating the derived properties of molar enthalpy and molar 
+volume of transition. However, in order to know the relation between P and Tm, one must integrate 
+Eq. (1). Since both ∆Hm(Tm,P) and ∆Vm(Tm,P) are functions of Tm and P, and the necessary 
+separation of variables cannot be accomplished, the integration of Eq. (1) has been tried to be 
+carried out through approximate methods more than 100 years to establish accurate ∆Hm(Tm,P) and 
+∆Vm(Tm,P) functions [6-9]. 
+Recently, a model for surface stress f has been established as follows [6-8], 
+ 
+f = (h/2)[3∆Svib∆Hm0/(κsVsR)]1/2                    (2) 
+ 
+where h is the atomic diameter, ∆Svib denotes the vibrational part of the overall melting entropy ∆Sm, 
+∆Hm0 is the bulk melting enthalpy at the bulk melting temperature under zero pressure Tm0, κs 
+denotes the compressibility of the crystal, Vs is the molar volume of the crystal and R is the ideal 
+gas constant. Eq. (2) is useful to establish a relationship between the surface stress induced internal 
+pressure Pi and Tm, which brings out a possibility to determine ∆Vm(Tm,P) function. 
+Materials Science Forum Vols. 475-479 (2005) pp. 1893-1896
+online at http://www.scientific.net
+© 2005 Trans Tech Publications, Switzerland
+All rights reserved. No part of the contents of this paper may be reproduced or transmitted in any form or by any means without the
+written permission of the publisher: Trans Tech Publications Ltd, Switzerland, www.ttp.net. (ID: 202.98.18.32-24/02/05,02:04:38)
+
+
+--- FILE: msf2005475-4791893.pdf | PAGE 2 ---
+In this contribution, Clapeyron equation associated with f is introduced to estimate ∆Vm(Tm,P) 
+function and further the Tm-P diagrams for bulk and nc Si and bulk Ge. It is found that the model 
+predictions are in agreement with the experimental and other theoretical results. 
+Model 
+To solve the Clapeyron equation, ∆Hm(Tm,P) ≈ ∆Hm(Tm) and ∆Vm(Tm,P) ≈ ∆Vm(P) are assumed 
+as a first order approximation [6-9], which lead to a simplification of Eq. (1), 
+ 
+dP = {∆Hm(Tm)/[∆Vm(P)Tm]}dTm.                    (3) 
+ 
+In Eq. (3), ∆Hm(Tm) function is determined by Helmholtz function, ∆Hm(Tm) = 
+∆Gm(Tm)-Tmd∆Gm(Tm)/dTm where ∆Gm(Tm) denotes the temperature-dependent Gibbs free energy 
+difference between solid and liquid. For semiconductors, ∆Gm(Tm) = ∆Hm0Tm(Tm0-Tm)/Tm0
+2 [10]. 
+Thus, ∆Hm(Tm) = ∆Hm0(Tm/Tm0)2. Another function in Eq. (3) is ∆Vm(P) = (Vl-Vs)+(∆Vl-∆Vs) where 
+∆Vs = -VsPsκs and ∆Vl = -VlPlκl with the compressibility κ = -∆V/(VP). If Pl can be expressed by Ps 
+which is simplified as P, ∆Vm(P) function is obtained. To find a relationship between P and Pl, a 
+spherical particle with a diameter D is considered. According to the Laplace-Young equation, P = 
+4ƒ/D and Pl = 4γ/D for the particle in a solid or in a liquid state respectively where γ denotes the 
+surface energy of liquid [6-8]. Thus, ∆Vl = -VlP(γ/f)κl because P/Pl = f/γ, and ∆Vm(P) = 
+Vl-Vs+[Vsκs-Vl(γ/f)κl]P where Ps has been simplified as P. Integrating P from 0 to P and Tm from 
+Tm0 to Tm in terms of the above two determined functions of ∆Hm(Tm) and ∆Vm(P), 
+∫
+∫
+∆
+=
+−
++
+−
+P
+T
+T
+m
+m
+m
+m
+l
+l
+s
+s
+s
+l
+m
+m
+dT
+T
+T
+H
+dP
+P
+f
+V
+V
+V
+V
+0
+2
+0
+0
+0
+)
+/
+(
+}
+]
+)
+/
+(
+[
+{
+κ
+γ
+κ
+, it yields, 
+ 
+0
+2
+0
+/
+}
+]
+)
+/
+(
+[
+)
+(
+2
+{
+1
+)
+(
+m
+l
+l
+s
+s
+s
+l
+m
+m
+H
+P
+f
+V
+V
+P
+V
+V
+T
+P
+T
+∆
+−
++
+−
++
+=
+κ
+γ
+κ
+.        (4) 
+ 
+Although the above discussion on P is related with the internal pressure Pi, they may be 
+extended to a general case for the pressure effect on Tm. This extension is considered as follows: Let 
+P denote the total pressure, which is equal to the sum of Pi and the external pressure Pe, P = Pi + Pe 
+[6-8]. When Pe ≈ 0, P = Pi. This is the case of the size-dependent melting. When Pi ≈ 0 with D→∞, 
+P = Pe, which is the usual situation of the pressure-dependent melting for bulk materials. Since any 
+pressure source should have the same effect on materials properties, it is assumed that Eq. (4) is 
+applicable for a general bulk case [6-8]. 
+Note that Eq. (4) is also applicable for nc if Tm0 in Eq. (4) is substituted by the size-dependent 
+melting temperature at zero pressure Tm0′. The value of Tm0′ may be determined according to 
+Lindemann′s criterion for melting in the following form [11], 
+ 
+Tm0′ = Tm0exp{[-2Svib/(3R)]/[(D/D0)-1]}.                  (5) 
+ 
+In Eq. (5), D0 = 6h for particles where all atoms are located on their surfaces. 
+Results and discussion 
+Figures 1-2 present comparisons between the model predictions of Eqs. (2), (4) and (5) and the 
+experimental and other theoretical results of Tm-P diagrams for Si and Ge where the related 
+parameters used are listed in Table 1. As shown in the figures, Clapeyron equation may predict the 
+PRICM-5
+1894
+
+
+--- FILE: msf2005475-4791893.pdf | PAGE 3 ---
+Tm-P diagrams accurately due to a successful determination on ∆Hm(Tm) and ∆Vm(P) functions. 
+However, Clapeyron equation has little difference in comparison with the experimental results when 
+P > 10 GPa and 6 GPa for Si and Ge. This is because the limitation of Eq. (2) is D > D0 = 1.41 and 
+1.47 nm for Si and Ge, which lead to that the applicable pressure range is smaller than 10.64 and 
+5.74 GPa for Si and Ge in term of Eq. (2) respectively [11]. 
+ 
+Fig. 1. A comparison between the model 
+predictions (the solid and dash lines) by Eqs. (2), 
+(4) and (5) and the experimental (∆ [2], Ο [3] 
+and ∇ [4]) and other theoretical results (the 
+dotted lines [5]) for Si. The two dash lines show 
+melting of nc Si with D = 5 nm where the 
+corresponding Tm0′ values denoted as ♦ (1478 K) 
+and × (1363 K) are obtained from other 
+theoretical result [5] and Eq. (5). The symbol + 
+denotes the experimental results of Tm0′ [12]. 
+ 
+ 
+ 
+ 
+ 
+Fig. 2. A comparison between the model 
+prediction (the solid line) by Eqs. (2) and (4) and 
+the experimental results (∇ [2], Ο [3] and ∆ [4]) 
+for Ge. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Since Clapeyron equation may govern all first-order phase transitions, the above consideration 
+could be generalized for different phase transitions. Moreover, the success of Eq. (4) implies that 
+the both essential assumptions of ∆Hm being a function of temperature and ∆Vm being a function of 
+pressure are reasonable. 
+Table 1. Necessary parameters used in Eqs. (2), (4) and (5). 
+ 
+Si 
+Ge 
+ 
+Si 
+Ge 
+Tm0(K) [13] 
+1687.0 
+1211.4 
+κL(10-11Pa-1) [14] 
+10.0 
+10.0 
+M(gmol-1) [13] 
+28.09 
+72.64 
+a(nm) [13] 
+0.543
+0.566
+Vs(cm3mol-1) [13] 
+12.06 
+13.63 
+h(nm) 
+0.235
+0.245
+ρL(gcm-3) [14] 
+2.57 
+5.61 
+∆Svib(Jmol-1K-1) [16] 
+6.77 
+4.60 
+VL(cm3mol-1) 
+10.93 
+12.95 
+f(Jm-2) 
+3.75 
+2.11 
+B(GPa) 
+100 [13] 
+75 [15] 
+γ(Jm-2) [14] 
+0.727
+0.581
+κs(10-11Pa-1) 
+1.0 
+1.3 
+∆Hm0(KJmol-1) [13] 
+50.2 
+31.8 
+0
+2
+4
+6
+8
+10
+800
+1000
+1200
+1400
+1600
+Tm [K]
+P [GPa]
+Liquid
+bulk Si
+nc Si
+0
+1
+2
+3
+4
+5
+900
+1000
+1100
+1200
+Tm [K]
+P [GPa]
+Liquid
+bulk Ge
+Materials Science Forum Vols. 475-479
+1895
+
+
+--- FILE: msf2005475-4791893.pdf | PAGE 4 ---
+Note: Vl is determined by M/ρl. κs is calculated by 1/B with B denoting the bulk modulus. h is 
+determined by (31/2/4)a with a being the lattice parameter for diamond structure and f is determined 
+by Eq. (2). 
+Conclusion 
+In summary, Clapeyron equation is introduced to estimate the Tm-P diagrams of bulk and nc Si 
+and bulk Ge by introducing effects of surface stress induced pressure. It is found that as P increases, 
+Tm drops more strongly than a linear relationship. The model predictions are consistent with the 
+experimental and other theoretical results. 
+Acknowledgements 
+The financial support from the NNSFC under Grant No. 50025101 is acknowledged. 
+References 
+[1] S. Kodiyalam, R.K. Kalia, H. Kikuchi, A. Nakano, F. Shimojo and P. Vashishta: Phys. Rev. Lett. 
+Vol. 86 (2001), p. 55 
+[2] A. Jayaraman, W. Klement JR. and G.C. Kennedy: Phys. Rev. Vol. 130 (1963), p. 540 
+[3] F.P. Bundy: J. Chem. Phys. Vol. 41 (1964), p. 3809 
+[4] J.F. Cannon: J. Phys. Chem. Ref. Data Vol. 3 (1974), p. 781 
+[5] S.K. Deb, M. Wilding, M. Somayazulu and P.F. McMillan: Nature Vol. 414 (2001), p. 528 
+[6] C.C. Yang, J.C. Li and Q. Jiang: Chem. Phys. Lett. Vol. 372 (2003), p. 156 
+[7] C.C. Yang, G. Li and Q. Jiang: J. Phys.: Condens. Matt. Vol. 15 (2003), p. 4961 
+[8] C.C. Yang, J.C. Li and Q. Jiang: Solid State Commun. Vol. 129 (2004), p. 437 
+[9] L.Q. Lobo and A.G.M. Ferreira: J. Chem. Thermodyn. Vol. 33 (2001), p. 1597 
+[10] J.D. Hoffman: J. Chem. Phys. Vol. 29 (1958), p. 1192 
+[11] Q. Jiang, H.X. Shi and M. Zhao: J. Chem. Phys. Vol. 111 (1999), p. 2176 
+[12] A.N. Goldstein: Appl. Phys. A Vol. 62 (1996), p. 33 
+[13] http://www.webelements.com/ 
+[14] R.C. Weast: CRC Handbook of Chemistry and Physics, 69th edition, (CRC Press, Inc., Boca 
+Raton, Florida, 1988-1989), p. B-219, B-217, F-12, F-27 and F-23 
+[15] J.M. Soler, M.R. Beltrán, K. Michaelian, I.L. Garzón, P. Ordejón, D. Sánchez-Portal and E. 
+Artacho: Phys. Rev. B Vol. 61 (2000), p. 5771 
+[16] A.R. Regel′ and V.M. Glazov: Semiconductors Vol. 29 (1995), p. 405 
+PRICM-5
+1896

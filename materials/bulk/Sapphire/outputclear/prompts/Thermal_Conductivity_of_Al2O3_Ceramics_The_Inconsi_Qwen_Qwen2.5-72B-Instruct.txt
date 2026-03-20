@@ -1,0 +1,1229 @@
+Return ONLY valid JSON.
+No markdown.
+No explanations.
+No comments.
+No reasoning.
+No <think> blocks.
+
+You are a strict materials extraction agent.
+
+TASK:
+Extract properties for exactly ONE bulk material from exactly ONE scientific paper.
+
+CRITICAL RULES:
+1. The target material is: Sapphire
+2. Extract information ONLY for Sapphire
+3. Do NOT use outside knowledge
+4. Do NOT guess missing values
+5. Follow SCHEMA_JSON exactly
+6. Use the exact property names and exact field names from SCHEMA_JSON
+7. If a property is not explicitly supported by the paper, omit it
+8. If a property exists but some fields are missing, keep those fields as null
+9. Every extracted property must include:
+   "source": {
+     "paper": "Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf",
+     "doi": <doi or null>,
+     "year": <year or null>
+   }
+10. If the paper is not clearly about Sapphire, return empty properties
+
+Return exactly one valid JSON object.
+
+MATERIAL_NAME:
+Sapphire
+
+PAPER_FILENAME:
+Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf
+
+MODEL_NAME:
+Qwen/Qwen2.5-72B-Instruct
+
+SCHEMA_JSON:
+{
+  "material": "",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": null
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": null,
+      "alpha_region": null,
+      "alpha_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "density",
+      "density_value": null,
+      "density_units": null,
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": null,
+      "Tm_units": null,
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": null,
+      "hardness_error": null,
+      "hardness_scale": null,
+      "hardness_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": null,
+      "kappa_units": null,
+      "kappa_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": null,
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}
+
+PAPER_TEXT:
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 1 ---
+J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005) 
+109
+Thermal Conductivity of Al2O3 Ceramics:
+The Inconsistency between Measured
+Value and Calculated Value Based on
+Analytical Models for a Composite
+Shigetaka Wada, Bongkoch Piempermpoon, Pao Na Nakorn,
+Thanakorn Wasanapiarnpong and Supatra Jinawath*
+The thermal conductivities of high purity Al2O3 ceramic and Al2O3 ceramic
+with ZrO2 additive were measured by the Laser Flash Method. The measured thermal
+conductivity was analyzed by the Eucken model for a composite. The measured
+values were 4 W/mK lower on average than those calculated from this model.  Also,
+there was about a 5 W/mK deviation in the measured value for the same volume of
+Al2O3. It was suggested that the inconsistency and the deviation were caused by the
+shape of pores and grain boundary phase.
+Key words:  Thermal conductivity, analytical models and alumina ceramic.
+Department of Materials Science, Faculty of Science, Chulalongkorn University, Bangkok 10330, Thailand.
+*Correspondence to: e-mail: supatra@sc.chula.ac.th
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 2 ---
+Shigetaka Wada, Bongkoch Piempermpoon, Pao Na Nakorn, Thanakorn Wasanapiarnpong and
+……………………………………………………………………………………………Supatra Jinawath
+110                                                                                         J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)
+การนํ าความรอนของอะลูมินาเซรามิก: ความไมสอดคลองกันระหวาง
+คาการนํ าความรอนที่ไดจากการวัดและจากการคํ านวณโดยใชโมเดล
+สํ าหรับวัสดุเชิงประกอบ
+ชิเกทากะ  วาดะ  บงกช  เปยมเพิ่มพูน  เปาว ณ นคร  ธนากร  วาสนาเพียรพงศ และ
+สุพัตรา จินาวัฒน (2548)
+วารสารวิจัยวิทยาศาสตร จุฬาลงกรณมหาวิทยาลัย 30(1)
+คาการนํ าความรอนของอะลูมินาเซรามิกที่มีความบริสุทธิ์สูงและอะลูมินาเซรามิกที่เจือ
+เซอรโคเนียในสถานะเฟสที่สอง วัดไดโดยวิธีเลเซอรแฟลช และนํ ามาวิเคราะหโดยใชโมเดล
+สํ าหรับวัสดุเชิงประกอบของ Eucken พบวาคาที่วัดไดมีคาตํ่ ากวาคาที่คํ านวณไดประมาณ 
+4 W/mK โดยเฉลี่ย และมีความเบี่ยงเบนในกลุมตัวอยางที่มีปริมาณอะลูมินาเทากันประมาณ 
+5 W/mK จากผลการทดลอง คาดวาความไมสอดคลองและความเบี่ยงเบนนี้ มีสาเหตุมาจาก
+รูปรางที่แตกตางกันของรูพรุน และจากความแตกตางของปริมาณเฟสของขอบเกรนในแตละชิ้น
+ตัวอยาง
+    คํ าสํ าคัญ  การนํ าความรอน โมเดลในการคํ านวณ  อะลูมินาเซรามิก
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 3 ---
+Thermal Conductivity of Al2O3 Ceramics: The Inconsistency between Measured Value and Calculated
+Value based on Analytical Models for a Composite
+J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)                                                                                        111
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 4 ---
+Shigetaka Wada, Bongkoch Piempermpoon, Pao Na Nakorn, Thanakorn Wasanapiarnpong and
+……………………………………………………………………………………………Supatra Jinawath
+112                                                                                         J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)
+INTRODUCTION
+Since the thermal conductivity of Al2O3 is
+higher than those of many oxides and glasses
+and it is one of the more popular ceramic
+materials, it has been widely used for heat sinks
+and packages in the semiconductor industry and
+other applications.  The thermal conductivity of
+96-97% pure Al2O3 substrate on the market is
+about 20-24W/mK.  This is not so high when
+compared with the 40W/mK for pure Al2O3.
+Commercial alumina ceramics usually
+include some amount of SiO2, CaO and other
+mineralizers to lower the sintering temperature.
+These mineralizers react and form a glassy
+phase during sintering.  The glassy phase
+between grains is believed to be the cause of
+the 
+lower 
+thermal 
+conductivity 
+of 
+the
+commercial Al2O3 ceramics.
+We sintered pure Al2O3 and Al2O3 with
+ZrO2 as the second phase testing for a higher
+thermal conductive Al2O3 ceramic substrate(1,2).
+The measured thermal conductivity values
+ranged from 30 to 37 W/mK.  These values
+were higher than those of commercial ceramic
+materials.  However, the values do not coincide
+with those predicted from the models.
+In 
+this 
+paper, 
+we 
+discuss 
+the
+inconsistency of the measured values with
+those calculated from the models.
+MATERIALS AND METHOD FOR THE 
+DETERMINATION OF THERMAL 
+CONDUCTIVITY OF PURE Al 2O 3
+CERAMIC AND Al2O3/ZrO2  COMPOSITES
+High purity Al2O3 powders, AES11 and 
+AKP30 (Sumitomo Chemicals Co., Ltd.), with 
+and without ZrO2 as grain growth inhibitor, 
+were sintered to almost full density at a 
+temperature range from 1550 to 1650°C in an
+electric furnace. AKP-30 was also sintered in a
+gas furnace at 1450-1550°C. The thermal 
+conductivities were measured using a laser 
+flash type instrument model TC-7000 ULVAC-
+RICO, at ULVAC-RICO Inc. Japan and Tokyo 
+Institute of Technology (TIT).  The size of the 
+specimens were 10±0.5 mm in diameter and 
+about 1.5 mm in thickness. The experimental 
+details and original data are reported in 
+references 1 and 2 which are MS theses at
+Chulalongkorn University. All thermal 
+conductivity data are listed in the Appendix and 
+properties of the Al2O3 powders are given in 
+Table1.
+The morphologies of Al2O3 with 0.5wt%
+of MgO, and with 7.5wt% of ZrO2 are shown in
+Figures 1(A) and (B). Some of the grains of
+Al2O3 in the ceramic with 0.5wt% of MgO grew
+over 5µm as shown in photo (A). Grain
+boundaries were flat and it seems that there was
+no secondary phase.  Zirconia (white particle)
+was in the grain boundary especially at the
+triple point between grains.  See photo (B).
+MODELS TO PREDICT THE THERMAL
+CONDUCTIVITY OF COMPOSITES
+The thermal conductivity of a composite
+is affected by the morphology as well as the
+amount of the second phase. Very simple
+models are series slabs and parallel slabs. Series
+slabs models are composed of two phases
+perpendicular to the direction of heat flow
+while parallel slab models are parallel.
+The thermal conductivity of a parallel model
+is simply expressed as in equation (1).
+Km = V1K1+V2K2                    … (1)
+and that of a series model is as in equation (2).
+2
+2
+1
+1
+1
+K
+V
+K
+V
+Km
++
+=
+                     … (2)
+m
+κ is the thermal conductivity of a composite, 
+1
+κ ,
+2
+κ  and
+1v ,
+2v are the thermal conductivities 
+and the volume fractions of phases 1 and 2 of 
+the composite, respectively.  In the parallel
+model, the heat conduction is contributed by the 
+2 phases but in the series model, it is dominated 
+by the lower conductive phase. However these 
+models do not coincide with the morphology of 
+the specimens shown in Figures 1(A) and (B).
+The morphology shown in Figure 2 suggests a 
+model with a continuous major phase (Al2O3
+particles) with a minor amount of a 
+discontinuous second phase (pore and ZrO2
+particles). The analytical model of the thermal 
+conductivity of a composite with this 
+morphology was proposed by Eucken(3,4)  and it 
+is shown in equation (3).
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 5 ---
+Thermal Conductivity of Al2O3 Ceramics: The Inconsistency between Measured Value and Calculated
+Value based on Analytical Models for a Composite
+J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)                                                                                        113
+)1
+/
+2
+/(
+)
+/
+1(
+1
+)1
+/
+2
+/(
+)
+/
+1(
+2
+1
++
+−
+−
++
+−
++
+=
+d
+c
+d
+c
+d
+d
+c
+d
+c
+d
+c
+m
+κ
+κ
+κ
+κ
+ν
+κ
+κ
+κ
+κ
+ν
+κ
+κ
+                                    … (3)
+c
+κ and 
+d
+κ  are the thermal conductivities of a
+continuous phase and a discontinuous phase,
+respectively, and 
+d
+ν
+is the volume fraction of
+the discontinuous phase.
+In this experiment, the continuous phase
+is Al2O3 and the discontinuous phases are ZrO2
+and pore. The thermal conductivities of Al2O3,
+ZrO2 and pore are about 40W/mK, 3W/mK and
+nearly zero, respectively. To confirm the effect
+of the thermal conductivity of the discontinuous
+phase, the 
+m
+κ  in equation (1), (2) and (3) was
+calculated for both cases, using either 
+2
+κ =
+3
+=
+d
+κ
+or zero.  When 
+3
+=
+d
+κ
+or 
+0
+=
+d
+κ
+,
+equation (3) is written as equation (4) or (5),
+respectively.
+
+
+
+
++
+−
+=
+d
+d
+m
+ν
+ν
+κ
+45
+.0
+1
+89
+.0
+1
+40
+                    … (4)
+
+
+
+
++
+−
+=
+2
+/
+1
+1
+40
+d
+d
+m
+ν
+ν
+κ
+                      … (5)
+In equation (2), the case of 
+0
+=
+d
+κ
+has
+no meaning. Calculated results are shown in
+Figures 3 and 4.  As seen in Figure 3, the
+calculated value of thermal conductivity for the
+series slabs model is very much different from
+the other models.  As seen in Figure 4, the
+calculated values from equation (2) are larger
+than those of equations (4) and (5). The
+calculated values for equations (4) and (5) are
+nearly the same in the two cases whether the
+lower thermal conductive phase is regarded as
+ZrO2 or pore.
+RESULTS AND DISCUSSIONS
+The measured thermal conductivity data
+are plotted in Figure 5 as a function of
+percentage volume of Al2O3.  As seen in Figure 5,
+the measured data are quite lower than those of
+the calculated values, therefore the calculated
+values of pore by equation (4) are used for
+discussion hereafter. The measured value was
+about 4 W/mK lower than the calculated value
+on average.
+        In the calculation, 40W/mK was used as
+the thermal conductivity of 100% Al2O3
+ceramics because the ultimate high thermal
+conductivity of Al2O3 ceramics will be similar
+to that of a single crystal.(5) The thermal
+conductivity of sapphire, which is single-crystal
+of aluminum oxide, is 35-40 W/mK.  Other data
+from websites show a high value of 46 W/mK
+and a low value of 27 W/mK.(6)  KYOCERA
+produced a single-crystal of Al2O3 by EFG
+(Edge-defined Film-fed Growth) method.(7)
+The catalogue reported the thermal conductivity
+of the single-crystal of sapphire to be 42
+W/mK.  Moreover, it is known that the thermal
+conductivity 
+of
+single-crystal Al2O3 varies with the crystal
+direction(6,8) because the crystal structure of
+Al2O3 is hexagonal. So far, we could not find
+any definite data on the thermal conductivity of
+Al2O3 ceramics. However, considering all the
+data mentioned above extrapolating the value of
+the measured maximum data in Figure 5, 40
+W/mK as the thermal conductivity of 100%
+pure Al2O3 ceramics would be reasonable.
+There was about 5W/mK deviation in the
+measured thermal conductivity for the same
+volume of Al2O3 as seen in Figure 5. One of the
+causes of the deviation may come from the
+difference in the shape of pores. When the
+shape of the pore is not round, i.e. thin gap, the
+detrimental effect of the pore on the thermal
+conductivity is greater.  Besides round pores,
+there are some long and narrow pores shown by
+the arrow in Figure 1.  It is difficult to analyze
+the shape of pores quantitatively, but it must be
+one of the causes of the deviation of the
+measured thermal conductivity.
+Ceramics usually include some amount of
+grain boundary phase even it is sintered by the
+solid phase sintering mechanism.(9)  The grain
+boundary phase will be a thin layer of distorted
+lattice or an impurity concentrated phase or a
+glassy phase.  Although such grain boundary
+phase is not seen in Figure 2, it would be
+another 
+detrimental 
+factor 
+of 
+thermal
+conductivity. Figure 6 shows a similar graph as
+Figure 5, but the data are arranged into three
+groups. Round symbol (•) shows the data of
+specimens sintered at high temperature, 1600
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 6 ---
+Shigetaka Wada, Bongkoch Piempermpoon, Pao Na Nakorn, Thanakorn Wasanapiarnpong and
+……………………………………………………………………………………………Supatra Jinawath
+114                                                                                         J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)
+and 1650°C, using AKP-30 powder. Square
+symbol () shows the data sintered at
+temperatures lower than 1550°C for the same
+AKP-30 powder. Delta symbol (U) shows the
+data for AES-11 powder specimens sintered at
+high temperature, 1600 and 1650°C.
+Comparing the data of the same sintering
+temperature range, (•) and (), the thermal
+conductivity of the specimens from AKP-30, is
+a little larger than those of AES-11 for the same
+volume of Al2O3. The data of raw powders,
+AES-11 and AKP-30, are shown in Table 1.
+There are not large differences in chemical
+purity in these two powders, i.e. the amount of
+impurity in AES-11 is about 0.2 wt%, and
+0.01wt% in AKP-30.  However, the impurity
+difference must cause the difference of grain
+boundary phase and result in the thermal
+conductivity difference. Considering only the
+specimens sintered at higher temperature and
+made from AKP-30 powder, the inconsistency
+between the calculated value and measured
+value decreased to about 2W/mK.  The number
+of measurements is not enough to discuss
+statistically at this time, but this is an area of
+possible future study.
+Comparing the data of the different 
+sintering temperature ranges, the thermal 
+conductivity of the specimens sintered at higher 
+temperatures is a little larger than that of those 
+at lower temperatures.  The grain sizes of the 
+specimens sintered at 1500-1550°C were 0.4-
+0.5µm and those at 1600-1650°C were 0.5-1.2
+µm, respectively (10). Smaller grain size means 
+more grain boundaries. Therefore, the 
+difference of the thermal conductivity of the 
+two groups may be caused by the difference in  
+the extent of grain boundaries too. Figure 7 
+shows the data for same specimens measured at
+two institutes. There is 2.2 W/mK difference 
+on average. The room temperature during 
+measurement in the two laboratories was 30-31°C
+and 18-22°C, respectively. The temperature
+coefficient of thermal conductivity of Al2O3
+was reported to be about 0.07 W/mK.(6)
+Therefore, the contribution of the room 
+temperature difference in the above two 
+laboratories is about 0.7W/mK. Thus, there is 
+1.5 W/mK difference on average between the 
+two institutes. So far the cause of the difference 
+is not clearly known.
+CONCLUSIONS
+The thermal conductivity of high purity 
+Al2O3 ceramic and Al2O3 ceramics with ZrO2 as 
+the second phase were measured by the Laser 
+Flash Method. The measured thermal 
+conductivity was analyzed by the Eucken model 
+for a composite. However, the measured values 
+were 4W/mK lower on average than those of 
+the calculated values from this model.  Also, 
+there was about 5W/mK deviation in the 
+measured value. The inconsistency between
+calculated values based on the models and 
+measured values was thought to be caused by 
+the difference in the shape of pores.  Although
+the grain boundary second phase was not 
+observed in the SEM micrographs, a small 
+amount of the grain boundary phase must 
+decrease the thermal conductivity of specimens
+and it was thought to be another cause of the 
+inconsistency and deviation.  A 1.5 W/mK 
+difference was observed in the measurement by 
+the two institutes.
+Table 1.  Some properties of two raw powders, AKP-30 and AES-11.
+Grade name
+AKP-30
+AES-11
+Al2O3 content (%)
+>99.99
+99.8
+L.O.I. (%)
+-
+0.1
+Na (ppm) /Na2O (%)
+≤ 10
+0.04
+Fe (ppm) /Fe2O3 (%)
+≤ 20
+0.02
+Si (ppm) /SiO2 (%)
+≤ 40
+0.06
+Mg (ppm)
+≤ 10
+0.1
+Chemical
+Composition#
+Cu (ppm)
+≤ 10
+-
+Average grain size (µm)
+0.3~0.5
+0.5
+Specific surface area (m2/g)
+5~10
+-
+Bulk density (g/cm3)
+0.7~1.0
+-
+           #: The dimensions of impurities are ppm for AKP-30 and % for AES-11
+           L.O.I. = Loss on ignition
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 7 ---
+Thermal Conductivity of Al2O3 Ceramics: The Inconsistency between Measured Value and Calculated
+Value based on Analytical Models for a Composite
+J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)                                                                                        115
+(A) AES-11 with MgO 0.5wt% sintered at 1650°C for 2h
+(B) AKP-30 with ZrO2 7.5wt% sintered at 1650°C for 2h
+Figure 1. Morphologies observed by SEM of AES-11 with MgO 0.5wt% and AKP-30 with     
+ ZrO2 7.5wt% sintered at 1650°C for 2h.
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 8 ---
+Shigetaka Wada, Bongkoch Piempermpoon, Pao Na Nakorn, Thanakorn Wasanapiarnpong and
+……………………………………………………………………………………………Supatra Jinawath
+116                                                                                         J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)
+Figure 2. Model of a continuous major phase with a minor amount of a discontinuous
+                        second phase.
+Figure 3. Calculated thermal conductivity values from several models.
+Al2O3 volume percent (%)
+90
+92
+94
+96
+98
+100
+Thermal conductivity (W/mK)
+0
+10
+20
+30
+40
+Parellel (pore)
+Parellel (ZrO2)
+Continuous Al2O3 (pore)
+Continuous Al2O3 (ZrO2)
+Series (ZrO2)
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 9 ---
+Thermal Conductivity of Al2O3 Ceramics: The Inconsistency between Measured Value and Calculated
+Value based on Analytical Models for a Composite
+J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)                                                                                        117
+Figure 4. Calculated thermal conductivity for parallel and continuous Al2O3 models.
+Figure 5.   Relationship between volume of Al2O3 and thermal conductivity.
+Volume of Al2O3 (%)
+90
+92
+94
+96
+98
+100
+Thermal conductivity (W/mK)
+30
+32
+34
+36
+38
+40
+Parellel (pore)
+Parellel (ZrO2)
+Continuous Al2O3 (pore)
+Continuous Al2O3 (ZrO2)
+20
+25
+30
+35
+40
+90
+92
+94
+96
+98
+100
+Volume of Al2O3 (%)
+Thermal conductivity (W/mK)
+measured data
+  Al2O3 continuous model  
+      measured data
+wwwxwww Al2O3 continuous model (pore), eq.5
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 10 ---
+Shigetaka Wada, Bongkoch Piempermpoon, Pao Na Nakorn, Thanakorn Wasanapiarnpong and
+……………………………………………………………………………………………Supatra Jinawath
+118                                                                                         J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)
+Figure 6. Thermal conductivity of Al2O3 as a function of raw powder and sintering
+                   temperature.
+Figure 7.  Relationship between thermal conductivity and temperature measured by the
+        two institutes.
+20
+25
+30
+35
+40
+90
+92
+94
+96
+98
+100
+Volume of Al2O3 (%)
+Thermal conductivity (W/mK)
+ AKP-30 1600,1650
+ AKP-30 1450-1550
+ AES-11 1600,1650
+-y- Al2O3 continuous model
+29
+31
+33
+35
+37
+1600
+1550
+1500
+1450
+1400
+Sintering temperature (°C)
+Thermal conductivity (W/mK)
+ULVAC
+TIT
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 11 ---
+Thermal Conductivity of Al2O3 Ceramics: The Inconsistency between Measured Value and Calculated
+Value based on Analytical Models for a Composite
+J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)                                                                                        119
+ACKNOWLEDGMENTS
+The authors would like to thank AISIN
+SEIKI CO., LTD for financial support and
+Chulalongkorn University and Tokyo Institute
+of Technology for the research facilities.
+APPENDIX
+The thermal conductivity data are shown in Tables A-1 and A-2.
+Relative density and porosities are calculated as follows:
+True density is calculated from the weight ratio of components using the value of Al2O3: 4.00 g/cm3,
+MgO: 3.64 g/cm3 and ZrO2: 6.02 g/cm3.  True densities calculated from this assumption are 4.00,
+4.02, 4.04 and 4.10 g/cm3 for the compositions with MgO 0.5 wt%, ZrO2 1.5, 3.0 and 7.5 wt%,
+respectively.
+*1 Relative density (Rd) = Bulk density (Bd) / True density (Td)
+*2 Volume fraction of ZrO2 (
+z
+ν ) = Rd (wt fraction of ZrO2/1.5)
+*3 Volume fraction of pore (
+p
+ν
+) = 1-Rd
+*4 Total porosity (Tp) = 
+p
+z
+ν
+ν +
+*5 Volume of Al2O3 (Va) = 1-
+d
+ν
+Table A-1 Experimental results of thermal conductivity (1)
+Powder
+Additives
+(wt%)
+Sintering
+temp.
+(°C)
+Bd
+(g/cm3)
+Rd*1
+z
+ν *2
+ν p
+*3
+Tp*4
+Va*5
+Thermal
+Conductivity
+(W/mK)
+AKP-30
+-
+MgO 0.5
+ZrO2 1.5
+3.0
+7.5
+1650
+3.89
+3.89
+3.79
+3.89
+3.91
+.973
+.973
+.943
+.963
+.954
+0
+0
+.0094
+.0193
+.0477
+.027
+.027
+.057
+.037
+.047
+.027
+.027
+.066
+.056
+.095
+.973
+.973
+.934
+.944
+.905
+35.5
+37.2
+34.1
+30.8
+30.1
+AES-11
+-
+MgO 0.5
+ZrO2 1.5
+3.0
+7.5
+1650
+3.81
+3.81
+3.91
+3.93
+3.99
+.953
+.953
+.973
+.973
+.973
+0
+0
+.0097
+.0195
+.0487
+.047
+.047
+.027
+.027
+.027
+.047
+.047
+.037
+.047
+.076
+.953
+.953
+.963
+.953
+.924
+31.8
+30.8
+31.4
+33.5
+29.8
+AES-11
+-
+MgO 0.5
+ZrO2 1.5
+3.0
+1600
+3.73
+3.85
+3.87
+3.91
+.933
+.963
+.963
+.968
+0
+0
+.0096
+.0194
+.067
+.037
+.037
+.032
+.067
+.037
+.047
+.051
+.933
+.963
+.953
+.949
+27.2
+30.4
+31.3
+30.5
+
+
+--- FILE: Thermal_Conductivity_of_Al2O3_Ceramics_The_Inconsi.pdf | PAGE 12 ---
+Shigetaka Wada, Bongkoch Piempermpoon, Pao Na Nakorn, Thanakorn Wasanapiarnpong and
+……………………………………………………………………………………………Supatra Jinawath
+120                                                                                         J. Sci. Res.Chula. Univ., Vol. 30, No. 1 (2005)
+Table A-2 Experimental results of thermal conductivity (2)
+Powder
+Additives
+(wt%)
+Sintering
+temp.
+(°C)
+Bd
+(g/cm3)
+Rd*1
+Vz*2
+Vp*3
+Tp*4
+Va*5
+Thermal
+Conductivity
+(W/mK)
+AKP-30
+-
+1450
+1500
+1550
+3.84
+3.84
+3.89
+3.86
+3.94
+3.91
+.960
+.960
+.973
+.965
+.985
+.978
+0
+0
+0
+0
+0
+0
+.040
+.040
+.027
+.035
+.015
+.022
+.040
+.040
+.027
+.035
+.015
+.022
+.960
+.960
+.973
+.965
+.985
+.978
+31.2
+29.8
+31.3
+31.3
+33.1
+33.2
+AKP-30
+MgO 0.5
+1500
+1550
+1600
+1650
+3.70
+3.88
+3.89
+3.95
+.925
+.970
+.973
+.988
+0
+0
+0
+0
+.075
+.030
+.027
+.012
+.075
+.030
+.027
+.012
+.925
+.970
+.973
+.988
+24.2
+34.2
+35.9
+36.4
+AKP-30
+ZrO2 1.5
+1550
+1600
+1650
+3.87
+3.85
+3.94
+.963
+.958
+.980
+.0096
+.0096
+.0098
+.037
+.042
+.020
+.0466
+.0516
+.0298
+.953
+.948
+.970
+34.1
+36.2
+33.8
+AKP-30
+ZrO2 3.0
+1550
+1600
+1650
+3.82
+3.89
+3.95
+.946
+.963
+.978
+.0189
+.0193
+.0196
+.054
+.037
+.022
+.0729
+.0563
+.0416
+.927
+.944
+.958
+34.2
+30.0
+33.9
+REFERENCES
+1. Piempermpoon B.(2002) Improvement of 
+Thermal Conductivity of Alumina for 
+Peltier Element, MS thesis, Department of 
+Material Science, Faculty of Science, 
+Chulalongkorn University, ISBN 974-17-
+0850-5.
+2. Na Nakorn P. (2003) Development of 
+Alumina Substrate for Peltier Element, MS 
+thesis, Department of Material Science, 
+Faculty of Science, Chulalongkorn 
+University, ISBN 974-17-4458-7.
+3. Francl J. and Kingery W. D. (1954)
+“Thermal Conductivity: IX, Experimental 
+Investigation of Effect of Porosity on 
+Thermal Conductivity” J. American 
+Ceramic Society, 37(2) pp. 99-107.
+4. Lawrence, H. and Van Vlack (1964) 
+“Physical Ceramics for Engineers” 
+1st edition, pp. 147-155.
+5. 35-40 http://www.azom.com/details.asp?
+ArticleID=1721%20
+40 http://global.kyocera.com/prdct/ 
+fc/product/pdf/s_c_sapphire.pdf
+3 5 . 1 h t t p : / / w w w. n e w r ise-llc. co m/ 
+sapphire.html
+34.9 http://www.reade.com/Particle_ 
+Briefings/thermal_con_ceramics.html
+40 http://www.industrialjewel.com/ 
+material.htm
+6. 46 http://www.allceramic.com/sapphire.htm
+27.3 // and 23.1┴ to c-axis http://www/ 
+jpmahk.com/izumi/izumi_hp3.html
+7. KYOCERA catalogue 005/001/9911 
+017668 (1999)
+8. 35 // and 32┴ to c-axis
+http://www.rfcafe.com/references/general/t
+hermal_conductivity.htm
+9. ibid with (3), (1976) pp.200-204.
+10. Na Nakon, P., Jinawath, S. and Wada, S. 
+(2005) “Mechanical Strength and Thermal 
+Conductivity of High Purity Al2O3
+Ceramics using AKP-30 Powder” J. Sci. 
+Res. Chula. Univ., 30(1) pp. 77-85.
+Received: September 9, 2004
+Accepted: March 30, 2005

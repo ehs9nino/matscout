@@ -1,0 +1,142 @@
+{
+  "0910.1569v2.pdf": {
+    "prompt_tokens": 5662,
+    "completion_tokens": 171,
+    "total_tokens": 5833,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "1804.01033v2.pdf": {
+    "prompt_tokens": 22342,
+    "completion_tokens": 1373,
+    "total_tokens": 23715,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "Burnett-SPIE-2016.pdf.pdf": {
+    "prompt_tokens": 10953,
+    "completion_tokens": 1660,
+    "total_tokens": 12613,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "Casimir_free_energy_of_dielectric_films_Classical_.pdf": {
+    "prompt_tokens": 23280,
+    "completion_tokens": 146,
+    "total_tokens": 23426,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+  },
+  "Electrical_conductivity_of_high-purity_germanium_c.pdf": {
+    "prompt_tokens": 10190,
+    "completion_tokens": 1749,
+    "total_tokens": 11939,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "Freund_SPIE1988_Thermalconductivityofsilicon.pdf": {
+    "prompt_tokens": 12735,
+    "completion_tokens": 260,
+    "total_tokens": 12995,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+  },
+  "Germanium_1.pdf": {
+    "prompt_tokens": 3865,
+    "completion_tokens": 1384,
+    "total_tokens": 5249,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+  },
+  "LongwaveinfraredGermanium.pdf": {
+    "prompt_tokens": 6597,
+    "completion_tokens": 1530,
+    "total_tokens": 8127,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+  },
+  "UndergraduateBandgapexptkirkupplacido1986.pdf": {
+    "prompt_tokens": 1697,
+    "completion_tokens": 1387,
+    "total_tokens": 3084,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "crystals-14-00796-v2.pdf": {
+    "prompt_tokens": 28519,
+    "completion_tokens": 1750,
+    "total_tokens": 30269,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  },
+  "ge-12.pdf": {
+    "prompt_tokens": 11390,
+    "completion_tokens": 1221,
+    "total_tokens": 12611,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": null
+  },
+  "msf2005475-4791893.pdf": {
+    "prompt_tokens": 5216,
+    "completion_tokens": 183,
+    "total_tokens": 5399,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "text_tokens": 0,
+      "image_tokens": 0,
+      "video_tokens": 0
+    },
+    "completion_tokens_details": null
+  }
+}

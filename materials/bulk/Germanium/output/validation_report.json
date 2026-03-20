@@ -1,0 +1,83 @@
+{
+  "material_match": true,
+  "material_type_match": true,
+  "missing_properties": [],
+  "extra_properties": [],
+  "incomplete_properties": {
+    "band_gap_energy": {
+      "Eg_temperature": {
+        "reason": "null_or_empty"
+      }
+    },
+    "static_permittivity": {
+      "eps0": {
+        "reason": "null_or_empty"
+      }
+    },
+    "refractive_index": {
+      "wavelength_um": {
+        "reason": "missing_key"
+      }
+    },
+    "absorption_coefficient": {
+      "alpha_temperature": {
+        "reason": "null_or_empty"
+      }
+    },
+    "dc_electrical_conductivity": {
+      "sigma_dc_value": {
+        "reason": "null_or_empty"
+      },
+      "sigma_dc_units": {
+        "reason": "null_or_empty"
+      },
+      "sigma_dc_temperature": {
+        "reason": "null_or_empty"
+      },
+      "sigma_dc_type": {
+        "reason": "null_or_empty"
+      }
+    },
+    "density": {
+      "density_value": {
+        "reason": "null_or_empty"
+      },
+      "density_units": {
+        "reason": "null_or_empty"
+      },
+      "density_type": {
+        "reason": "null_or_empty"
+      }
+    }
+  },
+  "complete_properties": [
+    "high_frequency_permittivity",
+    "melting_temperature",
+    "decomposition_temperature",
+    "elastic_tensor",
+    "hardness",
+    "thermal_conductivity",
+    "heat_capacity",
+    "linear_thermal_expansion"
+  ],
+  "ground_truth_property_count": 14,
+  "prediction_property_count": 14,
+  "complete_property_count": 8,
+  "property_coverage": 0.571,
+  "merged_sources": {
+    "linear_thermal_expansion": "0910.1569v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "band_gap_energy": "crystals-14-00796-v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "Burnett-SPIE-2016.pdf_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "LongwaveinfraredGermanium_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "msf2005475-4791893_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "Germanium_1_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "crystals-14-00796-v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "Freund_SPIE1988_Thermalconductivityofsilicon_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "Germanium_1_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "material": "Germanium",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "0910.1569v2.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": "1/K",
+      "alpha_temperature_range": {
+        "T_min": 15.5,
+        "T_max": 50
+      },
+      "source": {
+        "paper": "0910.1569v2.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}

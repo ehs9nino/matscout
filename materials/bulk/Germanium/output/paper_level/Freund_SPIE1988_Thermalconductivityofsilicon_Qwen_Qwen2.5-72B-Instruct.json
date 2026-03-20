@@ -1,0 +1,32 @@
+{
+  "material": "Germanium",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "Freund_SPIE1988_Thermalconductivityofsilicon.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 2.54,
+      "kappa_units": "W/cm·K",
+      "kappa_temperature": 85,
+      "source": {
+        "paper": "Freund_SPIE1988_Thermalconductivityofsilicon.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 0.7,
+      "kappa_units": "W/cm·K",
+      "kappa_temperature": 300,
+      "source": {
+        "paper": "Freund_SPIE1988_Thermalconductivityofsilicon.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}

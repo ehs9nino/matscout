@@ -1,0 +1,197 @@
+{
+  "material": "Germanium",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "Burnett-SPIE-2016.pdf.pdf",
+    "extraction_model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "properties": [
+    {
+      "property": "refractive_index",
+      "n_value": 4.084061,
+      "n_temperature": 22.0,
+      "wavelength_nm": 2250.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.066938,
+      "n_temperature": 22.0,
+      "wavelength_nm": 2500.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.045788,
+      "n_temperature": 22.0,
+      "wavelength_nm": 3000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.035707,
+      "n_temperature": 22.0,
+      "wavelength_nm": 3392.2,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.025809,
+      "n_temperature": 22.0,
+      "wavelength_nm": 4000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.020564,
+      "n_temperature": 22.0,
+      "wavelength_nm": 4500.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.016859,
+      "n_temperature": 22.0,
+      "wavelength_nm": 5000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.014126,
+      "n_temperature": 22.0,
+      "wavelength_nm": 5500.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.012056,
+      "n_temperature": 22.0,
+      "wavelength_nm": 6000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.009179,
+      "n_temperature": 22.0,
+      "wavelength_nm": 7000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.007305,
+      "n_temperature": 22.0,
+      "wavelength_nm": 8000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.006008,
+      "n_temperature": 22.0,
+      "wavelength_nm": 9000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.005056,
+      "n_temperature": 22.0,
+      "wavelength_nm": 10000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.004362,
+      "n_temperature": 22.0,
+      "wavelength_nm": 11000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.003801,
+      "n_temperature": 22.0,
+      "wavelength_nm": 12000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.003375,
+      "n_temperature": 22.0,
+      "wavelength_nm": 13000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.002958,
+      "n_temperature": 22.0,
+      "wavelength_nm": 14000.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "material": "Germanium",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "merged_from_paper_level_outputs",
+    "extraction_model": "merged"
+  },
+  "properties": [
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": null,
+      "alpha_units": "1/K",
+      "alpha_temperature_range": {
+        "T_min": 15.5,
+        "T_max": 50
+      },
+      "source": {
+        "paper": "0910.1569v2.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 0.67,
+      "Eg_units": "eV",
+      "Eg_temperature": 300,
+      "Method": "Experimental",
+      "gap_type": "indirect",
+      "source": {
+        "paper": "crystals-14-00796-v2.pdf",
+        "doi": "https://doi.org/10.3390/cryst14090796",
+        "year": 2024
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": 16.2,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "Electrical_conductivity_of_high-purity_germanium_c.pdf",
+        "doi": "10.1007/s00339-018-1803-2",
+        "year": 2018
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "Electrical_conductivity_of_high-purity_germanium_c.pdf",
+        "doi": "10.1007/s00339-018-1803-2",
+        "year": 2018
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 4.084061,
+      "n_temperature": 22.0,
+      "wavelength_nm": 2250.0,
+      "source": {
+        "paper": "Burnett-SPIE-2016.pdf.pdf",
+        "doi": null,
+        "year": null
+      },
+      "wavelength_um": 2.25
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 0.1796,
+      "alpha_units": "cm^-1",
+      "alpha_region": "10 µm",
+      "alpha_temperature": 298,
+      "source": {
+        "paper": "LongwaveinfraredGermanium.pdf",
+        "doi": "10.1364/AO.390374",
+        "year": 2020
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": 0.046,
+      "sigma_dc_units": "Ω^-1·cm^-1",
+      "sigma_dc_temperature": 300,
+      "sigma_dc_type": "intrinsic",
+      "source": {
+        "paper": "Electrical_conductivity_of_high-purity_germanium_c.pdf",
+        "doi": "10.1007/s00339-018-1803-2",
+        "year": 2018
+      }
+    },
+    {
+      "property": "density",
+      "density_value": 5.323,
+      "density_units": "g/cm^3",
+      "density_type": "bulk",
+      "source": {
+        "paper": "Electrical_conductivity_of_high-purity_germanium_c.pdf",
+        "doi": "10.1007/s00339-018-1803-2",
+        "year": 2018
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 1211.4,
+      "Tm_units": "K",
+      "Tm_error": null,
+      "Tm_method": "Clapeyron equation",
+      "source": {
+        "paper": "msf2005475-4791893.pdf",
+        "doi": null,
+        "year": 2005
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": "Electrical_conductivity_of_high-purity_germanium_c.pdf",
+        "doi": "10.1007/s00339-018-1803-2",
+        "year": 2018
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": "Cij",
+      "representation": "voigt_6x6",
+      "units": "dynes/cm2",
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [
+          1316000000000.0,
+          509000000000.0,
+          509000000000.0,
+          0,
+          0,
+          0
+        ],
+        [
+          509000000000.0,
+          1316000000000.0,
+          509000000000.0,
+          0,
+          0,
+          0
+        ],
+        [
+          509000000000.0,
+          509000000000.0,
+          1316000000000.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          669000000000.0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          669000000000.0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          669000000000.0
+        ]
+      ],
+      "temperature": 25,
+      "source": {
+        "paper": "Germanium_1.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": 6.0,
+      "hardness_error": null,
+      "hardness_scale": "Mohs",
+      "hardness_units": null,
+      "source": {
+        "paper": "crystals-14-00796-v2.pdf",
+        "doi": "https://doi.org/10.3390/cryst14090796",
+        "year": 2024
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 2.54,
+      "kappa_units": "W/cm·K",
+      "kappa_temperature": 85,
+      "source": {
+        "paper": "Freund_SPIE1988_Thermalconductivityofsilicon.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 322,
+      "Cp_units": "J/(kg x K)",
+      "Cp_temperature": 25,
+      "source": {
+        "paper": "Germanium_1.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ],
+  "_merged_sources": {
+    "linear_thermal_expansion": "0910.1569v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "band_gap_energy": "crystals-14-00796-v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "Burnett-SPIE-2016.pdf_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "LongwaveinfraredGermanium_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "msf2005475-4791893_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "Electrical_conductivity_of_high-purity_germanium_c_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "Germanium_1_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "crystals-14-00796-v2_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "Freund_SPIE1988_Thermalconductivityofsilicon_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "Germanium_1_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}

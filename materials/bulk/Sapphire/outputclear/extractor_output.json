@@ -1,0 +1,247 @@
+{
+  "material": "Sapphire",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "merged_from_paper_level_outputs",
+    "extraction_model": "merged"
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 6,
+      "Eg_units": "eV",
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": "srep12823.pdf",
+        "doi": "10.1038/srep12823",
+        "year": 2015
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 0.3,
+      "alpha_units": "cm-1",
+      "alpha_region": "2.4 µm",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "14652077700.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": 181,
+      "sigma_dc_units": "Ω−1cm−1",
+      "sigma_dc_temperature": 10116,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": "srep12823.pdf",
+        "doi": "10.1038/srep12823",
+        "year": 2015
+      }
+    },
+    {
+      "property": "density",
+      "density_value": 7.24,
+      "density_units": "g/cm3",
+      "density_type": null,
+      "source": {
+        "paper": "srep12823.pdf",
+        "doi": "10.1038/srep12823",
+        "year": 2015
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 10116,
+      "Tm_units": "K",
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": "srep12823.pdf",
+        "doi": "10.1038/srep12823",
+        "year": 2015
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": null,
+      "representation": "voigt_6x6",
+      "units": null,
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "temperature": null,
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": 2000,
+      "hardness_error": null,
+      "hardness_scale": "Knoop",
+      "hardness_units": "gidenter",
+      "source": {
+        "paper": "Synthetic_Sapphire.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 27.21,
+      "kappa_units": "W m-1 K-1",
+      "kappa_temperature": 300,
+      "source": {
+        "paper": "14652077700.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 763,
+      "Cp_units": "J Kg-1 K-1",
+      "Cp_temperature": 293,
+      "source": {
+        "paper": "14652077700.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": 1.07e-05,
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 20,
+        "T_max": 700
+      },
+      "source": {
+        "paper": "1-s2.0-S0169433205012924-main.pdf",
+        "doi": "10.1016/j.apsusc.2005.08.116",
+        "year": 2006
+      }
+    }
+  ],
+  "_merged_sources": {
+    "band_gap_energy": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "srep12823_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "Synthetic_Sapphire_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "14652077700_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "1-s2.0-S0169433205012924-main_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}
