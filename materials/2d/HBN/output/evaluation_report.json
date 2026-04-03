@@ -1,0 +1,57 @@
+{
+  "material": "h-BN",
+  "extractor": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 11,
+    "property_coverage": 0.786,
+    "complete_properties": [
+      "number_of_layers",
+      "band_gap_energy",
+      "effective_thickness_used",
+      "static_permittivity",
+      "high_frequency_permittivity",
+      "dc_electrical_conductivity",
+      "areal_mass_density",
+      "decomposition_temperature",
+      "thermal_conductivity",
+      "heat_capacity",
+      "linear_thermal_expansion"
+    ],
+    "incomplete_properties": [
+      "refractive_index",
+      "absorption_coefficient",
+      "youngs_modulus_2D"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "repaired": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 11,
+    "property_coverage": 0.786,
+    "complete_properties": [
+      "number_of_layers",
+      "band_gap_energy",
+      "effective_thickness_used",
+      "static_permittivity",
+      "high_frequency_permittivity",
+      "dc_electrical_conductivity",
+      "areal_mass_density",
+      "decomposition_temperature",
+      "thermal_conductivity",
+      "heat_capacity",
+      "linear_thermal_expansion"
+    ],
+    "incomplete_properties": [
+      "refractive_index",
+      "absorption_coefficient",
+      "youngs_modulus_2D"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "improvement_in_complete_properties": 0,
+  "improvement_in_coverage": 0.0
+}

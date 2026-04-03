@@ -1,0 +1,128 @@
+{
+  "material_match": true,
+  "material_type_match": true,
+  "missing_properties": [],
+  "extra_properties": [],
+  "incomplete_properties": {
+    "static_permittivity": {
+      "eps0": {
+        "reason": "null_or_empty"
+      }
+    },
+    "high_frequency_permittivity": {
+      "eps_inf": {
+        "reason": "null_or_empty"
+      }
+    },
+    "refractive_index": {
+      "wavelength_um": {
+        "reason": "missing_key"
+      }
+    },
+    "absorption_coefficient": {
+      "alpha_value": {
+        "reason": "null_or_empty"
+      },
+      "alpha_units": {
+        "reason": "null_or_empty"
+      },
+      "alpha_region": {
+        "reason": "null_or_empty"
+      }
+    },
+    "dc_electrical_conductivity": {
+      "sigma_dc_value": {
+        "reason": "null_or_empty"
+      },
+      "sigma_dc_units": {
+        "reason": "null_or_empty"
+      },
+      "sigma_dc_temperature": {
+        "reason": "null_or_empty"
+      },
+      "sigma_dc_type": {
+        "reason": "null_or_empty"
+      }
+    },
+    "density": {
+      "density_type": {
+        "reason": "null_or_empty"
+      }
+    },
+    "melting_temperature": {
+      "Tm": {
+        "reason": "null_or_empty"
+      },
+      "Tm_units": {
+        "reason": "null_or_empty"
+      },
+      "Tm_error": {
+        "reason": "null_or_empty"
+      },
+      "Tm_method": {
+        "reason": "null_or_empty"
+      }
+    },
+    "hardness": {
+      "hardness_value": {
+        "reason": "null_or_empty"
+      },
+      "hardness_error": {
+        "reason": "null_or_empty"
+      },
+      "hardness_scale": {
+        "reason": "null_or_empty"
+      },
+      "hardness_units": {
+        "reason": "null_or_empty"
+      }
+    },
+    "thermal_conductivity": {
+      "kappa_300K": {
+        "reason": "missing_key"
+      },
+      "kappa_units": {
+        "reason": "null_or_empty"
+      }
+    },
+    "heat_capacity": {
+      "Cp_300K": {
+        "reason": "missing_key"
+      },
+      "Cp_300K_units": {
+        "reason": "missing_key"
+      }
+    },
+    "linear_thermal_expansion": {
+      "alpha_temperature_range": {
+        "T_min": "null_or_empty",
+        "T_max": "null_or_empty"
+      }
+    }
+  },
+  "complete_properties": [
+    "band_gap_energy",
+    "decomposition_temperature",
+    "elastic_tensor"
+  ],
+  "ground_truth_property_count": 14,
+  "prediction_property_count": 14,
+  "complete_property_count": 3,
+  "property_coverage": 0.214,
+  "merged_sources": {
+    "band_gap_energy": "PhysRevResearch.5.033048_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "1.373462_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "GaAs (2)_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}

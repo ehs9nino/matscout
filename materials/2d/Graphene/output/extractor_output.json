@@ -1,0 +1,191 @@
+{
+  "material": "Graphene",
+  "material_type": "2D",
+  "extraction_metadata": {
+    "paper_processed": "merged_from_paper_level_outputs",
+    "extraction_model": "merged"
+  },
+  "properties": [
+    {
+      "property": "number_of_layers",
+      "value": 1,
+      "units": "count",
+      "source": {
+        "paper": "2D Mater. 2020 Fu.pdf",
+        "doi": "10.1088/2053-1583/ab48d9",
+        "year": 2020
+      }
+    },
+    {
+      "property": "effective_thickness_used",
+      "thickness_value": 0.34,
+      "thickness_units": "nm",
+      "source": {
+        "paper": "1556-276X-6-508.pdf",
+        "doi": "10.1109/TNANO.2015.2449903",
+        "year": 2015
+      }
+    },
+    {
+      "property": "band_gap_energy",
+      "Eg_value": null,
+      "Eg_units": null,
+      "Eg_temperature": null,
+      "Method": null,
+      "gap_type": null,
+      "source": {
+        "paper": "1110940.pdf",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0_inplane": null,
+      "eps0_outofplane": null,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "1110940.pdf",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf_inplane": null,
+      "eps_inf_outofplane": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "1110940.pdf",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": null,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": "1110940.pdf",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 4400,
+      "alpha_units": "mL·mg^-1·m^-1",
+      "alpha_region": "VIS-NIR",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "fmats-07-00235.pdf",
+        "doi": "10.1364/OE.382523",
+        "year": 2020
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "sheet_resistance_value": null,
+      "sheet_resistance_units": null,
+      "carrier_mobility_value": 15000,
+      "carrier_mobility_units": "cm^2/Vs",
+      "source": {
+        "paper": "0702595v1.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "areal_mass_density",
+      "density_value": null,
+      "density_units": "kg/m^2",
+      "density_type": null,
+      "source": {
+        "paper": "1110940.pdf",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": 195,
+      "Tdec_units": "°C",
+      "Tdec_definition": "Decomposition peak temperature",
+      "Tdec_method": "Thermogravimetric analysis",
+      "source": {
+        "paper": "rsos.202309.pdf",
+        "doi": "10.1098/rsos.202309",
+        "year": 2021
+      }
+    },
+    {
+      "property": "youngs_modulus_2D",
+      "Y2D_inplane": null,
+      "Y2D_units": "N/m",
+      "Y2D_direction": null,
+      "source": {
+        "paper": "1110940.pdf",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_inplane_value": 2000,
+      "kappa_outofplane_value": null,
+      "kappa_units": "W m−1 K−1",
+      "kappa_temperature": 300,
+      "source": {
+        "paper": "2D Mater. 2020 Fu.pdf",
+        "doi": "10.1088/2053-1583/ab48d9",
+        "year": 2020
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 25.0,
+      "Cp_units": "J/(mol·K)",
+      "Cp_temperature": null,
+      "source": {
+        "paper": "1110940.pdf",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L_inplane": -9.69e-05,
+      "alpha_units": "1/K",
+      "alpha_temperature_range": {
+        "T_min": 200,
+        "T_max": 1150
+      },
+      "source": {
+        "paper": "1110940.pdf",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    }
+  ],
+  "_merged_sources": {
+    "number_of_layers": "2D Mater. 2020 Fu_Qwen_Qwen2.5-72B-Instruct.json",
+    "effective_thickness_used": "1556-276X-6-508_Qwen_Qwen2.5-72B-Instruct.json",
+    "band_gap_energy": "1110940_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "1110940_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "1110940_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "1110940_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "fmats-07-00235_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "0702595v1_Qwen_Qwen2.5-72B-Instruct.json",
+    "areal_mass_density": "1110940_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "rsos.202309_Qwen_Qwen2.5-72B-Instruct.json",
+    "youngs_modulus_2D": "1110940_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "2D Mater. 2020 Fu_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "1110940_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "1110940_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}

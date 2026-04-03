@@ -1,0 +1,57 @@
+{
+  "material": "Synthetic Sapphire",
+  "extractor": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 5,
+    "property_coverage": 0.357,
+    "complete_properties": [
+      "decomposition_temperature",
+      "hardness",
+      "thermal_conductivity",
+      "heat_capacity",
+      "linear_thermal_expansion"
+    ],
+    "incomplete_properties": [
+      "band_gap_energy",
+      "static_permittivity",
+      "high_frequency_permittivity",
+      "refractive_index",
+      "absorption_coefficient",
+      "dc_electrical_conductivity",
+      "density",
+      "melting_temperature",
+      "elastic_tensor"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "repaired": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 9,
+    "property_coverage": 0.643,
+    "complete_properties": [
+      "static_permittivity",
+      "dc_electrical_conductivity",
+      "density",
+      "melting_temperature",
+      "decomposition_temperature",
+      "hardness",
+      "thermal_conductivity",
+      "heat_capacity",
+      "linear_thermal_expansion"
+    ],
+    "incomplete_properties": [
+      "band_gap_energy",
+      "high_frequency_permittivity",
+      "refractive_index",
+      "absorption_coefficient",
+      "elastic_tensor"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "improvement_in_complete_properties": 4,
+  "improvement_in_coverage": 0.286
+}

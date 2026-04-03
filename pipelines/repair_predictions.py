@@ -13,23 +13,36 @@ load_dotenv()
 
 API_URL = "https://router.huggingface.co/v1/chat/completions"
 
+
+
 PROPERTY_KEYWORDS = {
+    # shared / bulk-compatible
     "band_gap_energy": ["band gap", "Eg", "indirect gap", "direct gap"],
     "static_permittivity": ["static permittivity", "dielectric constant", "permittivity", "epsilon"],
     "high_frequency_permittivity": ["high-frequency permittivity", "dielectric constant", "permittivity", "epsilon"],
-    "refractive_index": ["refractive index", "index of refraction", "n =", "optical constants"],
-    "absorption_coefficient": ["absorption coefficient", "alpha", "optical absorption"],
-    "dc_electrical_conductivity": ["electrical conductivity", "dc conductivity", "conductivity"],
+    "refractive_index": ["refractive index", "index of refraction", "optical constants", "n ="],
+    "absorption_coefficient": ["absorption coefficient", "optical absorption", "absorbance", "absorption"],
+    "dc_electrical_conductivity": [
+        "electrical conductivity", "dc conductivity", "conductivity",
+        "sheet resistance", "carrier mobility", "four point probe"
+    ],
+    "decomposition_temperature": ["decomposition", "decompose", "thermal decomposition"],
+    "thermal_conductivity": ["thermal conductivity", "kappa", "heat conduction"],
+    "heat_capacity": ["heat capacity", "specific heat", "Cp", "Cv"],
+    "linear_thermal_expansion": ["thermal expansion", "linear thermal expansion", "expansion coefficient", "LTEC", "alpha"],
+
+    # bulk-only legacy support
     "density": ["density"],
     "melting_temperature": ["melting point", "melting temperature", "Tm"],
-    "decomposition_temperature": ["decomposition", "decompose", "thermal stability"],
     "elastic_tensor": ["elastic tensor", "elastic constants", "C11", "C12", "C44", "stiffness tensor"],
     "hardness": ["hardness", "Mohs", "microhardness", "Vickers"],
-    "thermal_conductivity": ["thermal conductivity", "kappa", "heat conduction"],
-    "heat_capacity": ["heat capacity", "specific heat", "Cp"],
-    "linear_thermal_expansion": ["thermal expansion", "linear thermal expansion", "expansion coefficient", "alpha_L"]
-}
 
+    # 2D-specific
+    "number_of_layers": ["monolayer", "bilayer", "few-layer", "number of layers", "single layer"],
+    "effective_thickness_used": ["thickness", "effective thickness", "interlayer spacing", "layer thickness"],
+    "areal_mass_density": ["areal mass density", "surface mass density", "mass per unit area"],
+    "youngs_modulus_2D": ["young's modulus", "youngs modulus", "in-plane stiffness", "2D modulus", "elastic modulus"]
+}
 
 def strip_json_comments(text: str) -> str:
     text = re.sub(r"/\*.*?\*/", "", text, flags=re.DOTALL)
@@ -69,6 +82,8 @@ def read_pdf_pages(pdf_path: Path):
     return pages
 
 
+
+
 def gather_relevant_text(papers_dir: Path, target_properties: list[str]) -> str:
     collected = []
 
@@ -79,17 +94,27 @@ def gather_relevant_text(papers_dir: Path, target_properties: list[str]) -> str:
         for pdf in sorted(papers_dir.glob("*.pdf")):
             for page_no, text in read_pdf_pages(pdf):
                 lower = text.lower()
-                if any(kw.lower() in lower for kw in keywords):
-                    block = f"\n--- PROPERTY: {prop} | FILE: {pdf.name} | PAGE {page_no} ---\n{text[:1800]}"
-                    collected.append(block)
-                    pages_found += 1
-                    if pages_found >= 2:
+
+                matched_kw = None
+                for kw in keywords:
+                    idx = lower.find(kw.lower())
+                    if idx != -1:
+                        matched_kw = kw
+                        start = max(0, idx - 700)
+                        end = min(len(text), idx + 1100)
+                        snippet = text[start:end]
+                        block = f"\n--- PROPERTY: {prop} | FILE: {pdf.name} | PAGE {page_no} | KEYWORD: {matched_kw} ---\n{snippet}"
+                        collected.append(block)
+                        pages_found += 1
                         break
+
+                if pages_found >= 2:
+                    break
+
             if pages_found >= 2:
                 break
 
     return "\n".join(collected)
-
 
 def build_prompt(prompt_template, material_name, model_name, schema_json, current_json, validator_report, paper_text):
     return (

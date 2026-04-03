@@ -1,0 +1,175 @@
+{
+  "material": "Graphene",
+  "material_type": "2D",
+  "layer_type": "monolayer",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": "manual_ground_truth"
+  },
+  "properties": [
+    {
+      "property": "number_of_layers",
+      "value": 1,
+      "units": "count",
+      "source": {
+        "paper": "the rise of grephene",
+        "doi": null,
+        "year": 2007
+      }
+    },
+    {
+      "property": "effective_thickness_used",
+      "thickness_value": 0.4,
+      "thickness_units": "nm",
+      "source": {
+        "paper": "the rise of grephene",
+        "doi": null,
+        "year": 2007
+      }
+    },
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 0,
+      "Eg_units": "eV",
+      "Eg_temperature": null,
+      "Method": "theoretical/experimental consensus",
+      "gap_type": "zero-gap semiconductor",
+      "source": {
+        "paper": "The rise of graphene",
+        "doi": null,
+        "year": 2007
+      }
+    },
+   
+    {
+      "property": "static_permittivity",
+      "eps0_inplane": 1.8,
+      "eps0_outofplane": 3.0,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "Dielectric properties of graphene on transition metal dichalcogenide substrate",
+        "doi": "https://arxiv.org/pdf/1612.02359",
+        "year": null
+      }
+    },
+
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf_inplane": null,
+      "eps_inf_outofplane": null,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+   {
+      "property": "refractive_index",
+      "n_value": 2.69,
+      "n_temperature": null,
+      "wavelength_nm": "545-710",
+      "source": {
+        "paper": "Determination of the Optical Index for Few-Layer Graphene by Reflectivity Spectroscopy",
+        "doi": "10.48550/arXiv.1210.0575",
+        "year": 2014
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 2500,
+      "alpha_units": "mL·mg^-1·m^-1",
+      "alpha_region": "660 nm (visible)",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "Study of optical properties of graphene flakes and its derivatives in aqueous solutions",
+        "doi": "10.1364/OE.382523",
+        "year": 2020
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": 2335,
+      "sigma_dc_units": "S/m",
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": "composite_GNP_PMMA",
+      "measurement_method": "four_point_probe",
+      "source": {
+        "paper": "IEEE Transactions on Terahertz Science and Technology",
+        "year": 2016,
+        "doi": "10.1109/TTHZ.2016.2544142"
+      }
+    },
+    {
+      "property": "areal_mass_density",
+      "density_value": 7.6e-7,
+      "density_units": "kg/m^2",
+      "density_type": "monolayer_graphene",
+      "source": {
+        "paper": "Thermal properties of graphene: Fundamentals and applications",
+        "doi": "10.1557/mrs.2012.203",
+        "year": 2012
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": 216,
+      "Tdec_units": "°C",
+      "Tdec_definition": "main decomposition peak temperature",
+      "Tdec_method": "TG-FTIR / Gram-Schmidt thermal decomposition analysis",
+      "source": {
+        "paper": "Effect of long-term ageing on graphene oxide: structure and thermal decomposition",
+        "doi": "10.1098/rsos.202309",
+        "year": 2021
+      }
+    },
+   {
+      "property": "youngs_modulus_2D",
+      "Y2D_inplane": 340,
+      "Y2D_units": "N/m",
+      "Y2D_direction": "in-plane",
+      "source": {
+        "paper": "Mechanical Properties and Applications of Two-Dimensional Materials",
+        "doi": "10.5772/104209",
+        "year": 2016
+      }
+    },
+   {
+      "property": "thermal_conductivity",
+      "kappa_inplane_value": 3000,
+      "kappa_outofplane_value": null,
+      "kappa_units": "W/m·K",
+      "kappa_temperature": 300,
+      "source": {
+        "paper": "Thermal properties of two-dimensional materials",
+        "doi": "10.1088/1674-1056/26/3/034401",
+        "year": 2017
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 8.16,
+      "Cp_units": "J/(mol·K)",
+      "Cp_temperature": 300,
+      "source": {
+        "paper": "Thermal expansion coefficients and heat capacities of graphane and fluorographene at different temperatures",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L_inplane": -9.69e-5,
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 200,
+        "T_max": 1400
+      },
+      "source": {
+        "paper": "Thermal expansion coefficients and heat capacities of graphane and fluorographene at different temperatures",
+        "doi": "10.22541/au.171925270.09022072/v1",
+        "year": 2024
+      }
+    }
+  ]
+}

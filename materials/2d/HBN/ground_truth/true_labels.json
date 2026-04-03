@@ -1,0 +1,182 @@
+{
+  "material": "h-BN",
+  "material_type": "2D",
+  "layer_type": "monolayer",
+  "extraction_metadata": {
+    "paper_processed": null,
+    "extraction_model": "manual"
+  },
+  "properties": [
+    {
+      "property": "number_of_layers",
+      "value": 1,
+      "units": "count",
+      "source": {
+        "paper": "Coordination Chemistry Reviews",
+        "doi": null,
+        "year": 2025
+      }
+    },
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 5.95,
+      "Eg_units": "eV",
+      "Eg_temperature": null,
+      "Method": "Experiment / literature review",
+      "gap_type": "indirect",
+      "source": {
+        "paper": "Coordination Chemistry Reviews",
+        "doi": null,
+        "year": 2025
+      }
+    },
+    {
+      "property": "effective_thickness_used",
+      "thickness_value": 0.333,
+      "thickness_units": "nm",
+      "source": {
+        "paper": "Boron Nitride Nanosheets: Thickness-Related Properties and Applications",
+        "doi": "https://doi.org/10.1002/adfm.202403669",
+        "year": 2024
+      }
+    },
+
+    {
+      "property": "static_permittivity",
+      "eps0_inplane": 6.82,
+      "eps0_outofplane": 3.29,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "Dielectric properties of hexagonal boron nitride and transition metal dichalcogenides: from monolayer to bulk",
+        "journal": "npj 2D Materials and Applications",
+        "year": 2018,
+        "doi": "10.1038/s41699-018-0050-x"
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf_inplane": 4.97,
+      "eps_inf_outofplane": 2.89,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "Dielectric properties of hexagonal boron nitride and transition metal dichalcogenides: from monolayer to bulk",
+        "journal": "npj 2D Materials and Applications",
+        "year": 2018,
+        "doi": "10.1038/s41699-018-0050-x"
+      }
+    },
+    
+
+    {
+      "property": "refractive_index",
+      "n_value": 2.2,
+      "wavelength_nm": 550,
+      "n_temperature": null,
+      "source": {
+        "paper": "Hexagonal boron nitride nanophotonics",
+        "year": 2023
+      }
+    },
+
+   {
+      "property": "absorption_coefficient",
+      "alpha_value": 9.9e5,
+      "alpha_units": "cm^-1",
+      "alpha_region": "ultraviolet (~13.73 eV peak)",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "Structural, electronic and optical properties of hexagonal boron-nitride (h-BN) monolayer: An Ab-initio study",
+        "journal": "Materials Today: Proceedings",
+        "year": 2020,
+        "doi": "10.1016/j.matpr.2020.10.589"
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "sheet_resistance_value": null,
+      "sheet_resistance_units": null,
+      "carrier_mobility_value": null,
+      "carrier_mobility_units": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "areal_mass_density",
+      "density_value": null,
+      "density_units": "kg/m^2",
+      "density_type": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "youngs_modulus_2D",
+      "Y2D_inplane": 267,
+      "Y2D_units": "N/m",
+      "Y2D_direction": "in-plane",
+      "source": {
+        "paper": "Your uploaded h-BN paper",
+        "doi": "10.1007/978-1-119-65519-0_13",
+        "year": null
+      }
+    },
+   {
+      "property": "thermal_conductivity",
+      "kappa_inplane_value": 150,
+      "kappa_outofplane_value": null,
+      "kappa_units": "W/m·K",
+      "kappa_temperature": 300,
+      "source": {
+        "paper": "Thermal Conductivity Of Monolayer Hexagonal Boron Nitride: Four-Phonon Scattering And Quantum Sampling Effects",
+        "doi": null,
+        "year": 2025
+        }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": null,
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L_inplane": -6.5e-6,
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 0,
+        "T_max": 300
+      },
+      "source": {
+        "paper": "Tunable Thermal Expansion in Functionalized 2D Boron Nitride: A First-Principles Investigation",
+        "doi": null,
+        "year": 2025
+      }
+    }
+  ]
+}

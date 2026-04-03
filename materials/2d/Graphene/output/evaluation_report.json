@@ -1,0 +1,57 @@
+{
+  "material": "Graphene",
+  "extractor": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 7,
+    "property_coverage": 0.5,
+    "complete_properties": [
+      "number_of_layers",
+      "effective_thickness_used",
+      "high_frequency_permittivity",
+      "absorption_coefficient",
+      "decomposition_temperature",
+      "thermal_conductivity",
+      "linear_thermal_expansion"
+    ],
+    "incomplete_properties": [
+      "band_gap_energy",
+      "static_permittivity",
+      "refractive_index",
+      "dc_electrical_conductivity",
+      "areal_mass_density",
+      "youngs_modulus_2D",
+      "heat_capacity"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "repaired": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 7,
+    "property_coverage": 0.5,
+    "complete_properties": [
+      "number_of_layers",
+      "effective_thickness_used",
+      "high_frequency_permittivity",
+      "absorption_coefficient",
+      "decomposition_temperature",
+      "thermal_conductivity",
+      "linear_thermal_expansion"
+    ],
+    "incomplete_properties": [
+      "band_gap_energy",
+      "static_permittivity",
+      "refractive_index",
+      "dc_electrical_conductivity",
+      "areal_mass_density",
+      "youngs_modulus_2D",
+      "heat_capacity"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "improvement_in_complete_properties": 0,
+  "improvement_in_coverage": 0.0
+}

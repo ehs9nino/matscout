@@ -1,0 +1,249 @@
+{
+  "material": "GaAs",
+  "material_type": "bulk",
+  "extraction_metadata": {
+    "paper_processed": "merged_from_paper_level_outputs",
+    "extraction_model": "merged"
+  },
+  "properties": [
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 1.424,
+      "Eg_units": "eV",
+      "Eg_temperature": 297,
+      "Method": "Measurement",
+      "gap_type": "Direct",
+      "source": {
+        "paper": "PhysRevResearch.5.033048.pdf",
+        "doi": "10.1103/PhysRevResearch.5.033048",
+        "year": 2023
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0": 12.85,
+      "eps0_temperature": 300,
+      "source": {
+        "paper": "1.331665.pdf",
+        "doi": "10.1063/1.331665",
+        "year": 1982
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf": 10.88,
+      "eps_inf_temperature": 300,
+      "source": {
+        "paper": "GaAs (2).pdf",
+        "doi": "10.1063/1.1709884",
+        "year": 1967
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 3.42,
+      "n_temperature": 23.0,
+      "wavelength_nm": 793,
+      "source": {
+        "paper": "1.373462.pdf",
+        "doi": "10.1063/1.373462",
+        "year": 2000
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": null,
+      "alpha_units": "cm^-1",
+      "alpha_region": "intrinsic edge",
+      "alpha_temperature": 296,
+      "source": {
+        "paper": "1.331665.pdf",
+        "doi": "10.1063/1.331665",
+        "year": 1982
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": "S/cm",
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "source": {
+        "paper": "1.331665.pdf",
+        "doi": "10.1063/1.331665",
+        "year": 1982
+      }
+    },
+    {
+      "property": "density",
+      "density_value": 5.3169,
+      "density_units": "g/cm3",
+      "density_type": "bulk",
+      "source": {
+        "paper": "1.1709884.pdf",
+        "doi": "10.1063/1.1709884",
+        "year": 1967
+      }
+    },
+    {
+      "property": "melting_temperature",
+      "Tm": 1511,
+      "Tm_units": "K",
+      "Tm_error": null,
+      "Tm_method": null,
+      "source": {
+        "paper": "GaAs (2).pdf",
+        "doi": "10.1063/1.1709884",
+        "year": 1967
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": "1.1709884.pdf",
+        "doi": "10.1063/1.1709884",
+        "year": 1967
+      }
+    },
+    {
+      "property": "elastic_tensor",
+      "tensor_type": "second_order",
+      "representation": "voigt_6x6",
+      "units": "10^12 dyn/cm2",
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [
+          1.1877,
+          0.5372,
+          0.5372,
+          0.0,
+          0.0,
+          0.5944
+        ],
+        [
+          0.5372,
+          1.1877,
+          0.5372,
+          0.0,
+          0.0,
+          0.5944
+        ],
+        [
+          0.5372,
+          0.5372,
+          1.1877,
+          0.0,
+          0.0,
+          0.5944
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.5944,
+          0.5944,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.5944,
+          0.5944,
+          0.0
+        ],
+        [
+          0.5944,
+          0.5944,
+          0.5944,
+          0.0,
+          0.0,
+          0.5372
+        ]
+      ],
+      "temperature": 25,
+      "source": {
+        "paper": "1.1709884.pdf",
+        "doi": "10.1063/1.1709884",
+        "year": 1967
+      }
+    },
+    {
+      "property": "hardness",
+      "hardness_value": 4.5,
+      "hardness_error": null,
+      "hardness_scale": "Mohs",
+      "hardness_units": null,
+      "source": {
+        "paper": "GaAs (2).pdf",
+        "doi": "10.1063/1.1709884",
+        "year": 1967
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_value": 55,
+      "kappa_units": "W/(m•K)",
+      "kappa_temperature": null,
+      "source": {
+        "paper": "GaAs (2).pdf",
+        "doi": "10.1063/1.1709884",
+        "year": 1967
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": 0.076,
+      "Cp_units": "cal/(g•K)",
+      "Cp_temperature": 273,
+      "source": {
+        "paper": "GaAs (2).pdf",
+        "doi": null,
+        "year": null
+      },
+      "Cp_300K": 0.076,
+      "Cp_300K_units": "cal/(g•K)"
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": 6.4e-06,
+      "alpha_units": "1/C",
+      "alpha_temperature_range": {
+        "T_min": null,
+        "T_max": null
+      },
+      "source": {
+        "paper": "1.1709884.pdf",
+        "doi": "10.1063/1.1709884",
+        "year": 1967
+      }
+    }
+  ],
+  "_merged_sources": {
+    "band_gap_energy": "PhysRevResearch.5.033048_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "1.373462_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "density": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "melting_temperature": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "elastic_tensor": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "hardness": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "GaAs (2)_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "1.1709884_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}

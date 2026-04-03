@@ -1,0 +1,57 @@
+{
+  "material": "GaAs",
+  "extractor": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 3,
+    "property_coverage": 0.214,
+    "complete_properties": [
+      "band_gap_energy",
+      "decomposition_temperature",
+      "elastic_tensor"
+    ],
+    "incomplete_properties": [
+      "static_permittivity",
+      "high_frequency_permittivity",
+      "refractive_index",
+      "absorption_coefficient",
+      "dc_electrical_conductivity",
+      "density",
+      "melting_temperature",
+      "hardness",
+      "thermal_conductivity",
+      "heat_capacity",
+      "linear_thermal_expansion"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "repaired": {
+    "ground_truth_property_count": 14,
+    "prediction_property_count": 14,
+    "complete_property_count": 7,
+    "property_coverage": 0.5,
+    "complete_properties": [
+      "band_gap_energy",
+      "static_permittivity",
+      "high_frequency_permittivity",
+      "density",
+      "decomposition_temperature",
+      "elastic_tensor",
+      "heat_capacity"
+    ],
+    "incomplete_properties": [
+      "refractive_index",
+      "absorption_coefficient",
+      "dc_electrical_conductivity",
+      "melting_temperature",
+      "hardness",
+      "thermal_conductivity",
+      "linear_thermal_expansion"
+    ],
+    "missing_properties": [],
+    "extra_properties": []
+  },
+  "improvement_in_complete_properties": 4,
+  "improvement_in_coverage": 0.286
+}

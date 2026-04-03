@@ -1,218 +1,280 @@
-# MatScout: Full Setup & Usage Guide
+MatScout: Literature-to-Database Materials Pipeline
+===================================================
 
-This document contains EVERYTHING needed to set up, run, and understand the pipeline.
+MatScout is a materials property extraction pipeline that converts scientific papers into structured JSON records for downstream analysis and evaluation.
 
----
+The current development branch supports both:
 
-## 1. Overview
+-   **Bulk materials**
 
-MatScout extracts structured material properties from research papers.
+-   **2D materials**
 
-Pipeline stages:
-1. Extractor (paper-level JSONs)
-2. Validator (merge + check)
-3. Repair (fix missing/incomplete)
+The pipeline is designed around a lightweight multi-agent workflow:
 
----
+1.  **Extraction** --- paper-level property extraction into structured JSON
 
-## 2. Clone Repository
+2.  **Validation** --- schema-based checking of missing or incomplete fields
+
+3.  **Repair** --- targeted correction of incomplete outputs
+
+4.  **Evaluation** --- comparison against manually constructed ground truth
+
+* * * * *
+
+1\. Repository Setup
+--------------------
+
+### Clone repository
 
 SSH:
+
 ```
 git clone git@github.com:ehs9nino/matscout.git
+cd matscout
+
 ```
 
 HTTPS:
+
 ```
 git clone https://github.com/ehs9nino/matscout.git
 cd matscout
 
 ```
 
+* * * * *
 
----
+2\. Create Virtual Environment
+------------------------------
 
-## 3. Create Virtual Environment
+### Linux / WSL
 
-Linux / WSL:
 ```
 python3 -m venv .venv
 source .venv/bin/activate
+
 ```
 
-Windows:
+### Windows
+
 ```
 python -m venv .venv
 .venv\Scripts\activate
-```
----
 
-## 4. Install Requirements
+```
+
+* * * * *
+
+3\. Install Dependencies
+------------------------
+
 ```
 pip install --upgrade pip
 pip install -r requirements.txt
+
 ```
-If missing:
-pip install pymupdf requests python-dotenv
 
----
+* * * * *
 
-## 5. .env.example
+4\. Environment Variables
+-------------------------
+
+Create `.env`:
+
 ```
-Create file:
-
-.env.example
-
-Content:
-
 HF_TOKEN=your_huggingface_token_here
 
-Then:
-
-cp .env.example .env
 ```
----
 
-## 6. Project Structure
+* * * * *
 
-```bash
+5\. Project Structure
+---------------------
+
+```
 matscout/
 ├── materials/
-│   └── bulk/Silicon/
-│       ├── papers/
-│       ├── ground_truth/
-│       └── output/
+│   ├── bulk/
+│   │   └── Silicon/
+│   │       ├── papers/
+│   │       ├── ground_truth/
+│   │       └── output/
+│   └── 2d/
+│       └── Graphene/
+│           ├── papers/
+│           ├── ground_truth/
+│           └── output/
 ├── pipelines/
 ├── prompts/
 ├── schemas/
 ├── requirements.txt
 └── .env
+
 ```
 
----
+* * * * *
 
-## 7. Run FULL Pipeline
+6\. Supported Schemas
+---------------------
+
+-   `schemas/bulk_schema.json`
+
+-   `schemas/2d_schema.json`
+
+* * * * *
+
+7\. Run Full Pipeline
+---------------------
+
+### Bulk example
+
 ```
-python pipelines/run_material_pipeline.py \
-  --material-name Silicon \
-  --papers-dir materials/bulk/Silicon/papers \
-  --schema-path schemas/bulk_schema.json \
-  --ground-truth materials/bulk/Silicon/ground_truth/true_labels.json \
-  --extractor-prompt prompts/extractor_bulk_v3.txt \
-  --repair-prompt prompts/repair_bulk.txt \
-  --model-name Qwen/Qwen2.5-72B-Instruct \
+python pipelines/run_material_pipeline.py\
+  --material-name Silicon\
+  --papers-dir materials/bulk/Silicon/papers\
+  --schema-path schemas/bulk_schema.json\
+  --ground-truth materials/bulk/Silicon/ground_truth/true_labels.json\
+  --extractor-prompt prompts/extractor_bulk_v3.txt\
+  --repair-prompt prompts/repair_bulk.txt\
+  --model-name Qwen/Qwen2.5-72B-Instruct\
   --output-dir materials/bulk/Silicon/output
-```
----
 
-## 8. Outputs
+```
+
+### 2D example
+
+```
+python pipelines/run_material_pipeline.py\
+  --material-name Graphene\
+  --papers-dir materials/2d/Graphene/papers\
+  --schema-path schemas/2d_schema.json\
+  --ground-truth materials/2d/Graphene/ground_truth/true_labels.json\
+  --extractor-prompt prompts/extractor_2d_v1.txt\
+  --repair-prompt prompts/repair_2d.txt\
+  --model-name Qwen/Qwen2.5-72B-Instruct\
+  --output-dir materials/2d/Graphene/output
+
+```
+
+* * * * *
+
+8\. Outputs
+-----------
 
 ```
 output/
-├── paper_level/
 ├── extractor_output.json
 ├── validation_report.json
 ├── repaired_output.json
+├── evaluation_report.json
 ├── extractor_usage.json
 ├── repair_usage.json
-```
----
+├── paper_level/
+├── raw_responses/
+└── prompts/
 
-## 9. Run Steps Manually
+```
+
+* * * * *
+
+9\. Manual Steps
+----------------
 
 Extraction:
+
+```
 python pipelines/run_extraction.py ...
 
+```
+
 Validation:
+
+```
 python pipelines/validate_predictions.py ...
 
+```
+
 Repair:
+
+```
 python pipelines/repair_predictions.py ...
 
----
+```
 
+Evaluation:
 
-## 10. Evaluation
-
-After running the full pipeline, evaluate extractor and repaired outputs against ground truth.
-
-### Run evaluation
-
-```bash
-python pipelines/evaluate_outputs.py \
-  --ground-truth materials/bulk/Silicon/ground_truth/true_labels.json \
-  --extractor-output materials/bulk/Silicon/output/extractor_output.json \
-  --repaired-output materials/bulk/Silicon/output/repaired_output.json \
+```
+python pipelines/evaluate_outputs.py\
+  --ground-truth materials/bulk/Silicon/ground_truth/true_labels.json\
+  --extractor-output materials/bulk/Silicon/output/extractor_output.json\
+  --repaired-output materials/bulk/Silicon/output/repaired_output.json\
   --report-output materials/bulk/Silicon/output/evaluation_report.json
+
 ```
 
-### Output
+* * * * *
 
-This creates:
+10\. Evaluation Metrics
+-----------------------
 
-```text
-materials/bulk/Silicon/output/evaluation_report.json
-```
+The pipeline evaluates **structural completeness**, not exact scientific correctness.
 
-### Current evaluation metrics
+Metrics include:
 
-The current development branch uses **schema-completeness metrics**:
+-   property coverage
 
-- `ground_truth_property_count`  
-  Number of properties expected in the ground truth.
+-   complete properties
 
-- `prediction_property_count`  
-  Number of properties present in the pipeline output.
+-   incomplete properties
 
-- `complete_property_count`  
-  Number of properties whose required fields are filled according to the current validation logic.
+-   missing properties
 
-- `property_coverage`  
-  Fraction of complete properties relative to the ground truth.
+-   improvement after repair
 
-- `complete_properties`  
-  Properties counted as complete.
+Additional notebook analysis includes:
 
-- `incomplete_properties`  
-  Properties present but missing required values.
+-   material-level comparison
 
-- `missing_properties`  
-  Properties absent from the prediction.
+-   collective heatmaps
 
-- `extra_properties`  
-  Properties predicted but not expected by the ground truth.
+-   property difficulty analysis
 
-### Improvement metrics
+-   repair effectiveness
 
-The evaluation also reports:
+* * * * *
 
-- `improvement_in_complete_properties`
-- `improvement_in_coverage`
+11\. Notes
+----------
 
-These compare repaired output against extractor output.
+-   Uses paper-level extraction to avoid token limits
 
-### Important note
+-   HF API may return 504 → rerun
 
-This evaluation currently measures **structural/schema completeness**, not full scientific correctness of every extracted value. It is intended for pipeline debugging and development-stage comparison.
+-   Repair improves missing fields
 
-## 11. Notes
+-   Ground truth is separate from pipeline outputs
 
-- Uses paper-level extraction (avoids token limits)
-- HF API may throw 504 errors → rerun
-- Repair improves missing fields
-- Ground truth is separate from pipeline output
+* * * * *
 
----
+12\. Status
+-----------
 
-## 12. Status
+✔ End-to-end pipeline working\
+✔ Bulk + 2D support\
+✔ Multi-material evaluation\
+✔ Heatmap-based analysis
 
-✔ End-to-end pipeline working  
+* * * * *
 
----
+13\. Future Work
+----------------
 
-## 13. Future Work
+-   better normalization
 
-- Better normalization
-- Stronger models
-- Evaluation metrics
-- Retry logic
+-   stronger models
+
+-   value-level evaluation
+
+-   retry logic
+
+-   larger benchmarks

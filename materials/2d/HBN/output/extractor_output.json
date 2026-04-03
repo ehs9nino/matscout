@@ -1,0 +1,191 @@
+{
+  "material": "HBN",
+  "material_type": "2D",
+  "extraction_metadata": {
+    "paper_processed": "merged_from_paper_level_outputs",
+    "extraction_model": "merged"
+  },
+  "properties": [
+    {
+      "property": "number_of_layers",
+      "value": 1,
+      "units": "count",
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "effective_thickness_used",
+      "thickness_value": 3.17,
+      "thickness_units": "nm",
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 4.9,
+      "Eg_units": "eV",
+      "Eg_temperature": null,
+      "Method": "DFT",
+      "gap_type": "fundamental",
+      "source": {
+        "paper": "RAMAN2020WITHDOI.pdf",
+        "doi": "10.1016/j.matpr.2020.10.589",
+        "year": 2020
+      }
+    },
+    {
+      "property": "static_permittivity",
+      "eps0_inplane": 6.82,
+      "eps0_outofplane": 3.29,
+      "eps0_temperature": null,
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "high_frequency_permittivity",
+      "eps_inf_inplane": 4.97,
+      "eps_inf_outofplane": 2.89,
+      "eps_inf_temperature": null,
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "refractive_index",
+      "n_value": 1.17,
+      "n_temperature": null,
+      "wavelength_nm": null,
+      "source": {
+        "paper": "RAMAN2020WITHDOI.pdf",
+        "doi": "10.1016/j.matpr.2020.10.589",
+        "year": 2020
+      }
+    },
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 0.99,
+      "alpha_units": null,
+      "alpha_region": "extreme UV",
+      "alpha_temperature": null,
+      "source": {
+        "paper": "RAMAN2020WITHDOI.pdf",
+        "doi": "10.1016/j.matpr.2020.10.589",
+        "year": 2020
+      }
+    },
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": null,
+      "sigma_dc_units": null,
+      "sigma_dc_temperature": null,
+      "sigma_dc_type": null,
+      "sheet_resistance_value": null,
+      "sheet_resistance_units": null,
+      "carrier_mobility_value": null,
+      "carrier_mobility_units": null,
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "areal_mass_density",
+      "density_value": null,
+      "density_units": "kg/m^2",
+      "density_type": null,
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "youngs_modulus_2D",
+      "Y2D_inplane": null,
+      "Y2D_units": "N/m",
+      "Y2D_direction": null,
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "thermal_conductivity",
+      "kappa_inplane_value": 150,
+      "kappa_outofplane_value": null,
+      "kappa_units": "Wm^-1K^-1",
+      "kappa_temperature": 300,
+      "source": {
+        "paper": "2506.14547v1.pdf",
+        "doi": null,
+        "year": null
+      }
+    },
+    {
+      "property": "heat_capacity",
+      "Cp_value": null,
+      "Cp_units": null,
+      "Cp_temperature": null,
+      "source": {
+        "paper": "Dielectric_properties_of_hexagonal_boron_nitride_a.pdf",
+        "doi": "10.1038/s41699-018-0050-x",
+        "year": 2018
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L_inplane": -6.5,
+      "alpha_units": "10^-6 K^-1",
+      "alpha_temperature_range": {
+        "T_min": 0,
+        "T_max": 300
+      },
+      "source": {
+        "paper": "2504.20443v1.pdf",
+        "doi": null,
+        "year": null
+      }
+    }
+  ],
+  "_merged_sources": {
+    "number_of_layers": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "effective_thickness_used": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "band_gap_energy": "RAMAN2020WITHDOI_Qwen_Qwen2.5-72B-Instruct.json",
+    "static_permittivity": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "high_frequency_permittivity": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "refractive_index": "RAMAN2020WITHDOI_Qwen_Qwen2.5-72B-Instruct.json",
+    "absorption_coefficient": "RAMAN2020WITHDOI_Qwen_Qwen2.5-72B-Instruct.json",
+    "dc_electrical_conductivity": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "areal_mass_density": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "decomposition_temperature": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "youngs_modulus_2D": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "thermal_conductivity": "2506.14547v1_Qwen_Qwen2.5-72B-Instruct.json",
+    "heat_capacity": "Dielectric_properties_of_hexagonal_boron_nitride_a_Qwen_Qwen2.5-72B-Instruct.json",
+    "linear_thermal_expansion": "2504.20443v1_Qwen_Qwen2.5-72B-Instruct.json"
+  }
+}

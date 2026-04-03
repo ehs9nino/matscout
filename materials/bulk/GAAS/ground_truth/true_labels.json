@@ -1,0 +1,215 @@
+{
+  "material": "GaAs",
+  "material_type": "bulk",
+  "properties": [
+
+    {
+      "property": "band_gap_energy",
+      "Eg_value": 1.424,
+      "Eg_units": "eV",
+      "Eg_temperature": 297,
+      "Method": "Experiment",
+      "gap_type": "direct", 
+      "source": {
+        "journal": "Physical Review B",
+        "quartile": "Q1",
+        "year": 1982,
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+    {
+      "property": "static_permittivity",
+      "eps0": 12.85,
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+     {
+      "property": "high_frequency_permittivity",
+      "eps_inf": 10.88,
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+
+    {
+      "property": "refractive_index",
+      "n_value": 3.229,
+      "n_temperature": 300,
+      "wavelength_um": null,
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+    {
+      "property": "absorption_coefficient",
+      "alpha_value": 1.0e6,
+      "alpha_units": "cm^-1",
+      "alpha_region": "ultraviolet",
+      "alpha_temperature": null,
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+    {
+      "property": "dc_electrical_conductivity",
+      "sigma_dc_value": 3.0e-9,
+      "sigma_dc_units": "S/cm",
+      "sigma_dc_temperature": 300,
+      "sigma_dc_type": "intrinsic",
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+    {
+      "property": "density",
+      "density_value": 5.317,
+      "density_units": "g/cm^3",
+      "density_type": "calculated",
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "author": "J. S. Blakemore",
+        "doi": "10.1063/1.331665"
+      }
+    },
+     {
+      "property": "melting_temperature",
+      "Tm": 1513,
+      "Tm_units": "K",
+      "Tm_error": 1,
+      "Tm_method": "literature",
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "author": "J. S. Blakemore",
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+    {
+      "property": "decomposition_temperature",
+      "Tdec": null,
+      "Tdec_units": null,
+      "Tdec_definition": null,
+      "Tdec_method": null,
+      "source": {
+        "journal": null,
+        "quartile": null,
+        "year": null,
+        "doi": null,
+        "note": null
+      }
+    },
+
+    {
+      "property": "elastic_tensor",
+      "tensor_type": "stiffness",
+      "representation": "voigt_6x6",
+      "units": "GPa",
+      "voigt_mapping": {
+        "1": "11",
+        "2": "22",
+        "3": "33",
+        "4": "23",
+        "5": "13",
+        "6": "12"
+      },
+      "C_voigt": [
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null],
+        [null, null, null, null, null, null]
+      ],
+      "temperature": 300,
+      "source": {
+        "journal": null,
+        "year": null,
+        "doi": null
+      }
+    },
+
+    {
+      "property": "hardness",
+      "hardness_value": 750,
+      "hardness_error": 40,
+      "hardness_scale": "Knoop",
+      "hardness_units": "kgf/mm^2",
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "author": "J. S. Blakemore",
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+    {
+      "property": "thermal_conductivity",
+      "kappa_300K": 55,
+      "kappa_units": "W/(m·K)",
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "author": "J. S. Blakemore",
+        "doi": "10.1063/1.331665"
+      }
+    },
+
+    {
+      "property": "heat_capacity",
+      "Cp_300K": 327,
+      "Cp_300K_units": "J/(kg·K)",
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "author": "J. S. Blakemore",
+        "doi": "10.1063/1.331665"
+      }
+    },
+    {
+      "property": "linear_thermal_expansion",
+      "alpha_L": 5.73e-6,
+      "alpha_units": "K^-1",
+      "alpha_temperature_range": {
+        "T_min": 300,
+        "T_max": 300
+      },
+      "source": {
+        "journal": "Journal of Applied Physics",
+        "quartile": "Q1",
+        "year": 1982,
+        "author": "J. S. Blakemore",
+        "doi": "10.1063/1.331665"
+      }
+    }
+
+  ]
+}
